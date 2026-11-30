@@ -144,3 +144,18 @@ test('variantes: a regra de E2E difere do modelo SOMENTE na cláusula de autoriz
 test('o modelo versionado NÃO contém um UID real (apenas o marcador)', () => {
   const modelo = fs.readFileSync(__dirname + '/../../infra/firestore.rules', 'utf8'); assert.ok(modelo.includes('__UID_PROPRIETARIO__')); assert.ok(!/\['[A-Za-z0-9]{20,}'\]/.test(modelo));
 });
+
+// ======================================================================================= CONTINGÊNCIA (regras de emergência)
+const trocarRegras = async txt => { const r = await fetch(`http://${HOST}:${PORT}/emulator/v1/projects/demo-regras:securityRules`, { method: 'PUT', body: JSON.stringify({ rules: { files: [{ name: 'firestore.rules', content: txt }] } }) }); assert.ok(r.ok, 'não foi possível trocar as regras do emulador'); };
+test('EMERGÊNCIA: as regras de contingência fecham tudo ao navegador (ninguém, nem a minha conta) e o Admin SDK segue funcionando', async () => {
+  const { EMERGENCIA } = require('../../scripts/gerar-regras');
+  await trocarRegras(EMERGENCIA);
+  try {
+    for (const db of [anon(), como(DONO), como(OUTRO)]) {
+      await assertFails(getDoc(doc(db, 'chancelaria_users', DONO))); await assertFails(setDoc(doc(db, 'chancelaria_users', DONO), { a: 2 }));
+      await assertFails(getDoc(doc(db, 'users', DONO))); await assertFails(getDocs(collection(db, 'qualquer')));
+    }
+    await env.withSecurityRulesDisabled(async ctx => { assert.equal((await getDoc(doc(ctx.firestore(), 'users', DONO))).data().xp, 10); });   // dados intactos
+  } finally { await trocarRegras(REGRAS); }
+  await assertSucceeds(getDoc(doc(como(DONO), 'chancelaria_users', DONO)));   // e as regras de produção voltam a valer
+});
