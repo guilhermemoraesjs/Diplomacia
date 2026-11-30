@@ -1,20 +1,74 @@
-// PROPOSTA de regras de segurança — NÃO implantadas pelo repositório (nada aqui altera a produção).
-// Usadas apenas pelo Firebase Emulator Suite nos testes. Compare com as regras atuais do seu projeto
-// antes de qualquer implantação manual (ver docs/SINCRONIZACAO.md).
+// =====================================================================================================================
+// REGRAS DE SEGURANÇA DO FIRESTORE — projeto estudamais-e8a60 (Diplomacia/Chancelaria + Estuda+)
+//
+// Este arquivo é o MODELO. Ele NÃO é publicado automaticamente por nada neste repositório.
+// Para publicar: gere o arquivo final com scripts/gerar-regras.js, informando o UID da sua conta (Console do Firebase → Authentication → Usuários)
+// e siga docs/SEGURANCA_FIRESTORE.md (publicar passo a passo, com reversão de 1 clique).
+//
+// Estruturas em uso no projeto (mapeadas no código dos dois apps):
+//   Diplomacia/Chancelaria (navegador):  chancelaria_users/{uid}   +  /dados/{chave}  +  /backup/{doc}
+//   Estuda+ (navegador):                 users/{uid}               +  /texts/{id}
+//   Estuda+ (servidor, Admin SDK):       vocabNotif/{uid}  e leitura de users/{uid}   ← o Admin SDK IGNORA estas regras
+//
+// Princípios:
+//   • Chancelaria: SÓ a sua conta (UID na lista) e SÓ entrando com o Google pode ler/gravar, e SÓ o próprio caminho.
+//   • Estuda+: regra igual à de hoje na prática — cada conta acessa apenas o próprio users/{uid}. NÃO restringimos
+//     quem pode usar o Estuda+, para não causar regressão (o app pode ter outras contas).
+//   • vocabNotif: nenhum acesso pelo navegador (só o servidor, que não passa por estas regras).
+//   • Todo o resto: negado.
+// =====================================================================================================================
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    // Estrutura atual: um documento por usuário
+
+    // ---- funções ------------------------------------------------------------------------------------------------
+    function autenticado() { return request.auth != null; }
+
+    // Contas autorizadas a acessar os dados da CHANCELARIA. Somente a sua.
+    function proprietarios() { return ['__UID_PROPRIETARIO__']; }
+
+    // CLÁUSULA DE AUTORIZAÇÃO DA CHANCELARIA — a única linha que a variante de testes E2E troca (ver tests/rules).
+    function contaAutorizadaChancelaria() { return request.auth.uid in proprietarios(); }
+
+    function viaGoogle() { return request.auth.token.firebase.sign_in_provider == 'google.com'; }
+
+    // Dono do caminho (qualquer conta, no próprio uid) — usado pelo Estuda+, como já é hoje.
+    function donoDoCaminho(uid) { return autenticado() && request.auth.uid == uid; }
+
+    // Chancelaria: dono do caminho + conta autorizada + login Google.
+    function acessoChancelaria(uid) {
+      return donoDoCaminho(uid) && contaAutorizadaChancelaria() && viaGoogle();
+    }
+
+    // ---- Diplomacia/Chancelaria ---------------------------------------------------------------------------------
     match /chancelaria_users/{uid} {
-      allow read, write: if request.auth != null && request.auth.uid == uid;
-      // Estrutura futura (um documento por chave) — ver plano de migração
-      match /dados/{chave} {
-        allow read, write: if request.auth != null && request.auth.uid == uid;
+      allow read, write: if acessoChancelaria(uid);
+
+      match /dados/{chave} {            // estrutura por chave (migração gradual) e o documento de controle
+        allow read, write: if acessoChancelaria(uid);
       }
-      match /backup/{doc} {
-        allow read, write: if request.auth != null && request.auth.uid == uid;
+      match /backup/{doc} {             // cópia de segurança da migração (legado-AAAAMMDD)
+        allow read, write: if acessoChancelaria(uid);
       }
     }
-    match /{document=**} { allow read, write: if false; }
+
+    // ---- Estuda+ (navegador) ------------------------------------------------------------------------------------
+    match /users/{uid} {
+      allow read, write: if donoDoCaminho(uid);
+
+      match /texts/{textoId} {
+        allow read, write: if donoDoCaminho(uid);
+      }
+    }
+
+    // ---- Estuda+ (somente servidor) -----------------------------------------------------------------------------
+    match /vocabNotif/{uid} {
+      allow read, write: if false;
+    }
+
+    // ---- Todo o resto: negado -----------------------------------------------------------------------------------
+    match /{document=**} {
+      allow read, write: if false;
+    }
   }
 }

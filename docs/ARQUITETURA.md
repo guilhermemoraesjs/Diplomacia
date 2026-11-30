@@ -30,8 +30,7 @@ limite e a sincronização falharia silenciosamente. Mitigações adicionadas: a
 Dados e as marcas de pendência. **Solução definitiva sugerida** (não aplicada para não migrar dados de forma
 destrutiva): um documento por chave (`chancelaria_users/{uid}/dados/{chave}`) com migração gradual.
 
-**Regras do Firestore:** não estão no repositório e **não foram alteradas**. Devem permitir ler/escrever
-`chancelaria_users/{uid}` apenas quando `request.auth.uid == uid`. `importador-provas.js` (não carregado pelo
+**Regras do Firestore:** o modelo restritivo está em `infra/firestore.rules` (o UID real nunca fica no repositório) e o procedimento de publicação em `docs/SEGURANCA_FIRESTORE.md`; **o repositório não publica nada**. Chancelaria: só o UID autorizado, com login Google; Estuda+: cada conta no próprio `users/{uid}`. `importador-provas.js` (não carregado pelo
 `index.html`) tem uma “senha” em texto no código — é só um portão de interface de uso interno, não segurança.
 
 ## Armazenamento

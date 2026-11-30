@@ -31,7 +31,7 @@ Se os emuladores não estiverem no ar, as suítes terminam com **código 3 ("Nã
 ## O que é REAL e o que é simulado
 | Real | Simulado / limitação |
 |---|---|
-| Firestore e Auth **do Emulator Suite** (mesmo SDK oficial do navegador, regras de `infra/firestore.rules`) | **Não é o Firebase de produção**: as regras reais do seu projeto não são exercitadas |
+| Firestore e Auth **do Emulator Suite** (mesmo SDK oficial do navegador, regras da variante de testes `infra/emulador/firestore.e2e.rules`; as regras restritivas reais são testadas por `npm run test:rules`) | **Não é o Firebase de produção**: as regras reais do seu projeto não são exercitadas |
 | Service Worker, Cache Storage, IndexedDB e `localStorage` do Chromium | A "publicação" de novas versões é uma cópia temporária do projeto servida em `localhost` |
 | Navegador Chromium com toque e viewports | **iPhone = emulação no Chromium** (viewport/UA/toque), não o Safari/WebKit nem o PWA instalado |
 | Download/upload de arquivos de backup | — |

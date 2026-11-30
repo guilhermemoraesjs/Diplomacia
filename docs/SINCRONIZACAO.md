@@ -61,16 +61,16 @@ para quem passou de 1 MiB), isso **não bloqueia** nada. **Reverter** (botão no
 `estrutura:1`; se os dados não couberem no documento único, a reversão é **recusada** sem perda. Os documentos por chave nunca são apagados automaticamente.
 Pull com regras que ainda negam `dados/`: tratado como "sem subcoleção" (modo legado), sem erro — quem não atualizou as regras não é afetado.
 
-**O que você precisa fazer para usar:** (1) publicar as regras de `infra/firestore.rules` (acrescentam `dados/{chave}` e `backup/{doc}`; **não foram publicadas por mim**);
+**O que você precisa fazer para usar:** (1) publicar as regras de `infra/firestore.rules` pelo procedimento de `docs/SEGURANCA_FIRESTORE.md` (cobrem `dados/{chave}` e `backup/{doc}`; **não foram publicadas por mim**);
 (2) atualizar o app em todos os aparelhos (v1.2.0+); (3) clicar em Migrar num aparelho e acompanhar o painel.
 
 **Compatibilidade:** versões antigas do app continuam lendo/gravando o documento legado; por isso a fase 4 (dupla gravação)
 precisa ser publicada antes de a fase 5 existir. **Duplicações:** evitadas por id determinístico + comparação de `t`.
 
-**Regras de segurança necessárias** (ver `infra/firestore.rules`, usada só no emulador): permitir
+**Regras de segurança necessárias** (modelo em `infra/firestore.rules`; nos testes o emulador usa a variante `infra/emulador/firestore.e2e.rules`, que nunca é publicada): permitir
 `read, write` em `chancelaria_users/{uid}` **e** em `chancelaria_users/{uid}/dados/{chave}` apenas quando
-`request.auth.uid == uid`. As regras de PRODUÇÃO não estão neste repositório e **não foram alteradas**; hoje, se elas só
-cobrem o documento `chancelaria_users/{uid}`, as gravações na subcoleção seriam negadas — é preciso você revisar e
+`request.auth.uid == uid`. As regras de PRODUÇÃO são publicadas à mão no Console (`docs/SEGURANCA_FIRESTORE.md`) e **este repositório não publica nada**; se elas só
+cobrirem o documento `chancelaria_users/{uid}`, as gravações na subcoleção seriam negadas — é preciso você revisar e
 publicar as regras (e validar no emulador com `npm run test:sync`) antes da fase 2.
 
 **Por que o plano original não foi executado às cegas:** a migração depende de (a) atualizar as regras de produção — fora do que posso fazer
