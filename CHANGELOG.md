@@ -1,5 +1,9 @@
 # Changelog
 
+## Segurança do Firestore (Fase 0) — sem mudança no app
+**Regras:** `infra/firestore.rules` agora é o MODELO restritivo (Chancelaria só para o UID autorizado com login Google; Estuda+ só o próprio `users/{uid}`; `vocabNotif` negada ao navegador; resto negado). **Nada foi publicado no Firebase**: a publicação é manual e depende de aprovação (`docs/SEGURANCA_FIRESTORE.md`). O UID real nunca fica no repositório (`scripts/gerar-regras.js`, conferido por `scripts/verificar-regras.js`).
+**Testes:** `tests/rules` (22 contra o emulador + 10 de proteção). Os testes E2E passam a usar `infra/firebase.emulador.json` com a variante `infra/emulador/firestore.e2e.rules` (aberta, só para o emulador, nunca publicável).
+
 ## v1.5.0 — navegação do celular, feedback dos Simulados e atualização no estilo Minha-Leitura
 **Navegação:** a barra inferior do celular agora é Central · Cronograma · **Simulados** · **Flashcards** · Revisão · Mais. Questões passa para a folha "Mais".
 **Simulados (modo Estudo):** o resultado ficou impossível de confundir. Painel grande "Você acertou!" (verde, ✓) ou "Você errou" (vermelho, ✕) com a sua resposta e o gabarito oficial; as alternativas dizem "Sua resposta" e "Gabarito" (com ícones, sem depender só da cor); placar de acertos/erros da sessão; grade de itens verde/vermelha com legenda. Depois do feedback a resposta fica travada (evita trocar por clique acidental) e há "Refazer este item". No modo "Simulado (só no final)" nada muda: sem feedback e com troca de resposta.
