@@ -1,0 +1,99 @@
+{
+  "id": "a05",
+  "tipo": "aula",
+  "titulo": "Paroxítonas",
+  "objetivos": [
+    "Aplicar a regra geral das paroxítonas (sem acento) e saber quais terminações a quebram.",
+    "Memorizar as terminações que exigem acento a partir de uma lógica, e não de uma lista solta.",
+    "Entender o que acontece com o acento no plural.",
+    "Reconhecer a supressão do acento em ideia, heroico e jiboia."
+  ],
+  "secoes": [
+    {
+      "id": "s1",
+      "titulo": "A regra geral: paroxítonas não levam acento",
+      "blocos": [
+        { "t": "p", "x": "As paroxítonas (tônica na penúltima sílaba) são a **maioria esmagadora** das palavras do português. Por isso, a regra geral diz o contrário da regra das proparoxítonas: **em geral, a paroxítona não leva acento gráfico.**" },
+        { "t": "fonte", "x": "Acordo Ortográfico, Base IX, 1º: “As palavras paroxítonas não são em geral acentuadas graficamente”. Os exemplos do texto incluem enjoo, grave, homem, mesa, Tejo, vejo, velho, voo, avanço, floresta, brasileiro, descobrimento, graficamente." },
+        { "t": "regra", "titulo": "Paroxítonas sem acento", "cond": "Tônica na penúltima sílaba e terminação **a, e, o, as, es, os, am, em, ens** (ou outra que não esteja na lista da seção seguinte).", "ex": [], "nao": ["casa|CA-sa", "mesa|ME-sa", "velho|VE-lho", "vejo|VE-jo", "floresta|flo-RES-ta", "avanço|a-VAN-ço", "brasileiro|bra-si-LEI-ro", "descobrimento|des-co-bri-MEN-to", "graficamente|gra-fi-ca-MEN-te", "cantam|CAN-tam", "homem|HO-mem", "jovem|JO-vem", "jovens|JO-vens", "imagem|i-MA-gem", "origem|o-RI-gem", "origens|o-RI-gens", "item|I-tem", "itens|I-tens"], "obs": "Repare: *jovem, homem, imagem, item* terminam em **-em** (com *m*), e o plural **-ens** também não leva acento." }
+      ]
+    },
+    {
+      "id": "s2",
+      "titulo": "As terminações que exigem acento",
+      "blocos": [
+        { "t": "p", "x": "Há um conjunto de terminações em que a paroxítona **leva acento**. Em vez de decorar uma lista, perceba a lógica: são, justamente, as terminações **em que as palavras sem acento seriam oxítonas** (Aula 3). Se a tônica está na penúltima, mas a terminação “pede” a última, a palavra foge ao padrão e a escrita avisa." },
+        { "t": "tabela", "cab": ["Terminação", "Exemplos", "Observação"], "linhas": [
+          ["-**l**", "fácil, útil, amável, fóssil", "Plural em -eis mantém o acento (fáceis)."],
+          ["-**n**", "hífen, pólen, éden, líquen", "O plural em -ens **não** leva acento (hifens)."],
+          ["-**r**", "açúcar, câncer, caráter, líder", "O plural pode mudar a posição da tônica (caracteres)."],
+          ["-**x**, -**ps**", "tórax, látex, bíceps, fórceps", ""],
+          ["-**ã**(s), -**ão**(s)", "ímã, órfã, órfão, órgão, bênção", "A sílaba tônica leva o acento **e** o til continua na última sílaba (órfão: ó + ã)."],
+          ["-**ei**(s)", "jóquei, hóquei, amáveis, fáceis", "Inclui formas verbais: amáreis, fôsseis."],
+          ["-**i**(s)", "júri, táxi, lápis, tênis, oásis", ""],
+          ["-**um**, -**uns**", "álbum, fórum, álbuns", ""],
+          ["-**us**", "vírus, bônus, ônus, ânus", ""],
+          ["-**on**, -**ons**", "próton, elétron, prótons, elétrons", "Seguem a regra do -n."]
+        ] },
+        { "t": "regra", "titulo": "Terminadas em -l, -n, -r, -x, -ps", "cond": "Paroxítonas terminadas em **l, n, r, x** ou **ps** recebem acento.", "ex": ["fácil|FÁ-cil", "útil|Ú-til", "amável|a-MÁ-vel", "fóssil|FÓS-sil", "dócil|DÓ-cil", "réptil|RÉP-til", "volátil|vo-LÁ-til", "imóvel|i-MÓ-vel", "automóvel|au-to-MÓ-vel", "hífen|HÍ-fen", "pólen|PÓ-len", "éden|É-den", "líquen|LÍ-quen", "abdômen|ab-DÔ-men", "açúcar|a-ÇÚ-car", "câncer|CÂN-cer", "caráter|ca-RÁ-ter", "repórter|re-PÓR-ter", "mártir|MÁR-tir", "ímpar|ÍM-par", "cadáver|ca-DÁ-ver", "âmbar|ÂM-bar", "revólver|re-VÓL-ver", "líder|LÍ-der", "tórax|TÓ-rax", "látex|LÁ-tex", "fênix|FÊ-nix", "córtex|CÓR-tex", "ônix|Ô-nix", "bíceps|BÍ-ceps", "fórceps|FÓR-ceps"], "obs": "Base IX, 2º, a e 5º, a: abertas com agudo (amável, fóssil, açúcar, tórax, bíceps) e fechadas com circunflexo (cônsul, pênsil, têxtil, âmbar, câncer, bômbax)." },
+        { "t": "regra", "titulo": "Terminadas em -ã(s) e -ão(s)", "cond": "Paroxítonas terminadas em **ã, ãs, ão, ãos** recebem acento na sílaba tônica.", "ex": ["ímã|Í-mã", "órfã|ÓR-fã", "órfãs|ÓR-fãs", "ímãs|Í-mãs", "órfão|ÓR-fão", "órgão|ÓR-gão", "sótão|SÓ-tão", "bênção|BÊN-ção", "acórdão|a-CÓR-dão", "zângão|ZÂN-gão", "órgãos|ÓR-gãos", "sótãos|SÓ-tãos"], "obs": "Cuidado: *coração, ladrão, sabão* são **oxítonas** terminadas em -ão: só levam o til (o til não é acento tônico)." },
+        { "t": "regra", "titulo": "Terminadas em -ei(s) e -i(s)", "cond": "Paroxítonas terminadas em **ei, eis, i, is** recebem acento.", "ex": ["jóquei|JÓ-quei", "hóquei|HÓ-quei", "pônei|PÔ-nei", "amáveis|a-MÁ-veis", "fáceis|FÁ-ceis", "úteis|Ú-teis", "fósseis|FÓS-seis", "amáreis|a-MÁ-reis", "fizésseis|fi-ZÉS-seis", "devêreis|de-VÊ-reis", "júri|JÚ-ri", "táxi|TÁ-xi", "lápis|LÁ-pis", "tênis|TÊ-nis", "oásis|o-Á-sis", "bílis|BÍ-lis", "íris|Í-ris", "grátis|GRÁ-tis", "cútis|CÚ-tis", "dândi|DÂN-di", "beribéri|be-ri-BÉ-ri", "miosótis|mi-o-SÓ-tis"], "obs": "As formas verbais em **-eis** (amáreis, fizésseis, devêreis) seguem a mesma regra." },
+        { "t": "regra", "titulo": "Terminadas em -um, -uns e -us", "cond": "Paroxítonas terminadas em **um, uns, us** recebem acento.", "ex": ["álbum|ÁL-bum", "fórum|FÓ-rum", "quórum|QUÓ-rum", "álbuns|ÁL-buns", "fóruns|FÓ-runs", "vírus|VÍ-rus", "bônus|BÔ-nus", "ônus|Ô-nus", "ânus|Â-nus", "tônus|TÔ-nus", "húmus|HÚ-mus", "Vênus|VÊ-nus"] },
+        { "t": "regra", "titulo": "Terminadas em -on e -ons", "cond": "Paroxítonas terminadas em **on** ou **ons** recebem acento (seguem a regra do **-n**).", "ex": ["próton|PRÓ-ton", "elétron|e-LÉ-tron", "nêutron|NÊU-tron", "prótons|PRÓ-tons", "elétrons|e-LÉ-trons", "nêutrons|NÊU-trons"], "obs": "Note o contraste com **-ens**: *jovens, itens* não têm acento, mas *prótons, elétrons* têm." },
+        { "t": "divergencia", "x": "A **Nota explicativa do VOLP** (5ª edição, Comissão de Lexicologia e Lexicografia da ABL) registra três interpretações do Acordo que valem para o VOLP: (1) as paroxítonas com os ditongos **éi** e **ói** terminadas em **-r** mantêm o acento (*Méier, destróier*); (2) as paroxítonas com **ôo** terminadas em **-n** mantêm o circunflexo (*herôon*); (3) as paroxítonas terminadas em **-om** recebem acento (*iândom, rádom*). São casos raros, mas ilustram que o VOLP é o guia final em dúvida de grafia." },
+        { "t": "palavras", "rotulo": "Casos da Nota explicativa do VOLP", "itens": ["Méier|MÉ-ier|dif", "destróier|des-TRÓ-ier|dif", "herôon|he-RÔ-on|dif", "rádom|RÁ-dom|dif"] }
+      ]
+    },
+    {
+      "id": "s3",
+      "titulo": "O que acontece com o acento no plural",
+      "blocos": [
+        { "t": "p", "x": "O plural pode **mudar a terminação** e, às vezes, **a posição da tônica**. Por isso, **reclassifique a palavra no plural** antes de acentuar." },
+        { "t": "tabela", "cab": ["Singular", "Plural", "O que aconteceu"], "linhas": [
+          ["fácil (FÁ-cil)", "fáceis (FÁ-ceis)", "Continua paroxítona, agora terminada em *-eis*: mantém o acento."],
+          ["álbum (ÁL-bum)", "álbuns (ÁL-buns)", "Continua paroxítona terminada em *-uns*: mantém."],
+          ["órfão (ÓR-fão)", "órfãos (ÓR-fãos)", "Continua paroxítona terminada em *-ãos*: mantém."],
+          ["açúcar (a-ÇÚ-car)", "açúcares (a-ÇÚ-ca-res)", "Vira **proparoxítona**: mantém, por essa regra."],
+          ["caráter (ca-RÁ-ter)", "caracteres (ca-rac-TE-res)", "A tônica **muda de lugar** e a palavra passa a terminar em *-es*: **perde** o acento."],
+          ["júnior (JÚ-nior)", "juniores (ju-ni-O-res)", "Mesma situação: a tônica se desloca e não há mais acento."],
+          ["hífen (HÍ-fen)", "hifens (HI-fens)", "Termina em *-ens*, que não está na lista: **perde** o acento."],
+          ["jovem, item", "jovens, itens", "Nunca tiveram acento."]
+        ] },
+        { "t": "palavras", "rotulo": "Pares singular/plural", "itens": ["hífen|HÍ-fen", "hifens|HI-fens", "caráter|ca-RÁ-ter", "caracteres|ca-rac-TE-res", "açúcar|a-ÇÚ-car", "açúcares|a-ÇÚ-ca-res", "júnior|JÚ-nior", "juniores|ju-ni-O-res"] },
+        { "t": "divergencia", "x": "O VOLP registra **hífen** com os plurais *hifens* e *hífenes* (a forma *hífens* não é a registrada). Na dúvida, prefira *hifens*." }
+      ]
+    },
+    {
+      "id": "s4",
+      "titulo": "Ditongos ei e oi tônicos: sem acento (Acordo de 1990)",
+      "blocos": [
+        { "t": "p", "x": "Aqui está uma das mudanças mais cobradas do Acordo. Até 2008, escrevia-se *idéia*, *assembléia*, *heróico*, *jibóia*. Hoje, **os ditongos abertos éi e ói das paroxítonas perderam o acento**." },
+        { "t": "regra", "titulo": "Paroxítonas com os ditongos tônicos ei e oi", "cond": "O acento gráfico foi **suprimido** do ditongo tônico *ei* ou *oi* das paroxítonas (porque, nelas, a vogal ora é aberta, ora fechada).", "ex": [], "nao": ["ideia|i-DEI-a", "assembleia|as-sem-BLEI-a", "geleia|ge-LEI-a", "plateia|pla-TEI-a", "europeia|eu-ro-PEI-a", "boia|BOI-a", "joia|JOI-a", "jiboia|ji-BOI-a", "heroico|he-ROI-co", "paranoico|pa-ra-NOI-co", "estoico|es-TOI-co", "alcaloide|al-ca-LOI-de", "apoio|a-POI-o"], "obs": "Base IX, 3º: assembleia, boleia, ideia, aldeia, baleia, cadeia, cheia, meia; coreico, epopeico, onomatopeico, proteico; alcaloide, apoio (do verbo apoiar), apoio (subst.), Azoia, boia, boina, comboio, dezoito, estroina, heroico, introito, jiboia, moina, paranoico, zoina." },
+        { "t": "tabela", "cab": ["Antes (até 2008)", "Agora"], "linhas": [
+          ["idéia", "ideia"], ["assembléia", "assembleia"], ["geléia", "geleia"], ["platéia", "plateia"], ["jibóia", "jiboia"], ["heróico", "heroico"], ["paranóico", "paranoico"], ["estóico", "estoico"], ["alcalóide", "alcaloide"], ["apóio (verbo)", "apoio"]
+        ] },
+        { "t": "alerta", "x": "Esta supressão vale **só para paroxítonas**. Nas oxítonas e nos monossílabos tônicos, o ditongo aberto **mantém** o acento: *papéis, chapéu, herói, troféu, céu, dói* (Aula 7). Compare a família de palavras: **herói** (oxítona, com acento) → **heroico** (paroxítona, sem acento) → **heroína** (he-ro-**Í**-na, com acento por causa do hiato, Aula 8)." },
+        { "t": "pegadinha", "x": "**jóquei** e **hóquei** **mantêm** o acento: não é por causa do ditongo, mas porque terminam em **-ei** (paroxítonas terminadas em -ei levam acento, Base IX, 2º, b). Compare: *ideia* (termina em -a, sem acento) × *jóquei* (termina em -ei, com acento)." }
+      ]
+    },
+    {
+      "id": "s5",
+      "titulo": "Três observações finais",
+      "blocos": [
+        { "t": "lista", "ord": true, "itens": [
+          "**Timbre oscilante.** Poucas paroxítonas têm vogal tônica *e* ou *o* seguida de m/n com timbre que oscila: no Brasil, escrevemos *tênis, pônei, bônus, ônus, fêmur* (Base IX, 2º, a e b, observações). O VOLP registra a forma brasileira.",
+          "**Pretérito perfeito (nós).** O Acordo admite **amámos** (com agudo) para distinguir de *amamos* (Base IX, 4º), mas isso é uma particularidade de variantes em que o timbre difere. **No Brasil, escreve-se *amamos* nos dois tempos.**",
+          "**Casos especiais** com acento circunflexo em paroxítonas (*pôde, têm, vêm, dêmos, fôrma*) serão vistos na Aula 9."
+        ] },
+        { "t": "resolvido", "titulo": "Acentue ou justifique a ausência: *util*, *ideia*, *orgao*, *jovens*, *eletrons*", "enunciado": "Aplique o roteiro (tônica, classificação, regra) a cada palavra.", "passos": [
+          "***útil*:** **Ú**-til. Paroxítona terminada em **-l**: acento agudo.",
+          "***ideia*:** i-**DEI**-a. Paroxítona com ditongo tônico *ei*, terminada em *-a*: **sem acento** (Base IX, 3º).",
+          "***órgão*:** **ÓR**-gão. Paroxítona terminada em **-ão**: acento agudo.",
+          "***jovens*:** **JO**-vens. Paroxítona terminada em **-ens**: **sem acento** (como *jovem*).",
+          "***elétrons*:** e-**LÉ**-trons. Paroxítona terminada em **-ons** (regra do -n): acento agudo."
+        ], "resposta": "útil, ideia, órgão, jovens, elétrons." },
+        { "t": "pense", "q": "*Hífen* tem acento, mas *hifens* não. Explique usando as terminações.", "a": "*Hífen* é paroxítona terminada em **-n**, terminação da lista: leva acento. *Hifens* é paroxítona terminada em **-ens**, que não está na lista (é uma terminação em que o padrão já é paroxítona, como *jovens*): perde o acento." }
+      ]
+    }
+  ]
+}

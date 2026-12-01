@@ -1,0 +1,96 @@
+{
+  "id": "a14",
+  "tipo": "revisao",
+  "titulo": "Revisão ativa: recuperação, fixação e calendário",
+  "objetivos": [
+    "Treinar a recuperação da memória, sem consultar a aula.",
+    "Fixar as regras com pequenas atividades escritas.",
+    "Organizar revisões espaçadas e um caderno de erros."
+  ],
+  "secoes": [
+    {
+      "id": "s1",
+      "titulo": "Como usar esta página",
+      "blocos": [
+        { "t": "p", "x": "Reler a aula dá a **sensação** de domínio, mas fixa pouco. O que fixa é **tentar lembrar** antes de ver a resposta, mesmo errando. Por isso, nos cartões e nas atividades abaixo, a resposta fica **escondida**: responda primeiro (de cabeça ou por escrito) e só depois confira." },
+        { "t": "lista", "ord": true, "itens": [
+          "Leia a pergunta e **responda em voz alta ou por escrito**.",
+          "Clique para ver a resposta e **compare**.",
+          "Anote no **caderno de erros** (seção 4) o que errou, com a regra.",
+          "Volte aos mesmos cartões nos dias sugeridos na seção 3."
+        ] }
+      ]
+    },
+    {
+      "id": "s2",
+      "titulo": "Cartões de recuperação",
+      "blocos": [
+        { "t": "cartoes", "itens": [
+          { "q": "Qual é a diferença entre acento tônico e acento gráfico?", "a": "O **tônico** é a intensidade da pronúncia (fato da fala, existe em toda palavra tônica). O **gráfico** é o sinal escrito (´ ou ^) que só aparece quando uma regra manda, sempre sobre a sílaba tônica." },
+          { "q": "O que é hiato? Dê dois exemplos.", "a": "Duas vogais em **sílabas diferentes**: *sa-ú-de, po-e-ta, co-o-pe-rar*." },
+          { "q": "Como se conta a posição da sílaba tônica?", "a": "A partir da **última** sílaba: última = oxítona; penúltima = paroxítona; antepenúltima = proparoxítona." },
+          { "q": "Todas as proparoxítonas levam acento? Dê exemplos.", "a": "**Sim, sem exceção**: *árvore, público, lâmpada, éramos, ônibus*." },
+          { "q": "O que são proparoxítonas aparentes?", "a": "Paroxítonas terminadas em **ditongo crescente átono** (-ia, -io, -ea, -eo, -oa, -ua, -ue, -uo, -ie), que **recebem acento**: *história, série, água, mágoa, tênue*." },
+          { "q": "Por que *história* leva acento e *alegria* não?", "a": "Em *his-**TÓ**-ria* a tônica está **antes** da terminação átona *-ria*. Em *a-le-**GRI**-a* a tônica é o próprio *i*: paroxítona comum terminada em *-a*." },
+          { "q": "Quais terminações exigem acento nas paroxítonas?", "a": "**l, n, r, x, ps; ã(s), ão(s); ei(s), i(s); um, uns, us; on(s)**. Lembre a lógica: são as terminações em que a palavra sem acento seria oxítona." },
+          { "q": "*Jovens* e *itens* levam acento? Por quê?", "a": "**Não.** São paroxítonas terminadas em **-ens**, terminação em que o padrão já é paroxítona (como em *homens*)." },
+          { "q": "Que oxítonas levam acento?", "a": "As terminadas em **a, e, o** (com ou sem s); as polissílabas em **-em/-ens**; as com ditongo aberto **éi, éu, ói**; e as formas verbais com **lo/la** (*amá-lo*)." },
+          { "q": "Que monossílabos tônicos levam acento?", "a": "Os terminados em **a, e, o** (com ou sem s) e os com ditongo aberto: *já, pé, só, mês, nós, pôs, céu, dói*. Os átonos nunca." },
+          { "q": "Por que *tem* não leva acento e *também* leva?", "a": "A regra do **-em/-ens** vale só para oxítonas **polissílabas**. *Tem* é monossílabo." },
+          { "q": "O que aconteceu com o acento dos ditongos *éi* e *ói* nas paroxítonas?", "a": "Foi **suprimido** (Base IX, 3º): *ideia, assembleia, heroico, jiboia*. Nas oxítonas e monossílabos continua: *papéis, herói, céu*." },
+          { "q": "Compare *herói*, *heroico* e *heroína*.", "a": "*Herói*: oxítona com ditongo aberto (acento). *Heroico*: paroxítona, ditongo *oi* (sem acento). *Heroína*: hiato com *i* tônico sozinho (acento)." },
+          { "q": "Quais são as três condições do acento no *i* e no *u* de hiato?", "a": "(1) o i/u é **tônico**; (2) vem depois de **outra vogal**, em sílaba separada; (3) está **sozinho na sílaba** (ou só com **s**)." },
+          { "q": "Por que *raiz* não leva acento e *raízes* leva?", "a": "Em *ra-**IZ***, o *z* fecha a sílaba do *i*. Em *ra-**Í**-zes*, o *z* passa para a sílaba seguinte e o *i* fica sozinho." },
+          { "q": "Explique a acentuação de *saiu*, *saí* e *saía*.", "a": "*Saiu*: ditongo *iu* depois de vogal, sem acento. *Saí*: *i* tônico final em hiato, com acento. *Saía*: sa-**Í**-a, *i* tônico sozinho, com acento." },
+          { "q": "O que aconteceu com *vôo*, *enjôo*, *lêem* e *vêem*?", "a": "Perderam o circunflexo: **voo, enjoo, leem, veem** (hiatos oo e ee; Base IX, 7º e 8º)." },
+          { "q": "Quais acentos diferenciais permanecem?", "a": "Obrigatórios: **pôr** (×por) e **pôde** (×pode). Facultativos: **fôrma** e **dêmos**. Também **têm/vêm** (plural de ter/vir) e seus compostos (**contêm, mantêm…**)." },
+          { "q": "Diferencie *veem* de *vêm* e *contém* de *contêm*.", "a": "*Veem*: verbo **ver**, sem acento. *Vêm*: verbo **vir**, com circunflexo. *Contém*: singular (agudo). *Contêm*: plural (circunflexo)." },
+          { "q": "Por que *café* tem acento e *cafezinho* não?", "a": "Nos derivados com sufixo iniciado por **z** (e nos advérbios em **-mente**), o acento da base é suprimido (Base XIII). O til permanece." },
+          { "q": "O que o Acordo fez com o trema? Há exceção?", "a": "Suprimiu-o das palavras portuguesas (*tranquilo, frequente*). Permanece em **derivados de nomes próprios estrangeiros** (*mülleriano*)." },
+          { "q": "Qual é a base legal do Acordo Ortográfico no Brasil?", "a": "O **Decreto nº 6.583, de 29/09/2008**, que promulgou o Acordo assinado em Lisboa em 16/12/1990." }
+        ] }
+      ]
+    },
+    {
+      "id": "s3",
+      "titulo": "Atividades de fixação",
+      "blocos": [
+        { "t": "atividade", "titulo": "1. Restaure os acentos", "q": "Reescreva com os acentos corretos: *onibus, saude, alguem, util, heroi, tambem, cafe, voce, historia, ruina, caracter, orgao*.", "a": "ônibus, saúde, alguém, útil, herói, também, café, você, história, ruína, caráter, órgão." },
+        { "t": "atividade", "titulo": "2. Classifique e justifique", "q": "Para cada palavra, diga a classe e a regra do acento (ou da falta de acento): *caju, lápis, público, herói, país, raiz, jóquei, ideia*.", "a": "**caju**: oxítona em -u (sem acento). **lápis**: paroxítona em -is (acento). **público**: proparoxítona (acento). **herói**: oxítona com ditongo aberto (acento). **país**: hiato, i tônico com s (acento). **raiz**: o z fecha a sílaba do i (sem acento). **jóquei**: paroxítona em -ei (acento). **ideia**: paroxítona com ditongo tônico ei (sem acento)." },
+        { "t": "atividade", "titulo": "3. Corrija as frases", "q": "(a) *Eles tem uma idéia.* (b) *Os livros contem erros.* (c) *Ontem ele não pode vir.* (d) *Eles vem de vôo.*", "a": "(a) Eles **têm** uma **ideia**. (b) Os livros **contêm** erros. (c) Ontem ele não **pôde** vir. (d) Eles **vêm** de **voo**." },
+        { "t": "atividade", "titulo": "4. Sem consultar: três exemplos de cada classe", "q": "Escreva, de memória, três palavras oxítonas, três paroxítonas e três proparoxítonas, todas com o acento correto quando necessário. Depois, confira no quadro da Aula 3.", "a": "Resposta livre. Confira: oxítonas (café, jardim, caju), paroxítonas (casa, fácil, lápis), proparoxítonas (árvore, público, lâmpada). O importante é justificar o acento ou a falta dele de cada uma." },
+        { "t": "atividade", "titulo": "5. Monte o seu quadro", "q": "Sem olhar a Aula 12, desenhe o quadro das terminações que acentuam as paroxítonas e das que acentuam as oxítonas, com um exemplo de cada. Depois compare.", "a": "Paroxítonas: l, n, r, x, ps; ã(s), ão(s); ei(s), i(s); um/uns/us; on(s). Oxítonas e monossílabos: a, e, o (com ou sem s); em/ens (polissílabas); éi, éu, ói; verbo + lo/la. Se faltou alguma linha, ela entra no seu caderno de erros." },
+        { "t": "atividade", "titulo": "6. Explique em voz alta", "q": "Explique para si mesmo (ou para alguém), com suas palavras, por que *raiz* não leva acento e *raízes* leva, e por que *saiu* não leva e *saí* leva.", "a": "*Raiz*: o z fecha a sílaba do i. *Raízes*: o z passa para a sílaba seguinte e o i fica sozinho (hiato). *Saiu*: ditongo iu depois de vogal. *Saí*: i tônico final em hiato. Se você conseguiu explicar sem consultar, a regra está fixada." }
+      ]
+    },
+    {
+      "id": "s4",
+      "titulo": "Calendário de revisão espaçada",
+      "blocos": [
+        { "t": "p", "x": "Revisões **espaçadas** (em intervalos crescentes) fixam muito mais do que uma única maratona. Um calendário simples a partir do dia em que você terminou a unidade (D0):" },
+        { "t": "tabela", "cab": ["Quando", "O que fazer", "Duração"], "linhas": [
+          ["**D+1**", "Cartões 1 a 10, sem consultar a aula.", "10 min"],
+          ["**D+3**", "Cartões 11 a 22 e a atividade 1 (restaurar acentos).", "15 min"],
+          ["**D+7**", "Refazer **só as questões erradas** do nível básico e do intermediário, e as atividades 2 e 3.", "20 min"],
+          ["**D+15**", "Exercícios avançados e do nível CACD; atividade 5 (montar o quadro de memória).", "30 min"],
+          ["**D+30**", "Releitura da Aula 12 (resumo) e uma bateria de 20 itens misturados, cronometrada.", "30 min"]
+        ] },
+        { "t": "alerta", "x": "Esta unidade **não cria revisões automáticas** na Revisão espaçada nem nos Flashcards da plataforma. Se quiser, use esses módulos manualmente para as palavras e regras que mais erra. A integração com eles pode ser definida para as próximas unidades." }
+      ]
+    },
+    {
+      "id": "s5",
+      "titulo": "O caderno de erros",
+      "blocos": [
+        { "t": "p", "x": "Quase todo mundo erra sempre as **mesmas** dez ou quinze palavras. Em vez de refazer tudo, **registre os seus erros** e foque neles. Use um quadro como este (em papel ou em um documento) e reveja a coluna “regra” nas datas do calendário:" },
+        { "t": "tabela", "cab": ["Palavra errada", "Forma correta", "Regra (classe + condição)", "Aula", "Acertei na 2ª vez?"], "linhas": [
+          ["tem (eles)", "têm", "plural de ter: circunflexo", "9", ""],
+          ["idéia", "ideia", "paroxítona com ditongo tônico ei: sem acento", "5 e 7", ""],
+          ["raíz", "raiz", "o z fecha a sílaba do i: sem acento", "8", ""],
+          ["…", "…", "…", "…", ""]
+        ], "leg": "Os três primeiros são exemplos de preenchimento. Os seus erros ficam em branco até você errar." },
+        { "t": "fonte", "x": "As técnicas de recuperação ativa e de revisão espaçada são recomendações pedagógicas gerais, não regras do Acordo Ortográfico. O calendário é uma sugestão, não um dado oficial: ajuste-o à sua rotina e ao tempo até a prova." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "a01",
+  "tipo": "aula",
+  "titulo": "Introdução: acento tônico e acento gráfico",
+  "objetivos": [
+    "Dizer o que é acentuação gráfica e para que ela serve.",
+    "Distinguir acento tônico (pronúncia) de acento gráfico (escrita).",
+    "Explicar por que só algumas palavras recebem acento gráfico.",
+    "Saber o que será estudado nas próximas aulas e como estudar."
+  ],
+  "secoes": [
+    {
+      "id": "s1",
+      "titulo": "O que é acentuação gráfica",
+      "blocos": [
+        { "t": "p", "x": "Em português, algumas palavras trazem um pequeno sinal sobre uma vogal: *café*, *você*, *saída*, *órfão*. Esses sinais fazem parte da **ortografia**: aparecem na escrita, não na fala, e seguem regras fixadas pelo Acordo Ortográfico da Língua Portuguesa, em vigor no Brasil." },
+        { "t": "def", "termo": "Acentuação gráfica", "x": "Emprego, na escrita, de sinais colocados sobre certas vogais para indicar qual é a sílaba tônica da palavra e, em alguns casos, se a vogal tem timbre aberto ou fechado." },
+        { "t": "h", "x": "Os sinais que você vai encontrar" },
+        { "t": "tabela", "cab": ["Sinal", "Nome", "Para que serve", "Exemplos"], "linhas": [
+          ["´", "acento agudo", "Marca a sílaba tônica quando a vogal é aberta (á, é, ó) e também as vogais **i** e **u** tônicas de certos hiatos (í, ú).", "café, avó, saída, baú"],
+          ["^", "acento circunflexo", "Marca a sílaba tônica quando a vogal é fechada (â, ê, ô).", "você, avô, lâmpada"],
+          ["`", "acento grave", "Indica a **crase** (a + a). Não marca sílaba tônica. É assunto de outra unidade.", "à, àquele"],
+          ["~", "til", "Sinal de nasalidade (ã, õ). Não é acento tônico: pode estar numa sílaba átona.", "irmã, mãe, órfão"],
+          ["¨", "trema", "Foi **suprimido** das palavras portuguesas pelo Acordo (Base XIV).", "antes: tranqüilo; hoje: tranquilo"],
+          ["ç", "cedilha", "É a letra *c* com valor de /s/ antes de *a*, *o*, *u*. Não é acento.", "cabeça"]
+        ], "leg": "Nesta unidade, o foco é o acento agudo e o circunflexo. Os demais aparecem só para você não os confundir." }
+      ]
+    },
+    {
+      "id": "s2",
+      "titulo": "Acento tônico × acento gráfico",
+      "blocos": [
+        { "t": "p", "x": "As duas expressões parecem iguais, mas descrevem coisas diferentes. Misturá-las é o erro de base de quem “não pega” a acentuação." },
+        { "t": "def", "termo": "Acento tônico", "x": "Maior intensidade com que se pronuncia uma sílaba da palavra. É um fato **da fala**: toda palavra de duas ou mais sílabas tem exatamente uma sílaba tônica, mesmo que não haja nenhum sinal escrito." },
+        { "t": "def", "termo": "Acento gráfico", "x": "Sinal **escrito** (´ ou ^) que o Acordo manda colocar sobre a vogal da sílaba tônica de certas palavras." },
+        { "t": "tabela", "cab": ["", "Acento tônico", "Acento gráfico"], "linhas": [
+          ["Natureza", "Fonética (pronúncia)", "Ortográfica (escrita)"],
+          ["Onde existe", "Em toda palavra tônica, sempre", "Só em algumas palavras, quando uma regra manda"],
+          ["Como percebê-lo", "Ouvindo e pronunciando", "Olhando para a palavra escrita"],
+          ["Exemplos", "**CA**sa, ca**FÉ**, jar**DIM**", "ca**fé** (tem), casa e jardim (não têm)"]
+        ] },
+        { "t": "atencao", "x": "A regra de ouro: **a sílaba que recebe acento gráfico (agudo ou circunflexo) é sempre a tônica; mas nem toda sílaba tônica recebe acento gráfico.** O acento gráfico nunca *muda* a tônica; ele apenas a *registra*." },
+        { "t": "palavras", "rotulo": "Tônica sem acento gráfico (a escrita não precisa avisar)", "itens": ["casa|CA-sa", "livro|LI-vro", "jardim|jar-DIM", "cantar|can-TAR", "mesa|ME-sa"] },
+        { "t": "palavras", "rotulo": "Tônica com acento gráfico (a escrita avisa)", "itens": ["café|ca-FÉ", "árvore|ÁR-vo-re", "órfão|ÓR-fão", "saída|sa-Í-da", "você|vo-CÊ"] },
+        { "t": "pense", "q": "A palavra *jardim* tem acento tônico? E acento gráfico?", "a": "Tem acento tônico (jar-**DIM**: a tônica é a última sílaba), mas **não** tem acento gráfico, porque nenhuma regra de acentuação o exige." }
+      ]
+    },
+    {
+      "id": "s3",
+      "titulo": "Por que o acento gráfico existe",
+      "blocos": [
+        { "t": "p", "x": "Se a escrita marcasse a sílaba tônica de **todas** as palavras, os textos ficariam carregados de sinais. O sistema ortográfico adota uma economia: parte do princípio de que a maioria das palavras segue um **padrão previsível** e só coloca acento gráfico quando a palavra *foge* desse padrão." },
+        { "t": "h", "x": "O padrão de tonicidade (modelo didático)" },
+        { "t": "tabela", "cab": ["Se a palavra termina em…", "…a tônica costuma ser a…", "Exemplos sem acento"], "linhas": [
+          ["a, e, o (com ou sem s), am, em, ens", "penúltima sílaba", "casa, mesa, livros, cantam, homem, jovens"],
+          ["consoante (l, r, z…), i(s), u(s), im, um, ã, ão", "última sílaba", "papel, cantar, feliz, jardim, atum, irmã, coração"]
+        ], "leg": "É uma **tendência** para entender a lógica do sistema, não uma regra de prova. As regras que valem são as das próximas aulas." },
+        { "t": "p", "x": "Veja como o acento gráfico “avisa” a exceção ao padrão:" },
+        { "t": "lista", "ord": false, "itens": [
+          "**café** termina em *e* (o padrão seria a penúltima), mas a tônica é a última: o acento gráfico avisa. Já **casa** segue o padrão e dispensa o sinal.",
+          "**fácil** termina em consoante (o padrão seria a última), mas a tônica é a penúltima: o acento avisa.",
+          "**lâmpada** tem a tônica na antepenúltima sílaba, posição que não é padrão em nenhuma terminação: por isso, como você verá, **todas** as palavras assim recebem acento."
+        ] },
+        { "t": "h", "x": "Os motivos do acento gráfico" },
+        { "t": "lista", "ord": true, "itens": [
+          "**Indicar a tônica fora do padrão** (café, fácil, lâmpada).",
+          "**Indicar o timbre** da vogal: agudo para a vogal aberta, circunflexo para a fechada (avó × avô).",
+          "**Separar vogais em hiato**, quando *i* ou *u* são tônicos (saída, baú).",
+          "**Distinguir** pouquíssimos pares de palavras iguais na escrita (pôde × pode), resquício de um sistema que o Acordo simplificou."
+        ] },
+        { "t": "fonte", "x": "Base IX do Acordo Ortográfico: “As palavras paroxítonas não são em geral acentuadas graficamente”. Em outras palavras: o acento gráfico é a **exceção** na escrita das paroxítonas, que são a maioria das palavras do português." }
+      ]
+    },
+    {
+      "id": "s4",
+      "titulo": "Pronúncia, tonicidade e escrita",
+      "blocos": [
+        { "t": "p", "x": "Para acentuar bem, você vai sempre percorrer o mesmo caminho: **pronunciar** a palavra, **achar a sílaba tônica**, **classificar** a palavra pela posição dessa sílaba e, só então, **consultar a regra**. A escrita vem por último." },
+        { "t": "tabela", "cab": ["Etapa", "Pergunta", "Exemplo: *saída*"], "linhas": [
+          ["1. Pronúncia", "Como eu falo a palavra?", "sa-**í**-da"],
+          ["2. Tonicidade", "Qual sílaba é a tônica?", "a segunda: **í**"],
+          ["3. Classificação", "Em que posição está a tônica?", "penúltima: paroxítona"],
+          ["4. Regra", "O que a regra diz para esse caso?", "*i* tônico de hiato, sozinho na sílaba: leva acento agudo"]
+        ] },
+        { "t": "h", "x": "O acento também mostra o timbre" },
+        { "t": "p", "x": "O agudo e o circunflexo dizem algo sobre o som da vogal. Compare **avó** (vogal aberta, /ɔ/) e **avô** (vogal fechada, /o/): são palavras diferentes e o acento mostra a diferença de timbre. O mesmo ocorre com **café** (vogal final aberta, acento agudo) e **você** (vogal final fechada, acento circunflexo)." },
+        { "t": "divergencia", "x": "O timbre pode variar entre regiões e entre Brasil e Portugal, e o Acordo admite grafias diferentes conforme a pronúncia culta (por exemplo, *econômico* no Brasil e *económico* em Portugal; Base XI, 3º). Neste curso, seguimos a **norma brasileira** registrada no VOLP." },
+        { "t": "resolvido", "titulo": "Por que *café* leva acento gráfico e *casa* não?", "enunciado": "Explique a diferença usando os conceitos desta aula.", "passos": [
+          "**Pronúncia e tônica:** ca-**FÉ** (tônica na última sílaba) e **CA**-sa (tônica na penúltima).",
+          "**Padrão pela terminação:** palavras terminadas em *e* ou *a* costumam ser paroxítonas (tônica na penúltima).",
+          "**Comparação:** *casa* segue o padrão; *café* foge dele (termina em *e*, mas é oxítona).",
+          "**Conclusão:** só *café* precisa de acento gráfico, e ele é agudo porque o *e* tônico é aberto."
+        ], "resposta": "*Café* leva acento porque sua tônica foge do padrão; *casa* segue o padrão e dispensa o sinal." }
+      ]
+    },
+    {
+      "id": "s5",
+      "titulo": "Mapa da unidade e como estudar",
+      "blocos": [
+        { "t": "p", "x": "Esta unidade é a primeira parte do item oficial **1.1 do edital (Sistema gráfico: ortografia, acentuação e pontuação; legibilidade)**. Ela cobre **somente a acentuação gráfica**; ortografia, pontuação e legibilidade terão unidades próprias." },
+        { "t": "lista", "ord": true, "itens": [
+          "**Introdução** (esta aula).",
+          "**Pré-requisito I:** sílabas e encontros vocálicos.",
+          "**Pré-requisito II:** sílaba tônica e classificação das palavras.",
+          "**Proparoxítonas** e proparoxítonas aparentes.",
+          "**Paroxítonas.**",
+          "**Oxítonas e monossílabos tônicos.**",
+          "**Ditongos abertos** (éi, éu, ói).",
+          "**Hiatos** (i e u tônicos; oo e ee).",
+          "**Acentos diferenciais** e formas verbais especiais.",
+          "**O Acordo Ortográfico:** o que mudou.",
+          "**Exceções, casos especiais e erros frequentes.**",
+          "**Resumo de revisão** (quadro).",
+          "**Exercícios** (básico, intermediário, avançado e nível CACD).",
+          "**Revisão ativa.**"
+        ] },
+        { "t": "h", "x": "Como aproveitar" },
+        { "t": "lista", "ord": false, "itens": [
+          "Estude as aulas **na ordem**. As regras das aulas 4 a 8 dependem dos conceitos das aulas 2 e 3.",
+          "Quando aparecer **Pense antes de ver**, responda mentalmente (ou por escrito) antes de abrir a resposta. Lembrar com esforço fixa mais do que reler.",
+          "Marque cada aula como concluída ao terminar; a unidade mostra o seu avanço.",
+          "Só faça os exercícios depois das aulas 1 a 11; depois use a revisão ativa em intervalos de dias (a Aula 14 sugere um calendário)."
+        ] },
+        { "t": "fonte", "x": "As regras seguem o texto do **Acordo Ortográfico da Língua Portuguesa** (Bases VII a XIV, promulgado no Brasil pelo Decreto nº 6.583/2008) e o **VOLP** da Academia Brasileira de Letras. A lista completa de fontes, com as divergências registradas, está na página da unidade." }
+      ]
+    }
+  ]
+}

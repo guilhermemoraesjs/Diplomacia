@@ -1,0 +1,13 @@
+{
+ "versao": 1,
+ "unidades": [
+  {
+   "id": "lp-acentuacao",
+   "disciplina": "lp",
+   "titulo": "Acentuação gráfica",
+   "itemOficial": "lp.1.1",
+   "desdobramento": "lp.1.1.d1",
+   "arquivo": "lp-acentuacao/unidade.json"
+  }
+ ]
+}

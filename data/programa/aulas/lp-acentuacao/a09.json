@@ -1,0 +1,91 @@
+{
+  "id": "a09",
+  "tipo": "aula",
+  "titulo": "Acentos diferenciais e formas verbais especiais",
+  "objetivos": [
+    "Dizer o que é acento diferencial e quais foram suprimidos pelo Acordo.",
+    "Escrever corretamente pôr × por e pôde × pode.",
+    "Distinguir tem/têm, vem/vêm e os compostos (contém/contêm, mantém/mantêm).",
+    "Distinguir veem (ver) de vêm (vir)."
+  ],
+  "secoes": [
+    {
+      "id": "s1",
+      "titulo": "O que é acento diferencial e o que o Acordo suprimiu",
+      "blocos": [
+        { "t": "def", "termo": "Acento diferencial", "x": "Acento gráfico usado não porque a regra geral o exija, mas para **distinguir duas palavras escritas com as mesmas letras** (homógrafas): *pára* (verbo) × *para* (preposição); *pêlo* × *pelo*; *pólo* × *polo*." },
+        { "t": "p", "x": "Antes do Acordo, havia vários acentos diferenciais. O Acordo (Base IX, 9º e 10º) **suprimiu a maioria**, com o argumento de que o **contexto** basta para o leitor distinguir as palavras. A Nota explicativa do VOLP lembra que isso já tinha ocorrido em Portugal em 1945 (*sede* ê e *sede* é) e no Brasil em 1971, e que o Acordo **estendeu** a lógica." },
+        { "t": "tabela", "cab": ["Antes (diferencial)", "Agora", "Distinção pelo contexto"], "linhas": [
+          ["pára (verbo)", "**para**", "*Ele para o carro.* / *Ele foi para casa.*"],
+          ["péla(s) (verbo *pelar*)", "**pela(s)**", "*Ele pela a fruta.* / *Passou pela rua.*"],
+          ["pêlo(s) (substantivo)", "**pelo(s)**", "*O pelo do gato.* / *Passou pelo caminho.*"],
+          ["pólo(s)", "**polo(s)**", "*O polo norte.*"],
+          ["pêra", "**pera**", "*A pera está madura.*"]
+        ], "leg": "Base IX, 9º (para, pela(s), pelo(s), polo(s)) e VOLP (pera)." },
+        { "t": "palavras", "rotulo": "Sem acento diferencial desde 2009", "itens": ["para|PA-ra", "pela|PE-la", "pelo|PE-lo", "polo|PO-lo", "pera|PE-ra"] },
+        { "t": "p", "x": "Também **não** têm acento as homógrafas de timbre diferente, como em *acerto* (substantivo, ê) × *acerto* (verbo, é); *acordo* (ô) × *acordo* (ó); *cerca*, *coro*, *deste*, *fora*, *piloto*; e as oxítonas *cor* (ô) × *de cor* (ó), *colher* (ê, verbo) × *colher* (é, substantivo) (Base IX, 10º; Base VIII, 3º)." },
+        { "t": "palavras", "rotulo": "Homógrafas heterofônicas (sem acento)", "itens": ["acordo|a-COR-do", "cerca|CER-ca", "coro|CO-ro", "deste|DES-te", "fora|FO-ra", "piloto|pi-LO-to", "cor|COR", "colher|co-LHER"] }
+      ]
+    },
+    {
+      "id": "s2",
+      "titulo": "Os que permanecem: pôr × por e pôde × pode",
+      "blocos": [
+        { "t": "p", "x": "Sobreviveram **dois** acentos diferenciais obrigatórios, e dois facultativos." },
+        { "t": "tabela", "cab": ["Par", "Qual leva acento", "Em frase", "Base"], "linhas": [
+          ["**pôr** × **por**", "o **verbo** *pôr* (infinitivo)", "*Vou **pôr** a mesa **por** você.*", "VIII, 3º (obrigatório)"],
+          ["**pôde** × **pode**", "o **pretérito perfeito** (3ª pessoa do singular)", "*Ontem não **pôde**; hoje **pode**.*", "IX, 6º, a (obrigatório)"],
+          ["**fôrma** × **forma**", "o substantivo *fôrma* (molde) – **facultativo**", "*A **fôrma** do bolo.* / *A **forma** do bolo.*", "IX, 6º, b (facultativo)"],
+          ["**dêmos** × **demos**", "o presente do subjuntivo (1ª pessoa do plural) – **facultativo**", "*Que nós **dêmos** (ou **demos**) apoio.*", "IX, 6º, b (facultativo)"]
+        ] },
+        { "t": "palavras", "rotulo": "Pares com acento diferencial", "itens": ["pôr|PÔR|dif", "por|POR", "pôde|PÔ-de|dif", "pode|PO-de", "fôrma|FÔR-ma|dif", "forma|FOR-ma", "dêmos|DÊ-mos|dif", "demos|DE-mos"] },
+        { "t": "alerta", "x": "**Só o infinitivo *pôr* leva acento.** Os verbos derivados de *pôr* (*compor, repor, dispor, supor, expor, opor*) **não** o levam, porque terminam em *-r* e são oxítonas comuns. O acento volta, por regra geral, nas formas terminadas em vogal: *pôs, compôs, repôs, dispôs* (monossílabos e oxítonas em -os)." },
+        { "t": "pegadinha", "x": "A palavra **pôde** é a única forma verbal de poder que leva acento: a do pretérito perfeito (*ele **pôde***). Nas demais, não há acento (*ele pode, eles podem, eu pude*). Sem o acento, *pode* é o presente: *Hoje ele pode; ontem ele **pôde***." },
+        { "t": "p", "x": "Quanto ao **facultativo**, a banca pode considerar corretas as duas grafias de *fôrma/forma* e *dêmos/demos*. O mais seguro, na prova, é reconhecer que são **facultativas** e **não** tratar a ausência do acento como erro. Na redação, escolha **forma** e **demos** (sem acento), que são as formas mais usadas." },
+        { "t": "divergencia", "x": "O Acordo admite também **amámos** (com agudo) para distinguir do presente *amamos* (Base IX, 4º), mas a ressalva é de variantes em que o timbre da vogal difere. **No Brasil, o uso é *amamos* para os dois tempos**, e o VOLP brasileiro não registra a forma com acento." }
+      ]
+    },
+    {
+      "id": "s3",
+      "titulo": "têm e vêm (e os compostos de ter e vir)",
+      "blocos": [
+        { "t": "p", "x": "As formas da 3ª pessoa do **plural** do presente do indicativo de **ter** e **vir** levam **circunflexo**: *eles **têm***, *eles **vêm***. No **singular**, sem acento: *ele **tem***, *ele **vem***. A mesma lógica vale para os verbos **compostos**, com uma diferença: no singular, as oxítonas **levam agudo** (*contém, mantém*) por serem oxítonas em *-em*; no plural, levam **circunflexo** (*contêm, mantêm*)." },
+        { "t": "tabela", "cab": ["Verbo", "Singular (ele)", "Plural (eles)"], "linhas": [
+          ["ter", "ele **tem**", "eles **têm**"],
+          ["vir", "ele **vem**", "eles **vêm**"],
+          ["conter", "ele **contém**", "eles **contêm**"],
+          ["manter", "ele **mantém**", "eles **mantêm**"],
+          ["deter", "ele **detém**", "eles **detêm**"],
+          ["obter", "ele **obtém**", "eles **obtêm**"],
+          ["abster-se", "ele **abstém**-se", "eles **abstêm**-se"],
+          ["entreter", "ele **entretém**", "eles **entretêm**"],
+          ["convir", "ele **convém**", "eles **convêm**"],
+          ["advir", "ele **advém**", "eles **advêm**"],
+          ["intervir", "ele **intervém**", "eles **intervêm**"],
+          ["provir", "ele **provém**", "eles **provêm**"],
+          ["sobrevir", "ele **sobrevém**", "eles **sobrevêm**"]
+        ], "leg": "Base IX, 5º, c (têm, vêm e compostos) e Base VIII, 1º, c (oxítonas em -ém, com exceção das formas da 3ª pessoa do plural dos compostos de ter e vir)." },
+        { "t": "palavras", "rotulo": "ter e vir", "itens": ["tem|TEM", "têm|TÊM|dif", "vem|VEM", "vêm|VÊM|dif"] },
+        { "t": "palavras", "rotulo": "Compostos: singular (agudo) e plural (circunflexo)", "itens": ["contém|con-TÉM", "contêm|con-TÊM|dif", "mantém|man-TÉM", "mantêm|man-TÊM|dif", "detém|de-TÉM", "detêm|de-TÊM|dif", "obtém|ob-TÉM", "obtêm|ob-TÊM|dif", "convém|con-VÉM", "convêm|con-VÊM|dif", "advém|ad-VÉM", "advêm|ad-VÊM|dif", "intervém|in-ter-VÉM", "intervêm|in-ter-VÊM|dif", "provém|pro-VÉM", "provêm|pro-VÊM|dif", "sobrevém|so-bre-VÉM", "sobrevêm|so-bre-VÊM|dif", "entretém|en-tre-TÉM", "entretêm|en-tre-TÊM|dif", "abstém|abs-TÉM", "abstêm|abs-TÊM|dif"] },
+        { "t": "fonte", "x": "Base IX, 5º, c: as formas *têm* e *vêm* “são foneticamente paroxítonas” e recebem o circunflexo para se distinguirem de *tem* e *vem*; o mesmo vale para os compostos (*abstêm, advêm, contêm, convêm, detêm, entretêm, intervêm, mantêm, obtêm, provêm, sobrevêm*). As antigas grafias *têem, vêem, detêem, intervêem, mantêem, provêem* foram preteridas." },
+        { "t": "h", "x": "A pegadinha: veem × vêm" },
+        { "t": "p", "x": "**veem** é a 3ª pessoa do plural de **ver** (*eles veem*), e **vêm** é a de **vir** (*eles vêm*). São escritas diferentes, e só **vêm** tem circunflexo. O mesmo vale para **leem** (ler) e **creem** (crer): sem acento." },
+        { "t": "tabela", "cab": ["Verbo", "Forma (eles)", "Acento?"], "linhas": [
+          ["ver", "**veem**", "sem acento (hiato *ee*, Aula 8)"],
+          ["vir", "**vêm**", "circunflexo (Base IX, 5º, c)"],
+          ["ler", "**leem**", "sem acento"],
+          ["crer", "**creem**", "sem acento"],
+          ["ter", "**têm**", "circunflexo"],
+          ["conter", "**contêm**", "circunflexo"]
+        ] },
+        { "t": "resolvido", "titulo": "Complete com a forma correta", "enunciado": "(1) Os diplomatas ___ (ver) o problema, e os ministros ___ (vir) a Brasília. (2) A resolução ___ (conter) dois artigos, e as resoluções ___ (conter) outros. (3) Ontem ele não ___ (poder) comparecer. (4) Vou ___ (pôr) o livro ___ ele (preposição).", "passos": [
+          "**(1)** *ver* → **veem** (3ª pessoa do plural, hiato *ee*, sem acento); *vir* → **vêm** (circunflexo).",
+          "**(2)** singular → **contém** (agudo, oxítona em -ém); plural → **contêm** (circunflexo).",
+          "**(3)** pretérito perfeito → **pôde** (com circunflexo).",
+          "**(4)** infinitivo → **pôr** (com circunflexo); preposição → **por** (sem acento)."
+        ], "resposta": "(1) veem / vêm; (2) contém / contêm; (3) pôde; (4) pôr / por." },
+        { "t": "pense", "q": "Por que *tem* (singular) não leva acento e *contém* (singular) leva?", "a": "*Tem* é monossílabo terminado em -em: monossílabos em -em **não** são acentuados. *Contém* é oxítona **polissílaba** terminada em -em: leva acento agudo (Aula 6). No plural, *têm* e *contêm* recebem circunflexo, regra especial das formas de *ter* e *vir*." }
+      ]
+    }
+  ]
+}

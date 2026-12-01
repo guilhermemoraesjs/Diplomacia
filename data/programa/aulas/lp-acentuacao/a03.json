@@ -1,0 +1,87 @@
+{
+  "id": "a03",
+  "tipo": "aula",
+  "titulo": "Pré-requisito II: sílaba tônica e classificação das palavras",
+  "objetivos": [
+    "Encontrar a sílaba tônica de qualquer palavra.",
+    "Classificar palavras em oxítonas, paroxítonas e proparoxítonas.",
+    "Distinguir monossílabos tônicos de monossílabos átonos.",
+    "Usar a terminação da palavra como pista (e saber quando ela engana)."
+  ],
+  "secoes": [
+    {
+      "id": "s1",
+      "titulo": "Sílaba tônica e sílabas átonas",
+      "blocos": [
+        { "t": "p", "x": "Você já sabe que toda palavra com duas ou mais sílabas tem **uma** sílaba tônica. As demais são **átonas**: as que vêm antes da tônica são **pretônicas**; as que vêm depois, **postônicas**." },
+        { "t": "tabela", "cab": ["Palavra", "Pretônicas", "Tônica", "Postônicas"], "linhas": [
+          ["caderno", "ca", "**der**", "no"],
+          ["sabiá", "sa-bi", "**á**", "—"],
+          ["árvore", "—", "**ár**", "vo-re"],
+          ["universidade", "u-ni-ver-si", "**da**", "de"]
+        ] },
+        { "t": "alerta", "x": "Só existe **uma** tônica por palavra. Se você sentiu duas, uma delas é um **acento secundário**, comum em palavras longas (u-ni-**ver**-si-**DA**-de). Ele não interessa à acentuação gráfica: vale só a tônica principal." }
+      ]
+    },
+    {
+      "id": "s2",
+      "titulo": "Oxítonas, paroxítonas e proparoxítonas",
+      "blocos": [
+        { "t": "p", "x": "A classificação depende só da **posição da sílaba tônica, contada a partir do fim da palavra**. O ponto de partida é sempre a **última** sílaba." },
+        { "t": "tabela", "cab": ["Classe", "Onde está a tônica", "Para lembrar", "Exemplos"], "linhas": [
+          ["**Oxítona**", "na **última** sílaba", "*oxi-* = “agudo”; a tônica está no fim", "ca-**fé**, can-**tar**, jar-**dim**, sa-bi-**á**"],
+          ["**Paroxítona**", "na **penúltima** sílaba", "*para-* = “ao lado de” (da última)", "**ca**-sa, **fá**-cil, **ór**-fão, **lá**-pis"],
+          ["**Proparoxítona**", "na **antepenúltima** sílaba", "*pro-* = “antes de”", "**ár**-vo-re, **pú**-bli-co, **lâm**-pa-da"]
+        ], "leg": "Os prefixos vêm do grego. A utilidade é só mnemônica: *oxi-*, última; *para-*, penúltima; *pro-*, antepenúltima." },
+        { "t": "palavras", "rotulo": "Oxítonas", "itens": ["café|ca-FÉ", "sabiá|sa-bi-Á", "jardim|jar-DIM", "cantar|can-TAR", "paletó|pa-le-TÓ", "também|tam-BÉM", "papel|pa-PEL", "urubu|u-ru-BU"] },
+        { "t": "palavras", "rotulo": "Paroxítonas", "itens": ["casa|CA-sa", "fácil|FÁ-cil", "açúcar|a-ÇÚ-car", "órfão|ÓR-fão", "lápis|LÁ-pis", "jovem|JO-vem", "homens|HO-mens", "cantam|CAN-tam", "história|his-TÓ-ria"] },
+        { "t": "palavras", "rotulo": "Proparoxítonas", "itens": ["árvore|ÁR-vo-re", "máquina|MÁ-qui-na", "público|PÚ-bli-co", "exército|e-XÉR-ci-to", "lâmpada|LÂM-pa-da", "ônibus|Ô-ni-bus", "pântano|PÂN-ta-no", "sábado|SÁ-ba-do", "médico|MÉ-di-co"] },
+        { "t": "atencao", "x": "Em **história**, a terminação *-ria* conta como **uma** sílaba (ditongo crescente, Aula 2). Por isso *his-**tó**-ria* é **paroxítona** (tônica na penúltima), mas, na hora de acentuar, ela se comporta como uma proparoxítona “aparente” (Aula 4)." }
+      ]
+    },
+    {
+      "id": "s3",
+      "titulo": "Como descobrir a sílaba tônica",
+      "blocos": [
+        { "t": "p", "x": "Se a palavra já tem acento gráfico, a tônica está na sílaba acentuada. Quando não tem, você precisa **ouvir** a palavra. Três técnicas simples:" },
+        { "t": "lista", "ord": true, "itens": [
+          "**Chamar à distância.** Imagine chamar alguém pelo nome ou dizer a palavra em voz alta, prolongando-a: *caféééé*, *cadernooo*. A sílaba que se alonga é a tônica.",
+          "**Deslocar a ênfase.** Pronuncie a palavra com a ênfase em cada sílaba, uma de cada vez. Só uma versão soará natural.",
+          "**Comparar pares.** Palavras iguais na escrita podem diferir só pela tônica. A pronúncia revela a diferença (*sabia*, *sábia*, *sabiá*)."
+        ] },
+        { "t": "palavras", "rotulo": "Mesmas letras, tônicas diferentes", "itens": ["sabia|sa-BI-a", "sábia|SÁ-bia", "sabiá|sa-bi-Á"] },
+        { "t": "p", "x": "Na verdade, as três palavras acima têm grafias diferentes por causa justamente da acentuação gráfica: *sabia* (verbo *saber*, no imperfeito), *sábia* (feminino de *sábio*) e *sabiá* (a ave). O acento aparece para mostrar onde a tônica está." },
+        { "t": "h", "x": "A terminação como pista (para palavras sem acento)" },
+        { "t": "p", "x": "Palavras **sem acento gráfico** obedecem ao padrão que vimos na Aula 1. Isso permite “adivinhar” a tônica pela terminação:" },
+        { "t": "tabela", "cab": ["Palavra sem acento, terminada em…", "Tônica provável", "Exemplos"], "linhas": [
+          ["a, e, o, am, em, as, es, os, ens", "penúltima", "casa, mesa, livro, cantam, homem, jovens"],
+          ["consoante, i(s), u(s), im, um, ã, ão", "última", "papel, cantar, feliz, jardim, atum, irmã, coração"]
+        ] },
+        { "t": "alerta", "x": "A pista só vale para palavras **sem acento gráfico**. Se há acento, ele manda: *café* termina em *e*, mas a tônica é a última, justamente porque o acento avisa." }
+      ]
+    },
+    {
+      "id": "s4",
+      "titulo": "Monossílabos tônicos e átonos",
+      "blocos": [
+        { "t": "p", "x": "Os monossílabos podem ser **tônicos** (pronunciados com força própria) ou **átonos** (“apoiados” na palavra vizinha, como se fossem parte dela). Isso é decisivo, porque **só os monossílabos tônicos** podem receber acento gráfico." },
+        { "t": "tabela", "cab": ["Monossílabos átonos (não levam acento)", "Monossílabos tônicos (podem levar acento)"], "linhas": [
+          ["artigos: **o, a, os, as**", "substantivos: **pé, mês, pó, boi, rei, sol, mar**"],
+          ["preposições: **de, em, com, a**", "verbos: **vê, lê, dê, dá, há, é, pôs**"],
+          ["pronomes oblíquos átonos: **me, te, se, lhe, nos**", "pronomes tônicos: **eu, tu, nós, mim**"],
+          ["conjunções: **e, que, se**", "advérbios e outros: **já, lá, cá, não, só, mal**"]
+        ] },
+        { "t": "palavras", "rotulo": "Monossílabos tônicos", "itens": ["pé|PÉ", "sol|SOL", "já|JÁ", "mês|MÊS", "rei|REI", "boi|BOI", "mal|MAL", "três|TRÊS", "nós|NÓS"] },
+        { "t": "pegadinha", "x": "**nós** (tônico: *Nós vimos*) e **nos** (átono: *Ele nos viu*) são palavras diferentes. A primeira recebe acento; a segunda, não. O mesmo ocorre com **dê** (verbo *dar*) e **de** (preposição)." },
+        { "t": "resolvido", "titulo": "Classifique quanto à posição da tônica: *cafeína*, *público*, *caju*, *história*", "enunciado": "Pronuncie cada palavra, localize a tônica e classifique.", "passos": [
+          "**cafeína:** ca-fe-**Í**-na. A tônica é a penúltima sílaba (o *i* forma hiato com o *e*): **paroxítona**.",
+          "**público:** **PÚ**-bli-co. A tônica é a antepenúltima: **proparoxítona**.",
+          "**caju:** ca-**JU**. A tônica é a última: **oxítona**.",
+          "**história:** his-**TÓ**-ria. A tônica é a penúltima (-ria é uma sílaba): **paroxítona**."
+        ], "resposta": "cafeína: paroxítona; público: proparoxítona; caju: oxítona; história: paroxítona." },
+        { "t": "pense", "q": "Por que *café* e *sabiá* são oxítonas, mas *casa* e *mesa* são paroxítonas?", "a": "Porque a posição da tônica é diferente. Em *café* e *sabiá* ela cai na **última** sílaba (ca-**FÉ**, sa-bi-**Á**); em *casa* e *mesa* cai na **penúltima** (**CA**-sa, **ME**-sa). O acento gráfico em *café* e *sabiá* só aparece porque a tônica final, nesse caso, não é o padrão das palavras que terminam em vogal." },
+        { "t": "fonte", "x": "A classificação oxítona/paroxítona/proparoxítona é a da tradição gramatical e é a que o próprio Acordo Ortográfico emprega nas Bases VIII (oxítonas), IX (paroxítonas) e XI (proparoxítonas). Quais monossílabos são tônicos ou átonos é uma classificação gramatical tradicional; em casos duvidosos, trate como tônico apenas os que se pronunciam com ênfase própria." }
+      ]
+    }
+  ]
+}

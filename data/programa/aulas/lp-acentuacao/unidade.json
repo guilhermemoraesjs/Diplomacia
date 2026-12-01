@@ -1,0 +1,236 @@
+{
+ "id": "lp-acentuacao",
+ "versao": 1,
+ "disciplina": "lp",
+ "titulo": "Acentuação gráfica",
+ "subtitulo": "Do acento tônico às questões de nível CACD",
+ "resumo": "Curso completo sobre acentuação gráfica, pensado para quem começa do zero: pré-requisitos (sílabas, tônica, classificação das palavras), regras por classe de palavra, ditongos abertos, hiatos, acentos diferenciais, mudanças do Acordo Ortográfico, exceções, erros frequentes, resumo de revisão, exercícios em quatro níveis e revisão ativa.",
+ "nivel": "Do iniciante ao nível CACD",
+ "vinculo": {
+  "itemOficial": "lp.1.1",
+  "numero": "1.1",
+  "textoOficial": "Sistema gráfico: ortografia, acentuação e pontuação; legibilidade.",
+  "desdobramento": "lp.1.1.d1",
+  "desdobramentoTexto": "ortografia, acentuação e pontuação",
+  "recorte": "acentuação gráfica",
+  "aviso": "Esta unidade cobre somente a acentuação gráfica. Ortografia, pontuação e legibilidade (também parte do item 1.1) terão unidades próprias, por isso a situação do item oficial no Programa não é alterada automaticamente."
+ },
+ "aulas": [
+  {
+   "id": "a01",
+   "tipo": "aula",
+   "titulo": "Introdução: acento tônico e acento gráfico",
+   "tempoMin": 12,
+   "arquivo": "a01.json"
+  },
+  {
+   "id": "a02",
+   "tipo": "aula",
+   "titulo": "Pré-requisito I: sílabas e encontros vocálicos",
+   "tempoMin": 15,
+   "arquivo": "a02.json"
+  },
+  {
+   "id": "a03",
+   "tipo": "aula",
+   "titulo": "Pré-requisito II: sílaba tônica e classificação das palavras",
+   "tempoMin": 15,
+   "arquivo": "a03.json"
+  },
+  {
+   "id": "a04",
+   "tipo": "aula",
+   "titulo": "Proparoxítonas e proparoxítonas aparentes",
+   "tempoMin": 15,
+   "arquivo": "a04.json"
+  },
+  {
+   "id": "a05",
+   "tipo": "aula",
+   "titulo": "Paroxítonas",
+   "tempoMin": 20,
+   "arquivo": "a05.json"
+  },
+  {
+   "id": "a06",
+   "tipo": "aula",
+   "titulo": "Oxítonas e monossílabos tônicos",
+   "tempoMin": 20,
+   "arquivo": "a06.json"
+  },
+  {
+   "id": "a07",
+   "tipo": "aula",
+   "titulo": "Ditongos abertos: éi, éu, ói",
+   "tempoMin": 15,
+   "arquivo": "a07.json"
+  },
+  {
+   "id": "a08",
+   "tipo": "aula",
+   "titulo": "Hiatos: i e u tônicos, oo e ee",
+   "tempoMin": 25,
+   "arquivo": "a08.json"
+  },
+  {
+   "id": "a09",
+   "tipo": "aula",
+   "titulo": "Acentos diferenciais e formas verbais especiais",
+   "tempoMin": 20,
+   "arquivo": "a09.json"
+  },
+  {
+   "id": "a10",
+   "tipo": "aula",
+   "titulo": "O Acordo Ortográfico: o que mudou na acentuação",
+   "tempoMin": 20,
+   "arquivo": "a10.json"
+  },
+  {
+   "id": "a11",
+   "tipo": "aula",
+   "titulo": "Exceções, casos especiais e erros frequentes",
+   "tempoMin": 20,
+   "arquivo": "a11.json"
+  },
+  {
+   "id": "a12",
+   "tipo": "resumo",
+   "titulo": "Resumo de revisão: quadros de acentuação gráfica",
+   "tempoMin": 10,
+   "arquivo": "a12.json"
+  },
+  {
+   "id": "a13",
+   "tipo": "exercicios",
+   "titulo": "Exercícios: do básico ao nível CACD",
+   "tempoMin": 60,
+   "arquivo": "a13.json"
+  },
+  {
+   "id": "a14",
+   "tipo": "revisao",
+   "titulo": "Revisão ativa: recuperação, fixação e calendário",
+   "tempoMin": 25,
+   "arquivo": "a14.json"
+  }
+ ],
+ "fontes": {
+  "consultadas": [
+   {
+    "id": "acordo",
+    "titulo": "Acordo Ortográfico da Língua Portuguesa, assinado em Lisboa em 16/12/1990 (Anexo I, Bases; Anexo II, Nota explicativa)",
+    "onde": "PDF publicado pela Academia Brasileira de Letras",
+    "url": "https://www.academia.org.br/sites/default/files/conteudo/o_acordo_ortogr_fico_da_lngua_portuguesa_anexoi_e_ii.pdf",
+    "sha256": "db6c0e9331cafc5b05dcc992df8a4f3ac1357c30c2268669068abebc11479f95",
+    "uso": "Fonte principal das regras: Bases VII (ditongos), VIII (oxítonas), IX (paroxítonas), X (i e u tônicos), XI (proparoxítonas), XII (acento grave), XIII (supressão de acentos em derivados) e XIV (trema)."
+   },
+   {
+    "id": "decreto",
+    "titulo": "Decreto nº 6.583, de 29 de setembro de 2008, que promulga o Acordo Ortográfico",
+    "onde": "cópia publicada pela Academia Brasileira de Letras",
+    "url": "https://www.academia.org.br/sites/default/files/conteudo/decreto_nss6583.pdf",
+    "sha256": "00148e9f11ea36bc63c85c6b8a79cef1423c58b79077297210c5bfd6b2bc9228",
+    "uso": "Base legal no Brasil, datas e período de transição (Art. 1º e 2º)."
+   },
+   {
+    "id": "nota-volp",
+    "titulo": "Nota explicativa da Comissão de Lexicologia e Lexicografia da ABL sobre os procedimentos da 5ª edição do VOLP",
+    "onde": "PDF publicado pela Academia Brasileira de Letras",
+    "url": "https://www.academia.org.br/sites/default/files/conteudo/nota_explicativa.pdf",
+    "sha256": "d2ebed9e04d0ff04e368ac10dd8cdc4cdf0a2b9ae358c249ecff2968198d7268",
+    "uso": "Interpretações do VOLP além do texto do Acordo (Méier e destróier, herôon, paroxítonas em -om, arguí) e contexto histórico dos acentos diferenciais."
+   },
+   {
+    "id": "volp",
+    "titulo": "Vocabulário Ortográfico da Língua Portuguesa (VOLP), consulta online",
+    "onde": "Academia Brasileira de Letras, https://www.academia.org.br/nossa-lingua/busca-no-vocabulario",
+    "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario",
+    "uso": "Conferência palavra por palavra de toda a grafia usada nas aulas (arquivo verificacao-volp.json, gerado por scripts/aulas/verificar-volp.js). Consulta feita em 01/12/2026."
+   },
+   {
+    "id": "volp-nota-6",
+    "titulo": "Nota editorial da 6ª edição do VOLP",
+    "onde": "PDF publicado pela Academia Brasileira de Letras",
+    "url": "https://www.academia.org.br/sites/default/files/publicacoes/arquivos/nota_editorial_da_6.a_edicao_ok.pdf",
+    "sha256": "6f2914d06adef9ea8c212a4305111d209bb9f7e0aea6a9a5f635d94a4fef2195",
+    "uso": "Descrição da 6ª edição (382 mil entradas) e reafirmação dos princípios da 5ª edição."
+   },
+   {
+    "id": "wikipedia",
+    "titulo": "“Acordo Ortográfico da Língua Portuguesa de 1990” (Wikipédia, em português)",
+    "onde": "fonte SECUNDÁRIA",
+    "url": "https://pt.wikipedia.org/wiki/Acordo_Ortogr%C3%A1fico_da_L%C3%ADngua_Portuguesa_de_1990",
+    "uso": "Somente para a informação de que o período de transição foi prorrogado e de que o Acordo é obrigatório desde 01/01/2016. O ato de prorrogação não foi consultado no original."
+   }
+  ],
+  "indicadas": [
+   {
+    "titulo": "BECHARA, Evanildo. Moderna gramática portuguesa.",
+    "nota": "Indicada para aprofundamento. Não foi consultada diretamente nesta produção."
+   },
+   {
+    "titulo": "CUNHA, Celso; CINTRA, Lindley. Nova gramática do português contemporâneo.",
+    "nota": "Indicada para aprofundamento. Não foi consultada diretamente nesta produção."
+   },
+   {
+    "titulo": "CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa.",
+    "nota": "Indicada para aprofundamento. Não foi consultada diretamente nesta produção."
+   }
+  ],
+  "divergencias": [
+   "Terminações átonas como -ia e -ue (história, tênue): o Acordo as chama de ditongos crescentes; algumas gramáticas as tratam como hiato. Para acentuar, o resultado é o mesmo (Aula 2).",
+   "Timbre de e e o antes de m/n: o Acordo admite agudo ou circunflexo conforme a pronúncia culta (Base XI, 3º); o curso adota a forma brasileira do VOLP (econômico, gênero, tênis).",
+   "Acentos facultativos: fôrma/forma, dêmos/demos, amámos (variantes que não se usam no Brasil) e bebê/bebé, purê/puré (o curso adota a forma do VOLP).",
+   "O VOLP adota interpretações que vão além do texto do Acordo (Nota explicativa da 5ª ed.): Méier e destróier, herôon, paroxítonas em -om e arguí (Aulas 5 e 8).",
+   "Plural de hífen: o VOLP registra hifens e hífenes; hífens, de uso corrente, não consta como plural registrado (Aulas 5 e 11).",
+   "A obrigatoriedade a partir de 2016 foi confirmada apenas em fonte secundária (Aula 10)."
+  ],
+  "limitacoes": "Não foram consultados manuais de redação oficiais nem as gramáticas indicadas. A explicação, os exemplos e as questões são originais e se apoiam no texto do Acordo e no VOLP. Nenhuma questão é oficial do Cebraspe (Aula 13).",
+  "verificacao": "verificacao-volp.json"
+ },
+ "producao": {
+  "data": "2026-12-01",
+  "validacao": "Cada palavra de exemplo estruturada nas aulas foi conferida (1) por um motor de regras independente (scripts/aulas/motor-acentuacao.js: sílabas, tônica e acento exigido) e (2) no VOLP online (scripts/aulas/verificar-volp.js)."
+ },
+ "grupos": [
+  {
+   "titulo": "Fundamentos",
+   "desc": "Conceitos e pré-requisitos",
+   "ids": [
+    "a01",
+    "a02",
+    "a03"
+   ]
+  },
+  {
+   "titulo": "Regras",
+   "desc": "Da proparoxítona ao diferencial",
+   "ids": [
+    "a04",
+    "a05",
+    "a06",
+    "a07",
+    "a08",
+    "a09"
+   ]
+  },
+  {
+   "titulo": "Consolidação",
+   "desc": "Acordo, exceções, erros e resumo",
+   "ids": [
+    "a10",
+    "a11",
+    "a12"
+   ]
+  },
+  {
+   "titulo": "Prática",
+   "desc": "Exercícios e revisão ativa",
+   "ids": [
+    "a13",
+    "a14"
+   ]
+  }
+ ]
+}

@@ -10,8 +10,8 @@
      "Atualizar agora" (mensagem SKIP_WAITING), para não interromper estudo.
    ========================================================================== */
 /* @generated:start (scripts/sync-version.js) */
-const APP_VERSION = "1.6.0";
-const APP_BUILD = 8;
+const APP_VERSION = "1.7.0";
+const APP_BUILD = 9;
 const CACHE_APP = 'chancelaria-app-' + APP_VERSION;
 const PRECACHE = [
   "./",
@@ -22,6 +22,7 @@ const PRECACHE = [
   "css/style.css",
   "js/app.js",
   "js/atualidades.js",
+  "js/aulas.js",
   "js/backup.js",
   "js/biblioteca-busca.js",
   "js/biblioteca-documentos.js",

@@ -1,0 +1,93 @@
+{
+  "id": "a02",
+  "tipo": "aula",
+  "titulo": "Pré-requisito I: sílabas e encontros vocálicos",
+  "objetivos": [
+    "Definir sílaba e separar palavras em sílabas com segurança.",
+    "Distinguir vogal, semivogal e consoante.",
+    "Reconhecer ditongo, tritongo e hiato.",
+    "Entender por que esses conceitos são indispensáveis para acentuar."
+  ],
+  "secoes": [
+    {
+      "id": "s1",
+      "titulo": "Vogais, semivogais, consoantes e sílabas",
+      "blocos": [
+        { "t": "p", "x": "Todas as regras de acentuação falam de **sílabas**: a posição da sílaba tônica, o que acontece numa sílaba final, se duas vogais ficam juntas ou separadas. Antes de usar essas regras, você precisa separar palavras em sílabas sem hesitar." },
+        { "t": "def", "termo": "Vogal", "x": "Som produzido sem obstáculo à passagem do ar. É o **núcleo** da sílaba: sem vogal não há sílaba. Em português, as letras vocálicas são *a, e, i, o, u* (e as formas com sinais, como á, ã, ê, õ)." },
+        { "t": "def", "termo": "Semivogal", "x": "Vogal pronunciada de modo fraco, apoiada em outra vogal na mesma sílaba. Em geral, são as letras *i* e *u*. Em **pai** e **pau**, as semivogais são o *i* e o *u*. A semivogal nunca forma sílaba sozinha." },
+        { "t": "def", "termo": "Consoante", "x": "Som produzido com obstáculo à passagem do ar. Nunca é núcleo de sílaba: depende de uma vogal para ser pronunciada (*p, t, m, s, nh, lh, rr…*)." },
+        { "t": "def", "termo": "Sílaba", "x": "Grupo de sons pronunciado numa só emissão de voz, com **uma** vogal como núcleo. O número de vogais pronunciadas como núcleo é o número de sílabas." },
+        { "t": "tabela", "cab": ["Número de sílabas", "Nome", "Exemplos"], "linhas": [
+          ["1", "monossílabo", "pé, sol, mar, rei"],
+          ["2", "dissílabo", "ca-sa, li-vro, ca-fé"],
+          ["3", "trissílabo", "ca-der-no, sa-í-da, ár-vo-re"],
+          ["4 ou mais", "polissílabo", "u-ni-ver-si-da-de, a-cen-tu-a-ção"]
+        ] }
+      ]
+    },
+    {
+      "id": "s2",
+      "titulo": "Como separar as sílabas",
+      "blocos": [
+        { "t": "p", "x": "A separação silábica de que precisamos aqui é a da **pronúncia** (separação fonética): cada vogal pronunciada como núcleo forma uma sílaba. Memorize os dois grupos de regras." },
+        { "t": "h", "x": "O que se separa" },
+        { "t": "tabela", "cab": ["Situação", "Exemplos"], "linhas": [
+          ["Os dígrafos **rr, ss, sc, sç, xc**", "car-ro, pas-sa, nas-cer, cres-ça, ex-ce-to"],
+          ["Duas consoantes que **não** formam grupo inseparável", "ap-to, rit-mo, ob-je-to, ad-vo-ga-do"],
+          ["Vogais em **hiato** (duas vogais pronunciadas em sílabas diferentes)", "sa-ú-de, po-e-ta, co-o-pe-rar, vo-o"]
+        ] },
+        { "t": "h", "x": "O que não se separa" },
+        { "t": "tabela", "cab": ["Situação", "Exemplos"], "linhas": [
+          ["**Ditongos** e **tritongos**", "cai-xa, rei, pou-co, Pa-ra-guai"],
+          ["Grupos consonantais **inseparáveis** (consoante + *l* ou *r*: bl, cl, fl, gl, pl, br, cr, dr, fr, gr, pr, tr, vr)", "pra-to, blu-sa, cla-ro, li-vro, a-trás"],
+          ["Os dígrafos **lh, nh, ch, qu, gu** (antes de e/i)", "fi-lho, ba-nho, cha-ve, que-ri-do, gui-tar-ra"]
+        ] },
+        { "t": "palavras", "rotulo": "Separe e confira", "itens": ["carro|CAR-ro", "passa|PAS-sa", "nascer|nas-CER", "exceto|ex-CE-to", "pacto|PAC-to", "ritmo|RIT-mo", "prato|PRA-to", "claro|CLA-ro", "filho|FI-lho", "banho|BA-nho", "chave|CHA-ve", "guitarra|gui-TAR-ra"] },
+        { "t": "alerta", "x": "Uma consoante isolada **entre duas vogais** vai com a vogal seguinte: *ca-sa*, *me-sa*, *sa-ú-de*. É por isso que, em *saúde*, a divisão é *sa-ú-de* e não *sau-de*." }
+      ]
+    },
+    {
+      "id": "s3",
+      "titulo": "Encontros vocálicos: ditongo, tritongo e hiato",
+      "blocos": [
+        { "t": "p", "x": "Quando duas ou três vogais aparecem juntas, há três possibilidades. Saber qual delas ocorre decide a acentuação de dezenas de palavras." },
+        { "t": "def", "termo": "Ditongo", "x": "Encontro de uma **vogal** e uma **semivogal** na **mesma sílaba**. Pode ser **decrescente** (vogal + semivogal: *pai, rei, pau, meu, boi*) ou **crescente** (semivogal + vogal: *água, série*). Pode ser **oral** (*pai*) ou **nasal** (*mãe, pão, põe*)." },
+        { "t": "def", "termo": "Tritongo", "x": "Encontro de **semivogal + vogal + semivogal** na mesma sílaba: *Pa-ra-guai, U-ru-guai, i-guais, sa-guão*." },
+        { "t": "def", "termo": "Hiato", "x": "Encontro de duas vogais que pertencem a **sílabas diferentes**: *sa-ú-de, po-e-ta, co-o-pe-rar, ci-ú-me*." },
+        { "t": "palavras", "rotulo": "Ditongos", "itens": ["caixa|CAI-xa", "pouco|POU-co", "leite|LEI-te", "rei|REI", "mão|MÃO", "água|Á-gua", "série|SÉ-rie", "história|his-TÓ-ria"] },
+        { "t": "palavras", "rotulo": "Tritongos", "itens": ["Paraguai|pa-ra-GUAI", "Uruguai|u-ru-GUAI", "iguais|i-GUAIS", "saguão|sa-GUÃO"] },
+        { "t": "palavras", "rotulo": "Hiatos", "itens": ["saúde|sa-Ú-de", "poeta|po-E-ta", "moeda|mo-E-da", "teatro|te-A-tro", "coelho|co-E-lho", "real|re-AL", "cooperar|co-o-pe-RAR", "ciúme|ci-Ú-me", "juízo|ju-Í-zo", "baía|ba-Í-a"] },
+        { "t": "divergencia", "x": "Terminações átonas como em **história, série, água, tênue** (-ia, -ie, -ua, -ue…) são chamadas de **ditongos crescentes** pelo Acordo (Base VII, 2º, c: “sequências vocálicas pós-tônicas praticamente consideradas como ditongos crescentes”). Algumas gramáticas as tratam como hiato (*his-tó-ri-a*). **Para acentuar, o resultado é o mesmo**: essas paroxítonas recebem acento, como se fossem proparoxítonas (Aula 4). Por isso, nesta unidade, contamos *his-tó-ria* com três sílabas." }
+      ]
+    },
+    {
+      "id": "s4",
+      "titulo": "Como distinguir ditongo de hiato",
+      "blocos": [
+        { "t": "p", "x": "A confusão mais comum está nas vogais **i** e **u**. Use este raciocínio:" },
+        { "t": "lista", "ord": true, "itens": [
+          "**Pronuncie devagar.** Se cada vogal tem “batida” própria, há hiato (*sa-ú-de*). Se a segunda vogal “desliza” sobre a primeira, há ditongo (*sau-da-de*).",
+          "**O i ou o u tônico que vem depois de outra vogal, em sílaba própria, forma hiato.** Eles não podem ser semivogais, porque a semivogal é sempre fraca (átona). Em *pa-ís*, o *i* é tônico: logo, hiato.",
+          "**Se a vogal tônica vem antes e o i/u é fraco, é ditongo** (*mui-to*, *rei*, *pau*)."
+        ] },
+        { "t": "tabela", "cab": ["Ditongo", "Hiato", "O que muda"], "linhas": [
+          ["**pais** (PAIS: 1 sílaba)", "**país** (pa-ÍS: 2 sílabas)", "No hiato, o *i* é tônico e forma sílaba própria."],
+          ["**saia** (SAI-a)", "**saía** (sa-Í-a)", "*Saia* (de vestir, ou verbo no subjuntivo) tem ditongo; *saía* (imperfeito de *sair*) tem hiato."],
+          ["**saudade** (sau-DA-de)", "**saúde** (sa-Ú-de)", "Em *saudade*, *au* é ditongo; em *saúde*, *a* e *u* ficam em sílabas diferentes."],
+          ["**viu** (VIU: 1 sílaba)", "**viúva** (vi-Ú-va)", "Em *viu*, *i* e *u* formam ditongo; em *viúva*, o *ú* é tônico e tem sílaba própria."]
+        ] },
+        { "t": "palavras", "rotulo": "Pares para comparar", "itens": ["país|pa-ÍS", "pais|PAIS", "saia|SAI-a", "saía|sa-Í-a", "saudade|sau-DA-de", "saúde|sa-Ú-de"] },
+        { "t": "alerta", "x": "Nas sequências **que** e **qui**, **gue** e **gui**, o *u* é **mudo** e não forma vogal nem hiato (*que-ri-do*, *gui-sa*). Já em palavras como *cinquenta* e *frequente*, o *u* é pronunciado e há uma semivogal. Em nenhum caso o Acordo manda usar o **trema** (Base XIV), como se fazia antes." },
+        { "t": "resolvido", "titulo": "Separe as sílabas e classifique os encontros vocálicos de *saudade*, *saúde*, *Uruguai* e *cooperar*", "enunciado": "Para cada palavra, indique as sílabas e o encontro vocálico presente.", "passos": [
+          "**saudade:** pronuncie devagar: *sau-da-de*. O *a* e o *u* estão na mesma sílaba, com o *u* fraco: **ditongo** decrescente.",
+          "**saúde:** *sa-ú-de*. O *ú* é tônico e tem sílaba própria: **hiato**.",
+          "**Uruguai:** *U-ru-guai*. Em *guai* há semivogal (*u*) + vogal (*a*) + semivogal (*i*): **tritongo**.",
+          "**cooperar:** *co-o-pe-rar*. As duas vogais *o* ficam em sílabas diferentes: **hiato**."
+        ], "resposta": "saudade: ditongo; saúde: hiato; Uruguai: tritongo; cooperar: hiato." },
+        { "t": "pense", "q": "Quantas sílabas têm *país* e *pais*? Que encontro vocálico há em cada uma?", "a": "*País* tem duas sílabas (pa-ís) e hiato; *pais* tem uma sílaba e um ditongo (ai)." },
+        { "t": "fonte", "x": "Acordo Ortográfico, Base VII (“Dos ditongos”): ditongos orais decrescentes (ai, ei, éi, ui; au, eu, éu, iu, ou), ditongos nasais (ãe, ãi, ão, õe; am, em) e a referência aos ditongos crescentes pós-tônicos. Os conceitos de hiato e tritongo seguem a terminologia gramatical tradicional." }
+      ]
+    }
+  ]
+}

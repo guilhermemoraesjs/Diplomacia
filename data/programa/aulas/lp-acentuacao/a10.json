@@ -1,0 +1,99 @@
+{
+  "id": "a10",
+  "tipo": "aula",
+  "titulo": "O Acordo Ortográfico: o que mudou na acentuação",
+  "objetivos": [
+    "Situar o Acordo Ortográfico no tempo e conhecer a sua base legal no Brasil.",
+    "Reconhecer, em quadro, o que mudou na acentuação e no trema.",
+    "Aplicar a supressão de acento em derivados com -mente e com sufixos iniciados por z.",
+    "Saber o que não mudou."
+  ],
+  "secoes": [
+    {
+      "id": "s1",
+      "titulo": "Linha do tempo e base legal",
+      "blocos": [
+        { "t": "p", "x": "O **Acordo Ortográfico da Língua Portuguesa** busca unificar a ortografia dos países de língua portuguesa e simplificar algumas regras. As alterações de acentuação que você acabou de estudar vêm dele. Conhecer a base legal é parte do que se cobra." },
+        { "t": "tabela", "cab": ["Data", "Fato"], "linhas": [
+          ["16/12/1990", "O Acordo é **assinado em Lisboa** por Angola, Brasil, Cabo Verde, Guiné-Bissau, Moçambique, Portugal e São Tomé e Príncipe (Decreto nº 6.583/2008, ementa e Art. 1º)."],
+          ["18/04/1995", "O Congresso Nacional aprova o Acordo pelo **Decreto Legislativo nº 54**."],
+          ["24/06/1996", "O Brasil **deposita o instrumento de ratificação** junto ao governo português."],
+          ["01/01/2007", "O Acordo **entra em vigor internacional**, inclusive para o Brasil, no plano jurídico externo."],
+          ["29/09/2008", "O **Decreto nº 6.583** promulga o Acordo no Brasil (Art. 1º: “será executado e cumprido tão inteiramente como nele se contém”)."],
+          ["01/01/2009", "O Acordo **produz efeitos** no Brasil (Art. 2º do Decreto). Período de transição previsto: até 31/12/2012, com coexistência da norma antiga e da nova."],
+          ["até 31/12/2015", "O período de transição foi **prorrogado**, e o Acordo passou a ser obrigatório em 01/01/2016 (informação conferida em fonte secundária; o ato de prorrogação não foi consultado no original)."]
+        ] },
+        { "t": "p", "x": "O **VOLP** (Vocabulário Ortográfico da Língua Portuguesa), da Academia Brasileira de Letras, é o instrumento que aplica as Bases do Acordo às palavras. A 5ª edição (2009) incorporou as Bases; a **6ª edição**, disponível online, registra 382 mil entradas e reafirma os mesmos princípios (Nota editorial da 6ª edição)." },
+        { "t": "fonte", "x": "Decreto nº 6.583, de 29/09/2008 (Art. 1º e 2º, e considerandos); texto do Acordo (Anexo I); Nota editorial da 6ª edição do VOLP. Para a vigência obrigatória a partir de 2016, a fonte consultada foi secundária." }
+      ]
+    },
+    {
+      "id": "s2",
+      "titulo": "Quadro: o que mudou na acentuação",
+      "blocos": [
+        { "t": "tabela", "cab": ["Assunto", "Antes (até 2008)", "Agora", "Base"], "linhas": [
+          ["Trema", "tranqüilo, freqüente, lingüiça, agüentar", "**tranquilo, frequente, linguiça, aguentar**", "XIV"],
+          ["Ditongos éi, ói em **paroxítonas**", "idéia, assembléia, heróico, jibóia", "**ideia, assembleia, heroico, jiboia**", "IX, 3º"],
+          ["Hiato **oo**", "vôo, enjôo, perdôo", "**voo, enjoo, perdoo**", "IX, 8º"],
+          ["Hiato **ee** (formas verbais)", "lêem, vêem, crêem, dêem", "**leem, veem, creem, deem**", "IX, 7º"],
+          ["Diferenciais (átono × tônico)", "pára, péla, pêlo, pólo, pêra", "**para, pela, pelo, polo, pera**", "IX, 9º"],
+          ["u tônico em arguir", "argúi, argúis", "**argui, arguis**", "X, 7º"],
+          ["Derivados com -mente e com sufixo iniciado por z", "—", "**facilmente, cafezinho** (sem o acento da base)", "XIII"]
+        ] },
+        { "t": "p", "x": "Veja também o que **permaneceu**, porque é a outra metade da prova:" },
+        { "t": "lista", "ord": false, "itens": [
+          "**Todas as proparoxítonas** continuam acentuadas (*lâmpada, público*), inclusive as aparentes (*história, série*).",
+          "**Oxítonas** em a, e, o, em/ens e os ditongos abertos éi, éu, ói (*café, também, herói*).",
+          "**Paroxítonas** em l, n, r, x, ps, ã(s), ão(s), ei(s), i(s), um/uns, us (*fácil, açúcar, órfão, jóquei, lápis, álbum, vírus*).",
+          "**i e u tônicos em hiato** (*saída, baú, país*).",
+          "**Diferenciais** *pôr, pôde* e, para as formas de ter e vir, *têm, vêm, contêm*.",
+          "O **acento circunflexo e o agudo** continuam marcando o timbre fechado e aberto."
+        ] },
+        { "t": "alerta", "x": "O Acordo trata ainda do **hífen**, do **alfabeto** (as letras *k, w, y*) e do uso das **maiúsculas**. Esses temas não são de acentuação e estão fora desta unidade; serão estudados em unidades próprias de **ortografia**." }
+      ]
+    },
+    {
+      "id": "s3",
+      "titulo": "Derivados: o acento da palavra de base desaparece (Base XIII)",
+      "blocos": [
+        { "t": "p", "x": "Nas palavras derivadas, o acento da palavra de base nem sempre se mantém. A **Base XIII** estabelece duas situações em que ele é **suprimido**." },
+        { "t": "regra", "titulo": "Advérbios em -mente", "cond": "Nos advérbios formados com **-mente** a partir de adjetivos que têm acento agudo ou circunflexo, o acento **desaparece**.", "ex": [], "nao": ["facilmente|fa-cil-MEN-te", "somente|so-MEN-te", "cortesmente|cor-tes-MEN-te", "dinamicamente|di-na-mi-ca-MEN-te", "espontaneamente|es-pon-ta-ne-a-MEN-te", "avidamente|a-vi-da-MEN-te", "debilmente|de-bil-MEN-te", "ingenuamente|in-ge-nu-a-MEN-te", "lucidamente|lu-ci-da-MEN-te", "unicamente|u-ni-ca-MEN-te", "candidamente|can-di-da-MEN-te", "romanticamente|ro-man-ti-ca-MEN-te"], "obs": "De: fácil, só, cortês, dinâmico, espontâneo, ávido, débil, ingênuo, lúcido, único, cândido, romântico (Base XIII, 1º)." },
+        { "t": "regra", "titulo": "Derivados com sufixo iniciado por z", "cond": "Nas palavras derivadas com sufixos iniciados por **z** (-zinho, -zito, -zada, -zeiro…), a base que tinha acento agudo ou circunflexo **o perde**. O **til**, que não é acento tônico, **permanece**.", "ex": [], "nao": ["cafezinho|ca-fe-ZI-nho", "avozinha|a-vo-ZI-nha", "avozinho|a-vo-ZI-nho", "chapeuzinho|cha-peu-ZI-nho", "heroizito|he-roi-ZI-to", "ilheuzito|i-lheu-ZI-to", "orfãozinho|or-fão-ZI-nho", "vintenzito|vin-ten-ZI-to", "bebezito|be-be-ZI-to", "cafezada|ca-fe-ZA-da", "chazeiro|cha-ZEI-ro", "mazinha|ma-ZI-nha", "lampadazita|lam-pa-da-ZI-ta", "pessegozito|pes-se-go-ZI-to", "bençãozinha|ben-ção-ZI-nha"], "obs": "De: café, avó, avô, chapéu, herói, ilhéu, órfão, vintém, bebé, chá, má, lâmpada, pêssego, bênção (Base XIII, 2º)." },
+        { "t": "tabela", "cab": ["Base (com acento)", "Derivado (sem o acento da base)"], "linhas": [
+          ["café", "cafezinho, cafezada"], ["avó, avô", "avozinha, avozinho"], ["chapéu", "chapeuzinho"], ["herói", "heroizito"], ["órfão", "orfãozinho (o til permanece)"], ["bênção", "bençãozinha (o til permanece)"], ["lâmpada", "lampadazita"]
+        ] },
+        { "t": "p", "x": "**Por que isso acontece?** O acento gráfico só pode marcar a sílaba tônica. Em *cafezinho*, a tônica passou para o sufixo (*ca-fe-**ZI**-nho*); a antiga tônica de *café* deixou de ser a tônica da palavra. A regra foi estendida aos advérbios em *-mente* por tradição, embora ali a sílaba da base conserve um acento secundário." },
+        { "t": "pegadinha", "x": "A supressão só atinge o acento **agudo ou circunflexo**. O **til** fica: *órfão → orfãozinho*, *bênção → bençãozinha*. E ela só vale para **sufixos iniciados por z** e para **-mente**. Em outros derivados, o acento aparece conforme as regras gerais (*cafeína*, por exemplo, tem acento por causa do hiato)." }
+      ]
+    },
+    {
+      "id": "s4",
+      "titulo": "O trema foi suprimido (Base XIV)",
+      "blocos": [
+        { "t": "p", "x": "O **trema** (¨) é “inteiramente suprimido em palavras portuguesas ou aportuguesadas”. Como o *u* de *que, qui, gue, gui* é mudo ou semivogal, **nenhum sinal especial** é usado para distingui-lo. A supressão vale até para a poesia." },
+        { "t": "palavras", "rotulo": "Sem trema", "itens": ["aguentar|a-guen-TAR", "frequentar|fre-quen-TAR", "frequente|fre-QUEN-te", "cinquenta|cin-QUEN-ta", "tranquilo|tran-QUI-lo", "equestre|e-QUES-tre", "linguiça|lin-GUI-ça", "linguista|lin-GUIS-ta", "linguístico|lin-GUÍS-ti-co", "bilíngue|bi-LÍN-gue"] },
+        { "t": "p", "x": "**Exceção:** o trema permanece em palavras **derivadas de nomes próprios estrangeiros** que o têm (*Müller → mülleriano*, *Hübner → hübneriano*) (Base XIV, obs.). Atenção: **linguístico** e **bilíngue** continuam com **acento agudo**; foi apenas o trema que desapareceu." },
+        { "t": "palavras", "rotulo": "Trema que permanece (derivados de nomes próprios estrangeiros)", "itens": ["mülleriano|mül-le-ri-A-no", "hübneriano|hüb-ne-ri-A-no"] }
+      ]
+    },
+    {
+      "id": "s5",
+      "titulo": "Exercício resolvido e síntese",
+      "blocos": [
+        { "t": "resolvido", "titulo": "Reescreva segundo o Acordo: *idéia*, *heróico*, *vôo*, *crêem*, *pára* (verbo), *pêlo*, *tranqüilo*, *freqüente*, e forme o diminutivo de *café*", "enunciado": "Aplique a regra correspondente a cada palavra e indique a Base.", "passos": [
+          "***idéia* → ideia** (paroxítona com ditongo *ei*; Base IX, 3º).",
+          "***heróico* → heroico** (paroxítona com ditongo *oi*; Base IX, 3º).",
+          "***vôo* → voo** (hiato *oo*; Base IX, 8º).",
+          "***crêem* → creem** (hiato *ee* em forma verbal; Base IX, 7º).",
+          "***pára* → para** (diferencial suprimido; Base IX, 9º).",
+          "***pêlo* → pelo** (diferencial suprimido; Base IX, 9º).",
+          "***tranqüilo* → tranquilo** e ***freqüente* → frequente** (trema suprimido; Base XIV).",
+          "**diminutivo de *café*:** *cafezinho* (derivado com sufixo em *z*: o acento da base é suprimido; Base XIII, 2º)."
+        ], "resposta": "ideia, heroico, voo, creem, para, pelo, tranquilo, frequente; cafezinho." },
+        { "t": "pense", "q": "*Chapéu* tem acento e *chapeuzinho* não. Que regra explica isso?", "a": "A Base XIII, 2º: nos derivados com sufixo iniciado por **z** (-zinho), o acento agudo ou circunflexo da palavra de base é **suprimido**. A tônica passou para o sufixo (cha-peu-**ZI**-nho)." },
+        { "t": "pense", "q": "Cite três mudanças de acentuação trazidas pelo Acordo e a Base de cada uma.", "a": "Por exemplo: (1) **ideia, heroico** (acento suprimido nos ditongos éi/ói das paroxítonas; Base IX, 3º); (2) **voo, leem** (supressão do circunflexo nos hiatos oo e ee; Base IX, 7º e 8º); (3) **para, pelo, polo** (supressão de diferenciais; Base IX, 9º); (4) **tranquilo, frequente** (supressão do trema; Base XIV)." },
+        { "t": "fonte", "x": "Acordo Ortográfico, Bases IX (3º, 7º, 8º, 9º, 10º), X (7º), XIII e XIV; Decreto nº 6.583/2008; Nota explicativa do VOLP (5ª ed.), que descreve a supressão de acentos diferenciais já ocorrida em Portugal (1945) e no Brasil (1971)." }
+      ]
+    }
+  ]
+}

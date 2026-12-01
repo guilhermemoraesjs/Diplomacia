@@ -1,0 +1,84 @@
+{
+  "id": "a07",
+  "tipo": "aula",
+  "titulo": "Ditongos abertos: éi, éu, ói",
+  "objetivos": [
+    "Reconhecer os ditongos abertos éi, éu e ói e distingui-los dos fechados.",
+    "Acentuar os ditongos abertos em oxítonas e monossílabos tônicos.",
+    "Explicar por que eles perderam o acento nas paroxítonas (ideia, heroico).",
+    "Usar a relação entre singular e plural (papel → papéis) para acertar o acento."
+  ],
+  "secoes": [
+    {
+      "id": "s1",
+      "titulo": "Ditongo aberto × ditongo fechado",
+      "blocos": [
+        { "t": "p", "x": "Você viu na Aula 2 que o ditongo é o encontro de uma vogal e uma semivogal na mesma sílaba. Nos ditongos **ei**, **eu** e **oi**, a **vogal** (*e* ou *o*) pode ser **aberta** (é, ó) ou **fechada** (ê, ô), e é isso que o acento registra." },
+        { "t": "tabela", "cab": ["Ditongo aberto (leva acento)", "Ditongo fechado (não leva)"], "linhas": [
+          ["**céu**, **véu**, **chapéu**, **troféu**", "**seu**, **meu**, **deu**, **comeu**"],
+          ["**papéis**, **anéis**, **hotéis**, **fiéis**", "**leis**, **reis**, **rei**, **cantei**"],
+          ["**herói**, **dói**, **constrói**, **anzóis**", "**boi**, **bois**, **dois**, **depois**"]
+        ], "leg": "O que decide é a **pronúncia** da vogal: em *céu* ela é aberta (/ɛ/); em *seu*, fechada (/e/). O ditongo **ou** (*passou*, *outro*) nunca leva acento." },
+        { "t": "alerta", "x": "Os ditongos abertos de **éu** são poucos e vale a pena reconhecê-los: **céu, véu, réu, chapéu, ilhéu, troféu, mausoléu**. Quase todas as demais palavras em *-eu* têm vogal fechada (*meu, seu, deu, comeu*, e as formas verbais em *-eu*), e **não** são acentuadas." }
+      ]
+    },
+    {
+      "id": "s2",
+      "titulo": "A regra para oxítonas e monossílabos tônicos",
+      "blocos": [
+        { "t": "regra", "titulo": "Oxítonas e monossílabos tônicos terminados em éi(s), éu(s), ói(s)", "cond": "Levam **acento agudo** as oxítonas e os monossílabos tônicos terminados nos ditongos abertos **éi, éu, ói**, os dois últimos seguidos ou não de **s**.", "ex": ["céu|CÉU|a", "véu|VÉU|a", "réu|RÉU|a", "chapéu|cha-PÉU|a", "ilhéu|i-LHÉU|a", "troféu|tro-FÉU|a", "mausoléu|mau-so-LÉU|a", "céus|CÉUS|a", "véus|VÉUS|a", "chapéus|cha-PÉUS|a", "troféus|tro-FÉUS|a", "papéis|pa-PÉIS|a", "anéis|a-NÉIS|a", "fiéis|fi-ÉIS|a", "hotéis|ho-TÉIS|a", "pastéis|pas-TÉIS|a", "painéis|pai-NÉIS|a", "coronéis|co-ro-NÉIS|a", "pincéis|pin-CÉIS|a", "quartéis|quar-TÉIS|a", "cruéis|cru-ÉIS|a", "réis|RÉIS|a", "batéis|ba-TÉIS|a", "herói|he-RÓI|a", "heróis|he-RÓIS|a", "dói|DÓI|a", "mói|MÓI|a", "corrói|cor-RÓI|a", "constrói|cons-TRÓI|a", "destrói|des-TRÓI|a", "anzóis|an-ZÓIS|a", "lençóis|len-ÇÓIS|a", "faróis|fa-RÓIS|a", "sóis|SÓIS|a", "caracóis|ca-ra-CÓIS|a", "rouxinóis|rou-xi-NÓIS|a"], "nao": ["seu|SEU", "meu|MEU", "deu|DEU", "comeu|co-MEU", "leis|LEIS", "reis|REIS", "rei|REI", "boi|BOI", "bois|BOIS", "dois|DOIS", "pois|POIS", "depois|de-POIS", "cantei|can-TEI", "falei|fa-LEI", "passou|pas-SOU"], "obs": "Base VIII, 1º, d: anéis, batéis, fiéis, papéis; céu(s), chapéu(s), ilhéu(s), véu(s); corrói, herói(s), remói, sóis." },
+        { "t": "h", "x": "Um atalho: o plural das oxítonas em -el e -ol" },
+        { "t": "p", "x": "Grande parte das palavras com **éis** e **óis** são **plurais** de oxítonas terminadas em **-el** e **-ol**. Se você sabe escrever o singular, o plural vem pronto:" },
+        { "t": "tabela", "cab": ["Singular", "Plural", "Regra"], "linhas": [
+          ["papel, anel, hotel, pastel, fiel", "papéis, anéis, hotéis, pastéis, fiéis", "oxítona em **-el** → **-éis** (com acento)"],
+          ["anzol, lençol, farol, sol, caracol", "anzóis, lençóis, faróis, sóis, caracóis", "oxítona em **-ol** → **-óis** (com acento)"],
+          ["barril, fuzil", "barris, fuzis", "oxítona em **-il** → **-is** (sem acento)"],
+          ["azul, paul", "azuis, pauis", "oxítona em **-ul** → **-uis** (sem acento, Base X, 6º)"]
+        ], "leg": "Atenção: isso vale para **oxítonas**. Em paroxítonas terminadas em *-l* (*fácil, nível, útil*), o plural é *fáceis, níveis, úteis*: **-eis** com acento por outra regra (paroxítona em -eis, Aula 5)." },
+        { "t": "palavras", "rotulo": "Singulares e plurais em -il e -ul (sem acento)", "itens": ["barril|bar-RIL", "barris|bar-RIS", "fuzil|fu-ZIL", "fuzis|fu-ZIS", "azul|a-ZUL", "azuis|a-ZUIS", "paul|PAUL", "pauis|PAUIS"] }
+      ]
+    },
+    {
+      "id": "s3",
+      "titulo": "Nas paroxítonas, o acento foi suprimido",
+      "blocos": [
+        { "t": "p", "x": "Na Aula 5, você viu que *ideia*, *heroico*, *jiboia* e *assembleia* **não** levam mais acento. A razão é a **posição da tônica**: nas paroxítonas, o timbre da vogal desses ditongos oscila entre as pronúncias, e o Acordo preferiu não marcá-lo (Base IX, 3º). Nas **oxítonas** e nos **monossílabos**, o timbre é estável, e o acento se mantém." },
+        { "t": "tabela", "cab": ["Classe", "Com ditongo aberto", "Acento?"], "linhas": [
+          ["Monossílabo tônico", "céu, réu, dói, réis", "**Sim**"],
+          ["Oxítona", "chapéu, papéis, herói, anzóis", "**Sim**"],
+          ["Paroxítona", "ideia, assembleia, boia, heroico, jiboia", "**Não** (desde 2009)"]
+        ] },
+        { "t": "p", "x": "Uma família de palavras mostra as três situações lado a lado:" },
+        { "t": "palavras", "rotulo": "A família de herói", "itens": ["herói|he-RÓI|a", "heróis|he-RÓIS|a", "heroico|he-ROI-co", "heroína|he-ro-Í-na", "heroísmo|he-ro-ÍS-mo"] },
+        { "t": "lista", "ord": false, "itens": [
+          "**herói / heróis:** oxítonas com ditongo aberto *ói*: **acento**.",
+          "**heroico:** paroxítona com o ditongo tônico *oi*: **sem acento** (antes: *heróico*).",
+          "**heroína, heroísmo:** aqui não há ditongo; há **hiato** (*o* e *í* em sílabas diferentes) com *i* tônico: **acento** (Aula 8)."
+        ] },
+        { "t": "pegadinha", "x": "**jóquei** e **hóquei** **mantêm** o acento. Elas **não** violam a regra do ditongo: são paroxítonas terminadas em **-ei**, e essa terminação exige acento (Aula 5). Já *ideia* e *joia* terminam em *-a*." },
+        { "t": "pegadinha", "x": "Os derivados com **-zinho**, **-zito** e outros sufixos iniciados por **z** **perdem** o acento da palavra de base: *chapéu → chapeuzinho*, *herói → heroizinho*, *ilhéu → ilheuzito* (Base XIII, 2º, Aula 10)." }
+      ]
+    },
+    {
+      "id": "s4",
+      "titulo": "Roteiro e exercício resolvido",
+      "blocos": [
+        { "t": "p", "x": "Diante de uma palavra com ditongo **ei, eu** ou **oi** na sílaba tônica:" },
+        { "t": "lista", "ord": true, "itens": [
+          "**Ela é oxítona ou monossílaba tônica?** Se não for (é paroxítona), **não acentue** o ditongo (*ideia, heroico*). Cuidado com a terminação *-ei(s)*, que tem regra própria.",
+          "**Pronuncie:** a vogal é **aberta** (*céu, herói, papéis*) ou **fechada** (*seu, boi, reis*)?",
+          "**Aberta?** Acento **agudo**. **Fechada?** Sem acento."
+        ] },
+        { "t": "resolvido", "titulo": "Acentue ou justifique a ausência: *chapeu*, *ideia*, *heroi*, *rei*, *papeis*", "enunciado": "Aplique o roteiro.", "passos": [
+          "***chapéu*** (cha-**PÉU**): oxítona terminada no ditongo **aberto** *éu*: **agudo**.",
+          "***ideia*** (i-**DEI**-a): **paroxítona** com ditongo tônico *ei*: **sem acento**.",
+          "***herói*** (he-**RÓI**): oxítona com ditongo **aberto** *ói*: **agudo**.",
+          "***rei*** (**REI**): monossílabo tônico com ditongo **fechado** *ei*: **sem acento**.",
+          "***papéis*** (pa-**PÉIS**): oxítona terminada em **éis** (plural de *papel*): **agudo**."
+        ], "resposta": "chapéu, ideia, herói, rei, papéis." },
+        { "t": "pense", "q": "*Herói* tem acento, *heroico* não. O que explica a diferença?", "a": "*Herói* é **oxítona** com o ditongo aberto *ói*: a regra manda acentuar. *Heroico* é **paroxítona** (he-**ROI**-co): nas paroxítonas, o acento do ditongo aberto foi suprimido pelo Acordo." },
+        { "t": "fonte", "x": "Acordo Ortográfico, Base VIII, 1º, d (oxítonas com éi, éu, ói) e Base IX, 3º (supressão nas paroxítonas). Para as paroxítonas terminadas em -r (*Méier, destróier*), veja a interpretação do VOLP na Aula 5." }
+      ]
+    }
+  ]
+}
