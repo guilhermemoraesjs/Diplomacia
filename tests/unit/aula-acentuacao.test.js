@@ -133,9 +133,8 @@ test('pistas artificiais de comprimento: a alternativa certa não se destaca pel
   const maisLongoCerto = g.filter(b => { const L = b.itens.map(i => i.x.length); return b.itens[L.indexOf(Math.max(...L))].gab === 'C'; }).length; assert.ok(maisLongoCerto <= 5, `o item mais longo é Certo em ${maisLongoCerto} de ${g.length} blocos`);
 });
 test('nenhuma afirmação sobre banca ou prova nas aulas (fora da lista branca mínima de a13.origem, a13.niveis e unidade.json)', () => {
-  const AVISO_A10 = /concursos, bancas\): esse alcance \*\*não foi verificado\*\*/;   // única exceção: ressalva de que o alcance dos decretos NÃO foi verificado (não afirma nada sobre a banca)
   const RE = /banca|nas provas|costuma cobrar|mais cobrad|muito cobrad|cai muito|o mesmo usado pela/i, achados = [];
-  for (const [id, a] of Object.entries(aulas)) { const copia = id === 'a13' ? { ...a, origem: undefined, niveis: undefined } : a; textos(copia).forEach(t => { if (RE.test(t.replace(AVISO_A10, ''))) achados.push(id + ': ' + t.slice(0, 90)); }); }
+  for (const [id, a] of Object.entries(aulas)) { const copia = id === 'a13' ? { ...a, origem: undefined, niveis: undefined } : a; textos(copia).forEach(t => { if (RE.test(t)) achados.push(id + ': ' + t.slice(0, 90)); }); }
   assert.deepEqual(achados, [], 'afirmação sobre a banca fora da lista branca');
   assert.ok(RE.test(aulas.a13.origem), 'a lista branca de a13.origem deveria ainda conter a declaração de que não é questão oficial');
 });
