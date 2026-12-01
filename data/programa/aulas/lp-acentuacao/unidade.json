@@ -13,7 +13,7 @@
   "desdobramento": "lp.1.1.d1",
   "desdobramentoTexto": "ortografia, acentuação e pontuação",
   "recorte": "acentuação gráfica",
-  "aviso": "Esta unidade cobre somente a acentuação gráfica. Ortografia, pontuação e legibilidade (também parte do item 1.1) terão unidades próprias, por isso a situação do item oficial no Programa não é alterada automaticamente. A crase (Base XII, acento grave) também não é ensinada aqui: será tratada na futura unidade de Morfossintaxe (item lp.1.2 do edital), junto com a regência."
+  "aviso": "Esta unidade cobre somente a acentuação gráfica. Ortografia, pontuação e legibilidade (também parte do item 1.1) terão unidades próprias, por isso a situação do item oficial no Programa não é alterada automaticamente. A crase (Base XII, acento grave) também não é ensinada aqui: planejamos tratá-la na futura unidade de Morfossintaxe (item lp.1.2 do edital, que não a cita expressamente), junto com a regência."
  },
  "aulas": [
   {
@@ -123,7 +123,7 @@
     "onde": "PDF publicado pela Academia Brasileira de Letras",
     "url": "https://www.academia.org.br/sites/default/files/conteudo/o_acordo_ortogr_fico_da_lngua_portuguesa_anexoi_e_ii.pdf",
     "sha256": "db6c0e9331cafc5b05dcc992df8a4f3ac1357c30c2268669068abebc11479f95",
-    "uso": "Fonte principal das regras: Bases VII (ditongos), VIII (oxítonas), IX (paroxítonas), X (i e u tônicos), XI (proparoxítonas), XIII (supressão de acentos em derivados) e XIV (trema). A Base XII (acento grave, crase) foi lida, mas está fora do recorte: será tratada na unidade de Morfossintaxe (lp.1.2). O Anexo II é a Nota explicativa do próprio Acordo, que não deve ser confundida com a Nota explicativa da Comissão da ABL sobre o VOLP (fonte abaixo).",
+    "uso": "Fonte principal das regras: Bases VII (ditongos), VIII (oxítonas), IX (paroxítonas), X (i e u tônicos), XI (proparoxítonas), XIII (supressão de acentos em derivados) e XIV (trema). A Base XII (acento grave, crase) foi lida, mas está fora do recorte: planejamos tratá-la na futura unidade de Morfossintaxe (lp.1.2); o edital não a cita expressamente. O Anexo II é a Nota explicativa do próprio Acordo, que não deve ser confundida com a Nota explicativa da Comissão da ABL sobre o VOLP (fonte abaixo).",
     "acesso": "01/12/2026"
    },
    {
@@ -149,7 +149,7 @@
     "titulo": "Vocabulário Ortográfico da Língua Portuguesa (VOLP), 6ª edição (online)",
     "onde": "Academia Brasileira de Letras, https://www.academia.org.br/nossa-lingua/busca-no-vocabulario",
     "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario",
-    "uso": "Conferência palavra por palavra de toda a grafia usada nas aulas (arquivo verificacao-volp.json, gerado por scripts/aulas/verificar-volp.js). Consulta feita em 01/12/2026. Atenção: nos estados “lema” e “flexão”, o snapshot confirma o verbete-base (ex.: o verbo, o singular), e não a forma flexionada em si.",
+    "uso": "Conferência palavra por palavra de toda a grafia usada nas aulas (arquivo verificacao-volp.json, gerado por scripts/aulas/verificar-volp.js). Consulta feita em 01/12/2026. Atenção: nos estados “lema” e “flexão”, o snapshot confirma o verbete-base (ex.: o verbo, o singular), e não a forma flexionada em si. Consulta pontual, também em 01/12/2026 (VOLP online, busca de palavras), fora do arquivo verificacao-volp.json, que não foi regenerado: registram-se as duas grafias de bebé/bebê, puré/purê, guiché/guichê, bidé/bidê e croché/crochê; harém, armazém, refém, feiura e baiuca constam como verbetes; não retornaram entrada as formas regulares armazéns, reféns, haréns e hifens (plurais) nem amámos; académico e económico não aparecem (o VOLP registra acadêmico e econômico).",
     "acesso": "01/12/2026"
    },
    {
@@ -215,7 +215,7 @@
   "pendencias": [
    "O texto dos decretos foi lido na Legislação Informatizada da Câmara dos Deputados, que informa a data e a página do Diário Oficial da União. O cotejo com o Diário Oficial (in.gov.br) e com o Portal do Planalto não foi possível: esses sites não respondem a partir do ambiente em que o curso foi produzido.",
    "Os decretos consultados fixam o período de transição (até 31/12/2015) e a coexistência das normas nesse período. Não usam a palavra “obrigatório” nem detalham as consequências do fim da transição para situações específicas (documentos oficiais, concursos, bancas). Esse alcance não foi verificado: a aula afirma apenas o que os atos dizem.",
-   "O formato real das provas de Língua Portuguesa do CACD e o comportamento da banca (o que costuma ser cobrado) não foram confirmados em provas anteriores nem em edital: nenhuma afirmação sobre a banca consta das aulas; o nível “CACD” dos exercícios é prática autoral, sem equivalência declarada."
+   "O formato real das provas de Língua Portuguesa do CACD e o comportamento da banca (o que costuma ser cobrado) não foram confirmados: nenhuma afirmação sobre a banca consta das aulas, e o nível “CACD” dos exercícios é prática autoral, sem equivalência declarada. Como indício, o arquivo do repositório data/simulados/provas/2025-manha.json (prova de 2025, 1ª fase, manhã) traz 120 questões do tipo certo/errado, 40 delas de Língua Portuguesa; isso não confirma o formato de 2026. Por isso as questões de cinco alternativas (c09 a c12) são prática complementar."
   ]
  },
  "producao": {

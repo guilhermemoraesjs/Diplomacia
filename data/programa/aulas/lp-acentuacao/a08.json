@@ -28,7 +28,7 @@
       "id": "s2",
       "titulo": "Quando o i ou o u tônico NÃO leva acento",
       "blocos": [
-        { "t": "p", "x": "Se o *i* ou o *u* tônico forma sílaba com a **consoante seguinte** (**l, m, n, r, z** ou o dígrafo **nh**), ele **não** leva acento. A única consoante que não “puxa” o *i*/*u* é o **s** final: *país*, *baús* levam acento." },
+        { "t": "p", "x": "Se o *i* ou o *u* tônico forma sílaba com a **consoante seguinte** (**l, m, n, r, z** ou o dígrafo **nh**; para o Acordo, o *nh* também “segura” o *i*), ele **não** leva acento. A única consoante que não “puxa” o *i*/*u* é o **s** final: *país*, *baús* levam acento." },
         { "t": "regra", "titulo": "i e u tônicos que formam sílaba com a consoante seguinte (Base X, 2º)", "cond": "Sem acento quando o *i* ou o *u* tônico, depois de vogal, forma sílaba com **l, m, n, r, z** ou **nh** (para o Acordo, a consoante “segura” o *i* ou o *u*).", "ex": [], "nao": ["ruim|ru-IM", "ruins|ru-INS", "juiz|ju-IZ", "raiz|ra-IZ", "paul|pa-UL", "Raul|ra-UL", "adail|a-da-IL", "ainda|a-IN-da", "constituinte|cons-ti-tu-IN-te", "oriundo|o-ri-UN-do", "triunfo|tri-UN-fo", "atrair|a-tra-IR", "influir|in-flu-IR", "sair|sa-IR", "cair|ca-IR", "bainha|ba-I-nha", "rainha|ra-I-nha", "moinho|mo-I-nho", "campainha|cam-pa-I-nha"], "obs": "Base X, 2º: bainha, moinho, rainha; adail, paul, Raul; Aboim, Coimbra, ruim; ainda, constituinte, oriundo, ruins, triunfo; atrair, demiurgo, influir, influirmos; juiz, raiz." },
         { "t": "tabela", "cab": ["Sem acento (i/u + consoante)", "Com acento (i/u sozinho ou com s)", "O que mudou"], "linhas": [
           ["**juiz** (ju-IZ)", "**juízes** (ju-Í-zes)", "No plural, o *z* passa para a sílaba seguinte, e o *i* fica sozinho."],
@@ -47,7 +47,7 @@
       "blocos": [
         { "t": "p", "x": "O Acordo trata à parte o i e o u tônicos que vêm **depois de um ditongo** (Base X, 4º a 6º):" },
         { "t": "lista", "ord": false, "itens": [
-          "**Paroxítonas:** **sem acento** (*feiura, baiuca, boiuno, cheiinho, saiinha*).",
+          "**Paroxítonas:** **sem acento** (*baiuca, boiuno, cheiinho, saiinha*, exemplos do Acordo; *feiura* é aplicação da mesma regra: *u* tônico depois do ditongo *ei*, em paroxítona).",
           "**Oxítonas, em final de palavra ou seguidas de s:** **com acento** (*Piauí, teiú, teiús*). Se a consoante final for outra, **sem acento** (*cauim*).",
           "**Ditongos tônicos iu e ui precedidos de vogal:** **sem acento** (*distraiu, instruiu, pauis*)."
         ] },

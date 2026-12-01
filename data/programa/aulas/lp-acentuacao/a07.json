@@ -33,7 +33,7 @@
           ["papel, anel, hotel, pastel, fiel", "papéis, anéis, hotéis, pastéis, fiéis", "oxítona em **-el** → **-éis** (com acento)"],
           ["anzol, lençol, farol, sol, caracol", "anzóis, lençóis, faróis, sóis, caracóis", "oxítona em **-ol** → **-óis** (com acento)"],
           ["barril, fuzil", "barris, fuzis", "oxítona em **-il** → **-is** (sem acento)"],
-          ["azul, paul", "azuis, pauis", "oxítona em **-ul** → **-uis** (sem acento, Base X, 6º)"]
+          ["azul, paul", "azuis, pauis", "oxítona em **-ul** → **-uis** (sem acento: ditongo *ui*, Base VII, 2º, a; *pauis*, Base X, 6º)"]
         ], "leg": "Atenção: isso vale para **oxítonas**. Em paroxítonas terminadas em *-l* (*fácil, nível, útil*), o plural é *fáceis, níveis, úteis*: **-eis** com acento por outra regra (paroxítona em -eis, Aula 5)." },
         { "t": "palavras", "rotulo": "Singulares e plurais em -il e -ul (sem acento)", "itens": ["barril|bar-RIL", "barris|bar-RIS", "fuzil|fu-ZIL", "fuzis|fu-ZIS", "azul|a-ZUL", "azuis|a-ZUIS", "paul|pa-UL", "pauis|pa-UIS"] }
       ]

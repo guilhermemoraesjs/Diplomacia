@@ -7,7 +7,7 @@
   "Aprender com o gabarito comentado, e não apenas conferir a alternativa.",
   "Treinar o formato certo/errado (julgar afirmações), além da múltipla escolha."
  ],
- "origem": "Todas as questões desta unidade são **autorais**, escritas para este curso. Nenhuma é questão oficial do Cebraspe nem de outra banca, e nenhuma foi retirada de prova anterior. Os blocos do nível CACD usam textos contextualizados e o julgamento certo/errado como prática; o nome do nível não indica equivalência com o formato nem com a dificuldade de qualquer prova. As questões de múltipla escolha com cinco alternativas (c09 a c12) são **prática complementar** e não seguem o formato certo/errado.",
+ "origem": "Todas as questões desta unidade são **autorais**, escritas para este curso. Nenhuma é questão oficial do Cebraspe nem de outra banca, e nenhuma foi retirada de prova anterior. Os blocos do nível CACD usam textos contextualizados e o julgamento certo/errado como prática; o nome do nível não indica equivalência com o formato nem com a dificuldade de qualquer prova. As questões de múltipla escolha com cinco alternativas (c09 a c12) são **prática complementar** e não correspondem ao formato de 1ª fase (certo/errado).",
  "niveis": [
   {
    "id": "basico",
@@ -158,9 +158,9 @@
    "id": "b08",
    "nivel": "basico",
    "tipo": "ce",
-   "q": "Julgue o item: todo acento agudo ou circunflexo marca a sílaba tônica da palavra.",
+   "q": "Julgue o item: todo acento agudo ou circunflexo marca a sílaba tônica onde aparece.",
    "gab": "C",
-   "exp": "Certo. O acento gráfico (agudo ou circunflexo) sempre marca uma sílaba tônica: muitas palavras têm tônica sem acento gráfico, mas toda sílaba com acento é tônica (Aula 1, seção 2). O acento grave, da crase, é diferente: não marca tônica (Aula 1, seção 1), e a crase será estudada na unidade de Morfossintaxe."
+   "exp": "Certo. O acento gráfico (agudo ou circunflexo) sempre marca uma sílaba tônica: muitas palavras têm tônica sem acento gráfico, mas toda sílaba com acento é tônica (Aula 1, seção 2). O acento grave, da crase, é diferente: não marca tônica (Aula 1, seção 1), e a crase é assunto planejado para a futura unidade de Morfossintaxe."
   },
   {
    "id": "b09",
@@ -286,7 +286,7 @@
    "tipo": "me",
    "q": "Por que *jóquei* leva acento e *ideia* não?",
    "alt": [
-    "*Jóquei* termina em *-ei*, terminação que exige acento na paroxítona; *ideia* termina em *-a*, e seu ditongo *ei* perdeu o acento.",
+    "*Jóquei* termina em *-ei*, terminação que exige acento; *ideia* perdeu o acento do ditongo tônico *ei*.",
     "*Jóquei* é oxítona, categoria que exige acento; *ideia* é paroxítona, categoria que o dispensa.",
     "*Jóquei* tem hiato, que exige acento; *ideia* tem ditongo, que não exige.",
     "As duas deveriam levar acento; a falta de acento em *ideia* é uma exceção sem regra, mantida por tradição."
@@ -476,7 +476,7 @@
     "armazéms"
    ],
    "gab": "A",
-   "exp": "Oxítona polissílaba em **-em** → plural em **-ens**, também oxítona, com acento agudo (Aula 6, seção 2; Base VIII, 1º, c): *armazéns*. O plural das oxítonas em *-m* troca o *-m* por *-ns* (*refém → reféns*). *Armazens* omite o acento que a regra exige (como em *parabéns* e *reféns*). *Armazêns* usa circunflexo, reservado ao plural de *ter* e *vir* e de seus compostos (*têm, contêm*; Aula 9, seção 3). *Armazéms* termina em *-ms*, e não em *-ns*, como pede o plural dessas palavras.",
+   "exp": "Oxítona polissílaba em **-em** → plural em **-ens**, também oxítona, com acento agudo (Aula 6, seção 2; Base VIII, 1º, c): *armazéns*. O plural das oxítonas em *-em* é feito em *-ens* (*refém → reféns*; Base VIII, 1º, c). *Armazens* omite o acento que a regra exige (como em *parabéns* e *reféns*). *Armazêns* usa circunflexo, reservado ao plural de *ter* e *vir* e de seus compostos (*têm, contêm*; Aula 9, seção 3). *Armazéms* termina em *-ms*, e não em *-ens*, como pede o plural dessas palavras.",
    "ver": [
     "armazéns"
    ]
@@ -854,7 +854,7 @@
    "texto": "A negociação do acordo comercial entre os países do bloco avançou durante a reunião ministerial. Os delegados têm confiança de que o texto final contém compromissos equilibrados, embora alguns pontos ainda exijam ajustes. O secretário-executivo mantém o cronograma e, ontem, não pôde participar da sessão de encerramento.",
    "itens": [
     {
-     "x": "A forma verbal “têm” recebe circunflexo por ser a terceira pessoa do plural do presente do indicativo de *ter*, o que a distingue de “tem”.",
+     "x": "“Têm” recebe circunflexo por ser a 3ª pessoa do plural do presente de *ter*, distinta de “tem”.",
      "gab": "C",
      "exp": "Certo. Base IX, 5º, c: *têm* e *vêm* (plural) recebem circunflexo para se distinguirem de *tem* e *vem* (singular) (Aula 9, seção 3)."
     },
@@ -864,7 +864,7 @@
      "exp": "Errado. O sujeito é “o texto” (singular): *contém*, oxítona em *-ém*, com agudo. O circunflexo caberia ao plural (*contêm*) (Aula 9, seção 3)."
     },
     {
-     "x": "“Pôde” é acentuada por ser paroxítona terminada em -e.",
+     "x": "“Pôde” é acentuada por ser uma paroxítona terminada em -e, terminação que exige acento.",
      "gab": "E",
      "exp": "Errado. Paroxítonas terminadas em *-e* não levam acento. *Pôde* tem circunflexo por ser acento diferencial obrigatório (pretérito perfeito × presente *pode*; Base IX, 6º, a) (Aula 9, seção 2)."
     },
@@ -903,7 +903,7 @@
      "exp": "Errado. Nas paroxítonas, o ditongo tônico *ei* (e também *oi*) **não** é acentuado (Base IX, 3º): *assembleia* e *ideia* são grafadas sem acento (Aula 5, seção 4)."
     },
     {
-     "x": "“Histórico” e “heroico” são acentuadas pela mesma regra.",
+     "x": "“Histórico” e “heroico” são acentuadas pela mesma regra, a das paroxítonas com ditongo tônico.",
      "gab": "E",
      "exp": "Errado. *Histórico* (his-**TÓ**-ri-co) é proparoxítona e leva acento. *Heroico* (he-**ROI**-co) é paroxítona com ditongo tônico *oi*, e **não** tem acento (Aula 4, seção 1; Aula 5, seção 4)."
     }
@@ -924,22 +924,22 @@
    "texto": "A saída de divisas preocupou os economistas, mas a raiz do problema, segundo o relatório, estava no juízo equivocado sobre os juros. O ministro saiu da reunião e afirmou que construiu, com a equipe, um plano de transição.",
    "itens": [
     {
-     "x": "A palavra “saída” é acentuada porque o *i* tônico, em hiato com o *a*, fica sozinho na sílaba.",
+     "x": "“Saída” é acentuada porque o *i* tônico, em hiato com o *a*, fica sozinho na sílaba.",
      "gab": "C",
      "exp": "Certo. Sa-**Í**-da: *i* tônico, sozinho na sílaba, precedido de vogal com a qual não forma ditongo (Base X, 1º) (Aula 8, seção 1)."
     },
     {
-     "x": "“Saiu” e “construiu” não são acentuadas porque o ditongo tônico *iu* vem depois de vogal.",
+     "x": "“Saiu” e “construiu” não são acentuadas: o ditongo tônico *iu* vem depois de vogal.",
      "gab": "C",
      "exp": "Certo. Base X, 6º: prescinde-se do acento nos ditongos tônicos *iu* e *ui* precedidos de vogal (*distraiu, instruiu*). Já *saí* e *construí* levam acento (Aula 8, seção 3)."
     },
     {
-     "x": "“Raiz” recebe acento porque o *i* tônico forma hiato com o *a*.",
+     "x": "“Raiz” recebe acento porque o *i* tônico forma hiato com o *a* e fica sozinho na sílaba.",
      "gab": "E",
      "exp": "Errado. Em *ra-**IZ***, o *z* fecha a sílaba do *i* e a regra não manda acentuar (Base X, 2º). O acento aparece no plural, *raízes*, em que o *i* fica sozinho na sílaba (Aula 8, seção 2)."
     },
     {
-     "x": "“Juízo” dispensa acento por ser paroxítona terminada em -o.",
+     "x": "“Juízo” dispensa acento por ser paroxítona terminada em -o, como “gosto” e “livro”.",
      "gab": "E",
      "exp": "Errado. Ju-**Í**-zo tem *i* tônico sozinho em hiato com o *u*: a regra do hiato (Base X, 1º) manda acentuar, independentemente da terminação (Aula 8, seção 1)."
     }
@@ -967,12 +967,12 @@
      "exp": "Certo. Pa-**PÉIS**: oxítona com o ditongo aberto *éi* seguido de *s* (Base VIII, 1º, d) (Aula 7, seção 2)."
     },
     {
-     "x": "“Reféns” é paroxítona terminada em -ens e, por isso, leva acento.",
+     "x": "“Reféns” é uma paroxítona terminada em -ens e, por essa razão, leva acento agudo.",
      "gab": "E",
      "exp": "Errado. *Reféns* (re-**FÉNS**) é **oxítona** polissílaba terminada em *-ens*, e é essa a regra do acento agudo (Base VIII, 1º, c). As paroxítonas em *-ens* (*jovens, itens*) não levam acento (Aula 6, seção 2)."
     },
     {
-     "x": "“Heroísmo” é acentuada por conter hiato com *i* tônico, e “herói”, por ser oxítona com ditongo aberto.",
+     "x": "“Heroísmo” leva acento por causa do hiato com *i* tônico, e “herói”, pelo ditongo aberto.",
      "gab": "C",
      "exp": "Certo. *He-ro-**ÍS**-mo*: *i* tônico com *s* depois de vogal. *He-**RÓI***: oxítona com o ditongo aberto *ói* (Aula 8, seção 1; Aula 7, seção 2)."
     },
@@ -997,12 +997,12 @@
    "texto": "“A idéia de que o vôo seria suspenso não agradou aos passageiros que lêem o comunicado; eles vêem o problema com tranqüilidade.”",
    "itens": [
     {
-     "x": "A grafia “vôo” foi mantida pelo Acordo.",
+     "x": "A grafia “vôo” foi mantida pelo Acordo, com o circunflexo no hiato.",
      "gab": "E",
      "exp": "Errado. Passou a **voo**: supressão do circunflexo nos hiatos *oo* (Base IX, 8º) (Aula 8, seção 4)."
     },
     {
-     "x": "“Idéia” passou a ser grafada “ideia”.",
+     "x": "“Idéia” passou a ser grafada “ideia” após o Acordo.",
      "gab": "C",
      "exp": "Certo. Paroxítona com ditongo tônico *ei*: sem acento (Base IX, 3º) (Aula 5, seção 4)."
     },
@@ -1032,22 +1032,22 @@
    "texto": "O relatório inclui um álbum de gráficos, a análise de um tributo sobre automóveis e uma discussão sobre a vulnerabilidade de sistemas em que um vírus pode paralisar serviços essenciais; os especialistas consideram o texto útil para decisões futuras.",
    "itens": [
     {
-     "x": "“Automóveis” é acentuada por ser proparoxítona.",
+     "x": "“Automóveis” é acentuada por ser proparoxítona, com a tônica na antepenúltima sílaba.",
      "gab": "E",
      "exp": "Errado. Au-to-**MÓ**-veis é paroxítona terminada em *-eis* (plural de *automóvel*), e é essa a regra do acento (Aula 5, seção 2)."
     },
     {
-     "x": "“Álbum” e “vírus” recebem acento por serem paroxítonas terminadas em -um e -us, respectivamente.",
+     "x": "“Álbum” e “vírus” recebem acento por serem paroxítonas terminadas em -um e -us.",
      "gab": "C",
      "exp": "Certo. Paroxítonas terminadas em *-um, -uns, -us* levam acento (Base IX, 2º, b) (Aula 5, seção 2)."
     },
     {
-     "x": "“Útil” é oxítona e, por isso, leva acento.",
+     "x": "“Útil” leva acento por ser uma oxítona terminada em -l, terminação que o exige.",
      "gab": "E",
      "exp": "Errado. Ú-til é **paroxítona** terminada em *-l*, e é essa terminação que exige o acento (Base IX, 2º, a) (Aula 5, seção 2)."
     },
     {
-     "x": "“Análise” é acentuada por ser proparoxítona.",
+     "x": "“Análise” é acentuada por ser proparoxítona, com tônica na antepenúltima.",
      "gab": "C",
      "exp": "Certo. A-**NÁ**-li-se: tônica na antepenúltima sílaba (Aula 4, seção 1)."
     }
@@ -1082,7 +1082,7 @@
      "exp": "Certo. É um dos acentos diferenciais mantidos pelo Acordo (Base VIII, 3º) (Aula 9, seção 2)."
     },
     {
-     "x": "“Pôde” é a única forma do verbo *poder* cujo acento é **diferencial**: distingue o pretérito perfeito de “pode”.",
+     "x": "“Pôde” é a única forma de *poder* com acento **diferencial**: distingue-a de “pode”.",
      "gab": "C",
      "exp": "Certo. O circunflexo de *pôde* é o acento diferencial que distingue o pretérito perfeito do presente *pode* (Base IX, 6º, a; Aula 9, seção 2). Outras formas de *poder* só levam acento pelas regras gerais (*poderá*, oxítona em *-a*; *podíamos*, proparoxítona), e não por distinção entre palavras."
     }
@@ -1100,7 +1100,7 @@
    "texto": "Foi facilmente aprovada a proposta, e somente depois, ao tomarem um cafezinho, os delegados comentaram o discurso do avô de um dos candidatos.",
    "itens": [
     {
-     "x": "“Somente” mantém o acento do adjetivo “só”.",
+     "x": "“Somente” mantém o acento agudo do adjetivo “só” da base.",
      "gab": "E",
      "exp": "Errado. Base XIII, 1º: *só → somente* (o acento desaparece) (Aula 10, seção 3)."
     },
@@ -1110,7 +1110,7 @@
      "exp": "Errado. Nos derivados com sufixo iniciado por *z*, o circunflexo (e o agudo) da base é **suprimido**: *avô → avozinho* (Base XIII, 2º) (Aula 10, seção 3)."
     },
     {
-     "x": "“Facilmente” não é acentuada porque, nos advérbios em -mente, perde-se o acento do adjetivo de base.",
+     "x": "“Facilmente” não é acentuada: nos advérbios em -mente, perde-se o acento do adjetivo.",
      "gab": "C",
      "exp": "Certo. Base XIII, 1º: *fácil → facilmente* (Aula 10, seção 3)."
     },

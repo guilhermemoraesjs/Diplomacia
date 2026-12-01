@@ -47,7 +47,7 @@
         { "t": "lista", "ord": true, "itens": [
           "**Chamar à distância.** Imagine chamar alguém pelo nome ou dizer a palavra em voz alta, prolongando-a: *caféééé*, *cadeeerno*. A sílaba que se alonga é a tônica.",
           "**Deslocar a ênfase.** Pronuncie a palavra com a ênfase em cada sílaba, uma de cada vez. Só uma versão soará natural.",
-          "**Comparar pares.** Palavras **parecidas** na escrita podem diferir pela tônica, e o acento gráfico mostra qual é a lida (*sabia*, *sábia*, *sabiá*)."
+          "**Comparar pares.** Palavras **parecidas** na escrita podem diferir pela tônica, e o acento gráfico mostra qual é a leitura (*sabia*, *sábia*, *sabiá*)."
         ] },
         { "t": "palavras", "rotulo": "Mesmas letras, tônicas diferentes", "itens": ["sabia|sa-BI-a", "sábia|SÁ-bia", "sabiá|sa-bi-Á"] },
         { "t": "p", "x": "Na verdade, as três palavras acima têm grafias diferentes por causa justamente da acentuação gráfica: *sabia* (verbo *saber*, no imperfeito), *sábia* (feminino de *sábio*) e *sabiá* (a ave). O acento aparece para mostrar onde a tônica está." },

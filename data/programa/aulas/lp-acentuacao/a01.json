@@ -19,7 +19,7 @@
         { "t": "tabela", "cab": ["Sinal", "Nome", "Para que serve", "Exemplos"], "linhas": [
           ["´", "acento agudo", "Marca a sílaba tônica quando a vogal é aberta (á, é, ó) e também as vogais **i** e **u** tônicas de certos hiatos (í, ú).", "café, avó, saída, baú"],
           ["^", "acento circunflexo", "Marca a sílaba tônica quando a vogal é fechada (â, ê, ô).", "você, avô, lâmpada"],
-          ["`", "acento grave", "Indica a **crase** (a + a). Não marca sílaba tônica. Não é ensinado nesta unidade: a crase (Base XII) será tratada na futura unidade de Morfossintaxe (item 1.2 do edital).", "à, àquele"],
+          ["`", "acento grave", "Indica a **crase** (a + a). Não marca sílaba tônica. Não é ensinado nesta unidade: planejamos tratar a crase (Base XII) na futura unidade de Morfossintaxe (item 1.2 do edital, que não a cita expressamente).", "à, àquele"],
           ["~", "til", "Sinal de nasalidade (ã, õ). Não é acento tônico: pode estar numa sílaba átona.", "irmã, mãe, órfão"],
           ["¨", "trema", "Foi **suprimido** das palavras portuguesas pelo Acordo (Base XIV).", "antes: tranqüilo; hoje: tranquilo"],
           ["ç", "cedilha", "É a letra *c* com valor de /s/ antes de *a*, *o*, *u*. Não é acento.", "cabeça"]
@@ -39,7 +39,7 @@
           ["Como percebê-lo", "Ouvindo e pronunciando", "Olhando para a palavra escrita"],
           ["Exemplos", "**CA**sa, ca**FÉ**, jar**DIM**", "ca**fé** (tem), casa e jardim (não têm)"]
         ] },
-        { "t": "atencao", "x": "A regra de ouro: **a sílaba que recebe acento gráfico (agudo ou circunflexo) é sempre a tônica; mas nem toda sílaba tônica recebe acento gráfico.** O acento gráfico nunca *muda* a tônica; ele apenas a *registra*." },
+        { "t": "atencao", "x": "A regra de ouro: **a sílaba que recebe acento gráfico (agudo ou circunflexo) é sempre tônica; mas nem toda sílaba tônica recebe acento gráfico.** (Nos compostos com hífen, cada elemento mantém o seu acento.) O acento gráfico nunca *muda* a tônica; ele apenas a *registra*." },
         { "t": "palavras", "rotulo": "Tônica sem acento gráfico (a escrita não precisa avisar)", "itens": ["casa|CA-sa", "livro|LI-vro", "jardim|jar-DIM", "cantar|can-TAR", "mesa|ME-sa"] },
         { "t": "palavras", "rotulo": "Tônica com acento gráfico (a escrita avisa)", "itens": ["café|ca-FÉ", "árvore|ÁR-vo-re", "órfão|ÓR-fão", "saída|sa-Í-da", "você|vo-CÊ"] },
         { "t": "pense", "q": "A palavra *jardim* tem acento tônico? E acento gráfico?", "a": "Tem acento tônico (jar-**DIM**: a tônica é a última sílaba), mas **não** tem acento gráfico, porque nenhuma regra de acentuação o exige." }
@@ -97,7 +97,7 @@
       "id": "s5",
       "titulo": "Mapa da unidade e como estudar",
       "blocos": [
-        { "t": "p", "x": "Esta unidade é a primeira parte do item oficial **1.1 do edital (Sistema gráfico: ortografia, acentuação e pontuação; legibilidade)**. Ela cobre **somente a acentuação gráfica**; ortografia, pontuação e legibilidade terão unidades próprias. O acento grave (a crase, Base XII) também fica de fora: será tratado na futura unidade de **Morfossintaxe** (item 1.2 do edital), junto com a regência." },
+        { "t": "p", "x": "Esta unidade é a primeira parte do item oficial **1.1 do edital (Sistema gráfico: ortografia, acentuação e pontuação; legibilidade)**. Ela cobre **somente a acentuação gráfica**; ortografia, pontuação e legibilidade terão unidades próprias. O acento grave (a crase, Base XII) também fica de fora: planejamos tratá-lo na futura unidade de **Morfossintaxe** (item 1.2 do edital, que não cita a crase expressamente), junto com a regência." },
         { "t": "lista", "ord": true, "itens": [
           "**Introdução** (esta aula).",
           "**Pré-requisito I:** sílabas e encontros vocálicos.",
