@@ -20,18 +20,20 @@
           ["24/06/1996", "O Brasil **deposita o instrumento de ratificação** junto ao governo português."],
           ["01/01/2007", "O Acordo **entra em vigor internacional**, inclusive para o Brasil, no plano jurídico externo."],
           ["29/09/2008", "O **Decreto nº 6.583** promulga o Acordo no Brasil (Art. 1º: “será executado e cumprido tão inteiramente como nele se contém”)."],
-          ["01/01/2009", "O Acordo **produz efeitos** no Brasil (Art. 2º do Decreto). Período de transição previsto: até 31/12/2012, com coexistência da norma antiga e da nova."],
-          ["até 31/12/2015", "O período de transição foi **prorrogado**, e o Acordo passou a ser obrigatório em 01/01/2016 (informação conferida em fonte secundária; o ato de prorrogação não foi consultado no original)."]
+          ["01/01/2009", "O Acordo **produz efeitos** no Brasil (Decreto nº 6.583/2008, Art. 2º). O decreto previa, na origem, período de transição até 31/12/2012."],
+          ["27/12/2012", "O **Decreto nº 7.875/2012** (DOU de 28/12/2012, p. 9) dá nova redação ao parágrafo único do Art. 2º: a implementação obedece a um período de transição de **1º/01/2009 a 31/12/2015**, “durante o qual coexistirão a norma ortográfica atualmente em vigor e a nova norma estabelecida”. Vigora desde a publicação."]
         ] },
         { "t": "p", "x": "O **VOLP** (Vocabulário Ortográfico da Língua Portuguesa), da Academia Brasileira de Letras, é o instrumento que aplica as Bases do Acordo às palavras. A 5ª edição (2009) incorporou as Bases; a **6ª edição**, disponível online, registra 382 mil entradas e reafirma os mesmos princípios (Nota editorial da 6ª edição)." },
-        { "t": "fonte", "x": "Decreto nº 6.583, de 29/09/2008 (Art. 1º e 2º, e considerandos); texto do Acordo (Anexo I); Nota editorial da 6ª edição do VOLP. Para a vigência obrigatória a partir de 2016, a fonte consultada foi secundária." }
+        { "t": "atencao", "x": "**Alcance jurídico: o que os atos dizem (e o que não dizem).** O Decreto nº 6.583/2008 promulga o Acordo e o torna executável “tão inteiramente como nele se contém”. Pelo parágrafo único do Art. 2º (redação do Decreto nº 7.875/2012), a **transição** vai de **1º/01/2009 a 31/12/2015**, e nesse período **coexistem** a norma antiga e a nova. Em consequência, **a partir de 1º/01/2016 não há mais coexistência prevista** entre elas. Os decretos consultados **não** usam a palavra “obrigatório” nem detalham o efeito do fim da transição em situações específicas (documentos oficiais, concursos, bancas): esse alcance **não foi verificado** nesta unidade." },
+        { "t": "p", "x": "O **Decreto nº 6.586/2008** é um **ato complementar**: determina providências dos ministérios da Educação, da Cultura e das Relações Exteriores para a elaboração de um vocabulário ortográfico comum e, para os **livros escolares distribuídos pelo MEC à rede pública**, prevê circulação nas duas ortografias em 2009 e, a partir de 2010, somente na nova. Ele **não** define o prazo geral de transição, que é o do Decreto nº 6.583/2008." },
+        { "t": "fonte", "x": "Decreto nº 6.583/2008 (texto original, Art. 1º e 2º, e considerandos); **Decreto nº 7.875/2012** (Câmara dos Deputados, Legislação Informatizada, publicação original: DOU, Seção 1, 28/12/2012, p. 9); Decreto nº 6.586/2008 (DOU, Seção 1, 30/09/2008, p. 9); Nota editorial da 6ª edição do VOLP. **Pendência registrada:** o cotejo com o Diário Oficial e com o Planalto não pôde ser feito (sites inacessíveis nesta produção)." }
       ]
     },
     {
       "id": "s2",
       "titulo": "Quadro: o que mudou na acentuação",
       "blocos": [
-        { "t": "tabela", "cab": ["Assunto", "Antes (até 2008)", "Agora", "Base"], "linhas": [
+        { "t": "tabela", "cab": ["Assunto", "Antes do Acordo", "Agora", "Base"], "linhas": [
           ["Trema", "tranqüilo, freqüente, lingüiça, agüentar", "**tranquilo, frequente, linguiça, aguentar**", "XIV"],
           ["Ditongos éi, ói em **paroxítonas**", "idéia, assembléia, heróico, jibóia", "**ideia, assembleia, heroico, jiboia**", "IX, 3º"],
           ["Hiato **oo**", "vôo, enjôo, perdôo", "**voo, enjoo, perdoo**", "IX, 8º"],
@@ -62,7 +64,7 @@
         { "t": "tabela", "cab": ["Base (com acento)", "Derivado (sem o acento da base)"], "linhas": [
           ["café", "cafezinho, cafezada"], ["avó, avô", "avozinha, avozinho"], ["chapéu", "chapeuzinho"], ["herói", "heroizito"], ["órfão", "orfãozinho (o til permanece)"], ["bênção", "bençãozinha (o til permanece)"], ["lâmpada", "lampadazita"]
         ] },
-        { "t": "p", "x": "**Por que isso acontece?** O acento gráfico só pode marcar a sílaba tônica. Em *cafezinho*, a tônica passou para o sufixo (*ca-fe-**ZI**-nho*); a antiga tônica de *café* deixou de ser a tônica da palavra. A regra foi estendida aos advérbios em *-mente* por tradição, embora ali a sílaba da base conserve um acento secundário." },
+        { "t": "p", "x": "**Por que isso acontece?** O acento gráfico só pode marcar a sílaba tônica. Em *cafezinho*, a tônica passou para o sufixo (*ca-fe-**ZI**-nho*); a antiga tônica de *café* deixou de ser a tônica da palavra. Nos advérbios em *-mente*, a sílaba da base conserva um acento secundário, mas a escrita também suprime o acento da base (Base XIII, 1º)." },
         { "t": "pegadinha", "x": "A supressão só atinge o acento **agudo ou circunflexo**. O **til** fica: *órfão → orfãozinho*, *bênção → bençãozinha*. E ela só vale para **sufixos iniciados por z** e para **-mente**. Em outros derivados, o acento aparece conforme as regras gerais (*cafeína*, por exemplo, tem acento por causa do hiato)." }
       ]
     },

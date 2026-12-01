@@ -83,7 +83,9 @@ test('fontes: consultadas com URL e SHA-256, referências indicadas marcadas com
   const f = unidade.fontes; assert.ok(f.consultadas.length >= 5);
   f.consultadas.forEach(s => { assert.match(s.url, /^https:\/\//); assert.ok(s.titulo && s.uso); if (/\.pdf$/.test(s.url)) assert.match(s.sha256, /^[0-9a-f]{64}$/, s.titulo); });
   assert.ok(f.consultadas.some(s => /Decreto nº 6\.583/.test(s.titulo)) && f.consultadas.some(s => /Acordo Ortográfico/.test(s.titulo)) && f.consultadas.some(s => /VOLP/.test(s.titulo)));
-  assert.ok(f.consultadas.some(s => /SECUNDÁRIA/.test(s.onde)), 'fonte secundária identificada como tal');
+  assert.ok(f.consultadas.some(s => /7\.875/.test(s.titulo)) && f.consultadas.some(s => /6\.586/.test(s.titulo)), 'Decretos 7.875/2012 e 6.586/2008 citados');
+  assert.ok(!JSON.stringify(unidade).match(/wikip/i), 'sem Wikipédia'); assert.ok(f.consultadas.every(s => /camara\.leg\.br|academia\.org\.br/i.test(s.url)), 'só fontes oficiais');
+  assert.ok(Array.isArray(f.pendencias) && f.pendencias.length >= 1, 'pendências registradas');
   f.indicadas.forEach(s => assert.match(s.nota, /Não foi consultada/)); assert.ok(f.divergencias.length >= 5 && /oficial do Cebraspe/.test(f.limitacoes));
   assert.equal(f.verificacao, 'verificacao-volp.json');
 });

@@ -1,9 +1,9 @@
 {
  "fonte": "VOLP online da Academia Brasileira de Letras (https://www.academia.org.br/nossa-lingua/busca-no-vocabulario)",
  "consultadoEm": "2026-12-01",
- "total": 611,
+ "total": 613,
  "contagem": {
-  "verbete": 405,
+  "verbete": 407,
   "lema": 123,
   "acordo": 69,
   "flexao": 13,
@@ -153,6 +153,10 @@
   "anéis": {
    "estado": "acordo",
    "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "ânimo": {
+   "estado": "verbete",
+   "entrada": "ânimo s.m.; cf. animo, fl. do v. animar"
   },
   "Antônio": {
    "estado": "acordo",
@@ -481,6 +485,10 @@
   "caju": {
    "estado": "verbete",
    "entrada": "caju s.m."
+  },
+  "câmara": {
+   "estado": "verbete",
+   "entrada": "câmara s.f. \"aposento\"; cf. camará"
   },
   "campainha": {
    "estado": "verbete",

@@ -112,6 +112,7 @@ function auHtmlUnidade(u) {
       <h4>Fontes consultadas</h4><ul>${f.consultadas.map(s => `<li><b>${escHtml(s.titulo)}</b> (${escHtml(s.onde)}). ${escHtml(s.uso)} <a href="${escHtml(s.url)}" target="_blank" rel="noopener noreferrer">abrir</a></li>`).join('')}</ul>
       <h4>Divergências e particularidades registradas</h4><ul>${f.divergencias.map(d => `<li>${escHtml(d)}</li>`).join('')}</ul>
       <h4>Referências indicadas para aprofundamento</h4><ul>${f.indicadas.map(s => `<li>${escHtml(s.titulo)} <span class="pg-sub">${escHtml(s.nota)}</span></li>`).join('')}</ul>
+      ${(f.pendencias || []).length ? `<h4>Pendências de conferência</h4><ul>${f.pendencias.map(x => `<li>${escHtml(x)}</li>`).join('')}</ul>` : ''}
       <p class="pg-sub">${escHtml(f.limitacoes)}</p><p class="pg-sub">${escHtml(u.producao.validacao)}</p></div></details>`;
 }
 
@@ -157,7 +158,7 @@ function auGrupo(g, n) {
 function auHtmlExercicios(a) {
   const abas = a.niveis.map(n => { const p = auPlacar(a, n.id); return `<button role="tab" aria-selected="${auNivel === n.id}" class="au-aba${auNivel === n.id ? ' on' : ''}" onclick="aulasNivel('${n.id}')"><b>${escHtml(n.nome)}</b><small>${p.resp}/${p.total}${p.resp ? ` · ${p.ok} certas` : ''}</small></button>`; }).join('');
   const nv = a.niveis.find(n => n.id === auNivel) || a.niveis[0], p = auPlacar(a, nv.id), qs = auQuestoesDoNivel(a, nv.id);
-  return `<aside class="au-caixa au-fonte"><span class="au-caixa-t">Origem das questões</span><p>${auFmt(a.origem)}</p></aside>
+  return `<aside class="au-caixa au-fonte"><span class="au-caixa-t">Origem das questões</span><p>${auFmt(a.origem)}</p></aside>${a.aviso ? `<aside class="au-caixa au-alerta"><span class="au-caixa-t">Atenção</span><p>${auFmt(a.aviso)}</p></aside>` : ''}
     <div class="au-abas" role="tablist" aria-label="Nível dos exercícios">${abas}</div>
     <div class="au-nivel-t"><div><h3>${escHtml(nv.nome)}</h3><p class="pg-sub">${escHtml(nv.desc)}</p></div><div class="au-placar" aria-live="polite"><span><b>${p.resp}</b> de ${p.total} respondidas${p.resp ? ` · <b>${p.ok}</b> certas` : ''}</span>${p.resp ? `<button class="btn ghost small" onclick="aulasRefazer('${nv.id}')">Refazer este nível</button>` : ''}</div></div>
     ${qs.map((q, i) => q.itens ? auGrupo(q, i + 1) : auQuestao(q, i + 1)).join('')}`;

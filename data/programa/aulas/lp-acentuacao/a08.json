@@ -71,8 +71,8 @@
       "id": "s4",
       "titulo": "Os hiatos oo e ee: o circunflexo desapareceu",
       "blocos": [
-        { "t": "p", "x": "Até 2008, escrevia-se *vôo*, *enjôo*, *lêem*, *vêem*. O Acordo **suprimiu** o circunflexo nos hiatos **oo** (Base IX, 8º) e nas formas verbais com **ee** (Base IX, 7º)." },
-        { "t": "tabela", "cab": ["Antes", "Agora", "Observação"], "linhas": [
+        { "t": "p", "x": "Antes do Acordo, escrevia-se *vôo*, *enjôo*, *lêem*, *vêem*. O Acordo **suprimiu** o circunflexo nos hiatos **oo** (Base IX, 8º) e nas formas verbais com **ee** (Base IX, 7º)." },
+        { "t": "tabela", "cab": ["Antes do Acordo", "Agora", "Observação"], "linhas": [
           ["vôo, vôos", "**voo, voos**", "substantivo e verbo *voar*"],
           ["enjôo", "**enjoo**", "substantivo e verbo *enjoar*"],
           ["perdôo, abençôo", "**perdoo, abençoo**", "verbos em *-oar* (1ª pessoa do singular)"],

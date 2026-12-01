@@ -55,7 +55,8 @@
         { "t": "p", "x": "Palavras **sem acento gráfico** obedecem ao padrão que vimos na Aula 1. Isso permite “adivinhar” a tônica pela terminação:" },
         { "t": "tabela", "cab": ["Palavra sem acento, terminada em…", "Tônica provável", "Exemplos"], "linhas": [
           ["a, e, o, am, em, as, es, os, ens", "penúltima", "casa, mesa, livro, cantam, homem, jovens"],
-          ["consoante, i(s), u(s), im, um, ã, ão", "última", "papel, cantar, feliz, jardim, atum, irmã, coração"]
+          ["consoante, i(s), u(s), im, um, ã, ão", "última", "papel, cantar, feliz, jardim, atum, irmã, coração"],
+          ["ditongo em ei, eu, ou, oi, iu, ui", "última", "rei, comeu, cantou, boi, partiu"]
         ] },
         { "t": "alerta", "x": "A pista só vale para palavras **sem acento gráfico**. Se há acento, ele manda: *café* termina em *e*, mas a tônica é a última, justamente porque o acento avisa." }
       ]

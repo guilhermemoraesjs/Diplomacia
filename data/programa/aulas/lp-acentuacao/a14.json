@@ -71,7 +71,7 @@
         { "t": "tabela", "cab": ["Quando", "O que fazer", "Duração"], "linhas": [
           ["**D+1**", "Cartões 1 a 10, sem consultar a aula.", "10 min"],
           ["**D+3**", "Cartões 11 a 22 e a atividade 1 (restaurar acentos).", "15 min"],
-          ["**D+7**", "Refazer **só as questões erradas** do nível básico e do intermediário, e as atividades 2 e 3.", "20 min"],
+          ["**D+7**", "Refazer as questões do nível básico e do intermediário que você anotou no caderno de erros (o curso **não guarda** suas respostas), e as atividades 2 e 3.", "20 min"],
           ["**D+15**", "Exercícios avançados e do nível CACD; atividade 5 (montar o quadro de memória).", "30 min"],
           ["**D+30**", "Releitura da Aula 12 (resumo) e uma bateria de 20 itens misturados, cronometrada.", "30 min"]
         ] },

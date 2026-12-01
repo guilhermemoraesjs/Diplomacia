@@ -58,7 +58,7 @@
         { "t": "palavras", "rotulo": "Ditongos", "itens": ["caixa|CAI-xa", "pouco|POU-co", "leite|LEI-te", "rei|REI", "mão|MÃO", "água|Á-gua", "série|SÉ-rie", "história|his-TÓ-ria"] },
         { "t": "palavras", "rotulo": "Tritongos", "itens": ["Paraguai|pa-ra-GUAI", "Uruguai|u-ru-GUAI", "iguais|i-GUAIS", "saguão|sa-GUÃO"] },
         { "t": "palavras", "rotulo": "Hiatos", "itens": ["saúde|sa-Ú-de", "poeta|po-E-ta", "moeda|mo-E-da", "teatro|te-A-tro", "coelho|co-E-lho", "real|re-AL", "cooperar|co-o-pe-RAR", "ciúme|ci-Ú-me", "juízo|ju-Í-zo", "baía|ba-Í-a"] },
-        { "t": "divergencia", "x": "Terminações átonas como em **história, série, água, tênue** (-ia, -ie, -ua, -ue…) são chamadas de **ditongos crescentes** pelo Acordo (Base VII, 2º, c: “sequências vocálicas pós-tônicas praticamente consideradas como ditongos crescentes”). Algumas gramáticas as tratam como hiato (*his-tó-ri-a*). **Para acentuar, o resultado é o mesmo**: essas paroxítonas recebem acento, como se fossem proparoxítonas (Aula 4). Por isso, nesta unidade, contamos *his-tó-ria* com três sílabas." }
+        { "t": "divergencia", "x": "Terminações átonas como em **história, série, água, tênue** (-ia, -ie, -ua, -ue…) são chamadas de **ditongos crescentes** pelo Acordo (Base VII, 2º, c: “sequências vocálicas pós-tônicas praticamente consideradas como ditongos crescentes”). Algumas gramáticas as tratam como hiato (*his-tó-ri-a*). **Para acentuar, o resultado é o mesmo**: essas paroxítonas (palavras com a tônica na penúltima sílaba; a classificação completa está na Aula 3) recebem acento, como se fossem proparoxítonas (tônica na antepenúltima), o que a Aula 4 explica. Por isso, nesta unidade, contamos *his-tó-ria* com três sílabas." }
       ]
     },
     {

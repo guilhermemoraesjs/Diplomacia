@@ -38,7 +38,7 @@ Palavras de exemplo: `"palavra|sí-LA-bas"` (tônica em maiúsculas); terceiro c
 2. **Regras:** cada palavra de exemplo passa pelo motor (posição da tônica, terminação, hiato, ditongo…); grafia ≠ regra reprova.
 3. **VOLP:** cada grafia "certa" é conferida (verbete, flexão, lema ou texto do Acordo/Nota explicativa); as "erradas" não podem constar do VOLP, exceto se forem **outra palavra** (ex.: *publico*, de *publicar*), caso em que o texto avisa (`h`).
 4. **Exercícios:** gabarito comentado em todos; origem autoral declarada; gabaritos equilibrados (múltipla escolha e certo/errado); nada se apresenta como questão oficial.
-5. **Fontes:** URL e SHA-256 dos PDFs; fonte secundária marcada; referências não consultadas marcadas como tal; divergências registradas.
+5. **Fontes:** URL e SHA-256 dos PDFs; somente fontes oficiais (sem enciclopédias); pendências de conferência registradas; referências não consultadas marcadas como tal; divergências registradas.
 
 ## Atualizar ou criar uma unidade
 1. Escreva `aNN.json` e `unidade.json` (siga a unidade-piloto). 2. Rode `node scripts/aulas/verificar-volp.js <unidade> --texto acordo=<txt> --texto nota=<txt>`.

@@ -65,10 +65,10 @@
         { "t": "lista", "ord": true, "itens": [
           "**Indicar a tônica fora do padrão** (café, fácil, lâmpada).",
           "**Indicar o timbre** da vogal: agudo para a vogal aberta, circunflexo para a fechada (avó × avô).",
-          "**Separar vogais em hiato**, quando *i* ou *u* são tônicos (saída, baú).",
+          "**Separar vogais em hiato** (duas vogais em sílabas diferentes, que você verá na Aula 2), quando *i* ou *u* são tônicos (saída, baú).",
           "**Distinguir** pouquíssimos pares de palavras iguais na escrita (pôde × pode), resquício de um sistema que o Acordo simplificou."
         ] },
-        { "t": "fonte", "x": "Base IX do Acordo Ortográfico: “As palavras paroxítonas não são em geral acentuadas graficamente”. Em outras palavras: o acento gráfico é a **exceção** na escrita das paroxítonas, que são a maioria das palavras do português." }
+        { "t": "fonte", "x": "Base IX do Acordo Ortográfico: “As palavras paroxítonas não são em geral acentuadas graficamente”. Em outras palavras: o acento gráfico é a **exceção** na escrita das paroxítonas (palavras com a tônica na penúltima sílaba, Aula 3), que são a maioria das palavras do português." }
       ]
     },
     {

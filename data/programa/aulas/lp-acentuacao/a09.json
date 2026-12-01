@@ -23,7 +23,7 @@
           ["pêra", "**pera**", "*A pera está madura.*"]
         ], "leg": "Base IX, 9º (para, pela(s), pelo(s), polo(s)) e VOLP (pera)." },
         { "t": "palavras", "rotulo": "Sem acento diferencial desde 2009", "itens": ["para|PA-ra", "pela|PE-la", "pelo|PE-lo", "polo|PO-lo", "pera|PE-ra"] },
-        { "t": "p", "x": "Também **não** têm acento as homógrafas de timbre diferente, como em *acerto* (substantivo, ê) × *acerto* (verbo, é); *acordo* (ô) × *acordo* (ó); *cerca*, *coro*, *deste*, *fora*, *piloto*; e as oxítonas *cor* (ô) × *de cor* (ó), *colher* (ê, verbo) × *colher* (é, substantivo) (Base IX, 10º; Base VIII, 3º)." },
+        { "t": "p", "x": "Também **não** têm acento as palavras **homógrafas** (escritas igual) que se pronunciam com timbre diferente, as **heterofônicas**, como em *acerto* (substantivo, ê) × *acerto* (verbo, é); *acordo* (ô) × *acordo* (ó); *cerca*, *coro*, *deste*, *fora*, *piloto*; e as oxítonas *cor* (ô) × *de cor* (ó), *colher* (ê, verbo) × *colher* (é, substantivo) (Base IX, 10º; Base VIII, 3º)." },
         { "t": "palavras", "rotulo": "Homógrafas heterofônicas (sem acento)", "itens": ["acordo|a-COR-do", "cerca|CER-ca", "coro|CO-ro", "deste|DES-te", "fora|FO-ra", "piloto|pi-LO-to", "cor|COR", "colher|co-LHER"] }
       ]
     },
