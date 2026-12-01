@@ -1,8 +1,8 @@
 {
-  "version": "1.7.1",
-  "build": 10,
+  "version": "1.7.2",
+  "build": 11,
   "date": "2026-12-01",
   "notes": [
-    "Correção: botões de navegação entre aulas não ultrapassam mais a largura da tela quando o título da aula vizinha é longo (o título agora quebra em duas linhas). Aulas no Programa do CACD: primeira unidade de conteúdo didático, Língua Portuguesa, item 1.1 — Acentuação gráfica (14 partes, exercícios em 4 níveis com gabarito comentado)."
+    "Acentuação gráfica: correções de conteúdo nas aulas e nos exercícios (comentários dos gabaritos agora indicam a aula e a seção para rever; alternativas e itens sem pistas de tamanho; ressalvas sobre a banca retiradas; crase (Base XII) fora do recorte, a ser tratada em Morfossintaxe; fontes e limitações revistas). O rótulo dos blocos do nível CACD passa a ser apenas \"autoral\"."
   ]
 }

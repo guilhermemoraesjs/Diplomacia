@@ -37,7 +37,11 @@ Palavras de exemplo: `"palavra|sí-LA-bas"` (tônica em maiúsculas); terceiro c
 1. **Vínculo:** o texto do item oficial na unidade é igual ao de `cacd-2026.json`, e o SHA-256 desse arquivo está fixado no teste.
 2. **Regras:** cada palavra de exemplo passa pelo motor (posição da tônica, terminação, hiato, ditongo…); grafia ≠ regra reprova.
 3. **VOLP:** cada grafia "certa" é conferida (verbete, flexão, lema ou texto do Acordo/Nota explicativa); as "erradas" não podem constar do VOLP, exceto se forem **outra palavra** (ex.: *publico*, de *publicar*), caso em que o texto avisa (`h`).
-4. **Exercícios:** gabarito comentado em todos; origem autoral declarada; gabaritos equilibrados (múltipla escolha e certo/errado); nada se apresenta como questão oficial.
+4. **Exercícios:** gabarito comentado em todos; origem autoral declarada (etiqueta **"autoral"**, sem sugerir equivalência com a banca); nada se apresenta como questão oficial.
+   - **Remissão:** todo comentário (`exp`) de exercício e de item de bloco traz "(Aula N, seção M)" no próprio texto (não há campo próprio); o teste confere que a aula e a seção existem.
+   - **Pistas de comprimento:** a alternativa certa não pode ser a mais longa em mais de ~35% dos itens de múltipla escolha, nem passar de 1,6 vez a mediana das erradas; nos blocos, os itens Certo não podem ser em média mais de 20% mais longos que os Errado, e o item mais longo do bloco não pode ser Certo em mais de 5 dos 8 blocos. Não se exige balanceamento matemático de letras: só se protege contra pistas artificiais.
+   - **Banca:** nenhuma afirmação sobre banca ou prova nas aulas (varredura com lista branca mínima); questões de cinco alternativas são declaradas "prática complementar", fora do formato de 1ª fase.
+   - **Recorte:** a Base XII (acento grave, crase) está fora da unidade e é registrada em `unidade.json` com destino Morfossintaxe (lp.1.2).
 5. **Fontes:** URL e SHA-256 dos PDFs; somente fontes oficiais (sem enciclopédias); pendências de conferência registradas; referências não consultadas marcadas como tal; divergências registradas.
 
 ## Atualizar ou criar uma unidade

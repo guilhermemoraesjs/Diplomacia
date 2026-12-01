@@ -73,7 +73,7 @@ test('VOLP: toda grafia estruturada e toda grafia "certa" das aulas foi conferid
   const palavras = new Set(); for (const [id, a] of Object.entries(aulas)) { const it = []; (a.secoes || []).forEach(s => M.coletarItens(s.blocos, it, id)); it.forEach(({ item }) => palavras.add(item.split('|')[0])); (a.secoes || []).forEach(s => s.blocos.forEach(b => { (b.verificar || []).forEach(p => palavras.add(p)); if (b.t === 'erros') b.itens.forEach(i => palavras.add(i.c)); })); (a.exercicios || []).forEach(q => (q.ver || []).forEach(p => palavras.add(p))); (a.grupos || []).forEach(g => (g.ver || []).forEach(p => palavras.add(p))); }
   const faltam = [...palavras].filter(p => !verif.palavras[p]); assert.deepEqual(faltam, [], 'palavras sem conferência (rode scripts/aulas/verificar-volp.js): ' + faltam.join(', '));
   const ausentes = Object.entries(verif.palavras).filter(([, v]) => v.estado === 'ausente').map(([k]) => k); assert.deepEqual(ausentes, []);
-  assert.ok(verif.contagem.verbete > 350); assert.match(verif.consultadoEm, /^2026-12-\d\d$/);
+  assert.ok(verif.contagem.verbete > 350); assert.match(verif.consultadoEm, /^\d{4}-\d\d-\d\d$/); assert.ok(verif.consultadoEm >= '2026-12-01', 'consultadoEm anterior à produção da unidade: ' + verif.consultadoEm);
   const homografas = new Set(); blocos().forEach(({ b }) => { if (b.t === 'erros') b.itens.forEach(i => { if (i.h) homografas.add(i.e); }); });
   for (const [e, v] of Object.entries(verif.incorretas)) assert.equal(v.estado === 'presente-no-volp', homografas.has(e), `"${e}": grafia errada ${v.estado}; só pode constar do VOLP se for outra palavra (campo h)`);
   const errados = []; blocos().forEach(({ b }) => { if (b.t === 'erros') b.itens.forEach(i => errados.push(i.e)); }); errados.forEach(e => assert.ok(verif.incorretas[e], 'erro sem conferência: ' + e));
@@ -111,4 +111,42 @@ test('a unidade não cria sistema paralelo de progresso (nenhuma chave nova em c
   const cfg = fs.readFileSync(path.join(RAIZ, 'js/config.js'), 'utf8'), aulasJs = fs.readFileSync(path.join(RAIZ, 'js/aulas.js'), 'utf8');
   assert.ok(!/aulas_progresso|diplo_aulas/.test(cfg + aulasJs)); assert.match(aulasJs, /'aula:' \+ u \+ ':' \+ a/); assert.ok(!/\bsave\(\s*['"]/.test(aulasJs), 'aulas.js não deve gravar chaves próprias');
   assert.match(cfg, /'chancelaria_aula_ultima'/); assert.ok(!/CLOUD_KEYS[\s\S]{0,900}chancelaria_aula_ultima/.test(cfg.split('const LOCAL_ONLY_KEYS')[0]), 'a última aula é local ao aparelho');
+});
+
+// ---- Manutenção da unidade (remissões, pistas, banca, recorte) ----
+const REMISSAO = /Aula (\d+), seç(?:ão|ões) (\d+(?:(?:,| e) ?\d+)*)/g;
+const todosOsComentarios = () => [...aulas.a13.exercicios.map(q => ({ id: q.id, exp: q.exp, me: q.tipo === 'me' })), ...aulas.a13.grupos.flatMap(g => g.itens.map((i, k) => ({ id: g.id + '.' + (k + 1), exp: i.exp, me: false })))];
+test('todo comentário de gabarito traz a remissão "(Aula N, seção M)" e a aula e a seção existem de fato', () => {
+  const itens = todosOsComentarios(); assert.equal(itens.length, aulas.a13.exercicios.length + aulas.a13.grupos.reduce((n, g) => n + g.itens.length, 0));
+  const nSecoes = Object.fromEntries(unidade.aulas.map((a, i) => [i + 1, (aulas[a.id].secoes || []).length]));
+  for (const { id, exp } of itens) {
+    const ach = [...exp.matchAll(REMISSAO)]; assert.ok(ach.length >= 1, id + ': comentário sem remissão "Aula N, seção M"');
+    for (const [, n, secs] of ach) { assert.ok(nSecoes[n] > 0, `${id}: Aula ${n} não existe ou não tem seções`); secs.match(/\d+/g).forEach(m => assert.ok(+m >= 1 && +m <= nSecoes[n], `${id}: Aula ${n} não tem a seção ${m} (tem ${nSecoes[n]})`)); }
+  }
+});
+test('pistas artificiais de comprimento: a alternativa certa não se destaca pelo tamanho; nos blocos, os itens Certo não são sistematicamente mais longos', () => {
+  const me = aulas.a13.exercicios.filter(q => q.tipo === 'me'), mediana = v => { const o = [...v].sort((a, b) => a - b), m = o.length >> 1; return o.length % 2 ? o[m] : (o[m - 1] + o[m]) / 2; };
+  let maisLonga = 0, maxRazao = 0; for (const q of me) { const L = q.alt.map(t => t.length), i = q.gab.charCodeAt(0) - 65, outras = L.filter((_, k) => k !== i); if (L[i] > Math.max(...outras)) maisLonga++; maxRazao = Math.max(maxRazao, L[i] / mediana(outras)); }
+  assert.ok(maisLonga <= Math.ceil(me.length * 0.35), `a certa é a mais longa em ${maisLonga} de ${me.length} itens`); assert.ok(maxRazao <= 1.6, 'razão certa/mediana das erradas: ' + maxRazao.toFixed(2));
+  const g = aulas.a13.grupos, media = v => v.reduce((a, b) => a + b, 0) / v.length, tam = c => g.flatMap(b => b.itens.filter(i => i.gab === c).map(i => i.x.length));
+  assert.ok(media(tam('C')) <= media(tam('E')) * 1.2, `itens Certo (média ${media(tam('C')).toFixed(1)}) bem mais longos que Errado (${media(tam('E')).toFixed(1)})`);
+  const maisLongoCerto = g.filter(b => { const L = b.itens.map(i => i.x.length); return b.itens[L.indexOf(Math.max(...L))].gab === 'C'; }).length; assert.ok(maisLongoCerto <= 5, `o item mais longo é Certo em ${maisLongoCerto} de ${g.length} blocos`);
+});
+test('nenhuma afirmação sobre banca ou prova nas aulas (fora da lista branca mínima de a13.origem, a13.niveis e unidade.json)', () => {
+  const AVISO_A10 = /concursos, bancas\): esse alcance \*\*não foi verificado\*\*/;   // única exceção: ressalva de que o alcance dos decretos NÃO foi verificado (não afirma nada sobre a banca)
+  const RE = /banca|nas provas|costuma cobrar|mais cobrad|muito cobrad|cai muito|o mesmo usado pela/i, achados = [];
+  for (const [id, a] of Object.entries(aulas)) { const copia = id === 'a13' ? { ...a, origem: undefined, niveis: undefined } : a; textos(copia).forEach(t => { if (RE.test(t.replace(AVISO_A10, ''))) achados.push(id + ': ' + t.slice(0, 90)); }); }
+  assert.deepEqual(achados, [], 'afirmação sobre a banca fora da lista branca');
+  assert.ok(RE.test(aulas.a13.origem), 'a lista branca de a13.origem deveria ainda conter a declaração de que não é questão oficial');
+});
+test('a13.origem declara que as questões de cinco alternativas não correspondem ao formato de 1ª fase', () => {
+  assert.match(aulas.a13.origem, /cinco alternativas/); assert.match(aulas.a13.origem, /não correspondem ao formato de 1ª fase/);
+  assert.ok(aulas.a13.exercicios.filter(q => q.tipo === 'me' && q.alt.length === 5).length >= 1);
+});
+test('Base XII (crase) fora do recorte, registrada em unidade.json com o destino Morfossintaxe (lp.1.2)', () => {
+  const t = textos(unidade).join(' '); assert.match(t, /Base XII[^.]*(fora do recorte|não é ensinada)/); assert.match(t, /Morfossintaxe[^.]*lp\.1\.2|lp\.1\.2[^.]*Morfossintaxe/);
+  assert.ok(!/Base XII/.test(textos(aulas.a01).join(' ')) || /Morfossintaxe/.test(textos(aulas.a01).join(' ')), 'a01 cita a Base XII sem apontar para Morfossintaxe');
+});
+test('o plural em -m não é generalizado: "oxítonas em -m" só aparece como "-em"', () => {
+  const ruins = textos(aulas).filter(s => /oxítonas? (?:terminadas )?em\s*\*?-?m\b/i.test(s) && !/-em/.test(s)); assert.deepEqual(ruins, []);
 });

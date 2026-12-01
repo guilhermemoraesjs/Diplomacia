@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.7.2 — Acentuação gráfica: correções de conteúdo e rótulo "autoral"
+**Conteúdo:** revisão pedagógica das aulas e dos exercícios da unidade: comentários dos gabaritos com remissão "(Aula N, seção M)" para o aluno rever a explicação; alternativas e itens reformulados para não haver pistas de tamanho; novo exercício intermediário (i17); afirmações sobre a banca retiradas; a Base XII (acento grave, crase) fica fora do recorte e será tratada na futura unidade de Morfossintaxe (lp.1.2); fontes, pendências e limitações revistas.
+**Rótulo:** os blocos do nível CACD passam a exibir apenas "autoral" (sem "estilo CACD"), para não sugerir equivalência com a banca.
+**Testes:** unitário `aula-acentuacao` (19): remissões válidas em todo gabarito, limites de pista de comprimento, varredura de afirmações sobre a banca, `consultadoEm` como data ISO, Base XII/Morfossintaxe e plural em -m. E2E da unidade: b08 e c01 passam a ler o gabarito dos dados (sem posição fixa).
+**Integridade:** `cacd-2026.json` (hash fixado), progresso `aula:<unidade>:<aula>` e Firebase intactos.
+
 ## v1.7.0 — Aulas no Programa do CACD: unidade-piloto "Acentuação gráfica" (Língua Portuguesa, item 1.1)
 **Aulas:** curso de 14 partes, do iniciante ao nível CACD: introdução (acento tônico × gráfico), pré-requisitos (sílabas, encontros vocálicos, tônica e classificação), regras (proparoxítonas e aparentes, paroxítonas, oxítonas e monossílabos, ditongos abertos, hiatos, diferenciais e formas verbais), o Acordo Ortográfico, exceções e erros frequentes, resumo em quadros, **exercícios em 4 níveis** (46 questões avulsas e 8 blocos CACD de certo/errado, todos com gabarito comentado e rotulados como autorais) e revisão ativa (22 cartões, 6 atividades, calendário espaçado, caderno de erros).
 **Integração:** atalho "Aula" no item 1.1 do Programa, banner em Língua Portuguesa, leitor com sumário e navegação entre aulas. A conclusão de cada aula usa a **mesma lista de progresso do Programa** (sem chave nova); o progresso dos itens do edital não é alterado.

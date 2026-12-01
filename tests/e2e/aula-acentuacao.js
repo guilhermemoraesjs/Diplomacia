@@ -6,6 +6,8 @@ const U = 'lp-acentuacao', sel = id => `[id="pg_${id}"]`;
 const prog = p => p.evaluate(() => JSON.parse(localStorage.getItem('programa_progresso')) || []);
 const abrirUnidade = async p => { await H.ir(p, 'programa'); await p.waitForSelector('.pg-disc'); await p.click('.pg-disc:has-text("Língua Portuguesa") .pg-disc-main'); await H.sleep(250); };
 const idxCerta = (pg, id) => pg.evaluate(i => auCache.aulas['lp-acentuacao/a13'].exercicios.find(q => q.id === i).gab.charCodeAt(0) - 65, id);   // o gabarito é embaralhado: nunca fixe a posição
+const gabItem = (pg, bloco, k) => pg.evaluate(([b, i]) => { const g = auCache.aulas['lp-acentuacao/a13'].grupos.find(x => x.id === b); return g.itens[i].gab; }, [bloco, k]);   // C ou E, lido dos dados
+const gabCE = (pg, id) => pg.evaluate(i => auCache.aulas['lp-acentuacao/a13'].exercicios.find(q => q.id === i).gab, id);
 const pctLP = p => p.evaluate(() => { const d = pgDados.disciplinas.find(x => x.id === 'lp'); return pgContar(pgFolhasDisc(d, 0)).pct + '/' + pgContar(pgFolhasDisc(d, 0)).c.join(','); });
 
 (async () => {
@@ -87,13 +89,15 @@ const pctLP = p => p.evaluate(() => { const d = pgDados.disciplinas.find(x => x.
   check(await p.locator('#auq_b02 .au-fb.ok').innerText().then(t => /Você acertou/.test(t)), 'resposta certa: feedback "Você acertou"');
   const placar = async () => (await p.locator('.au-placar').textContent()).replace(/\s+/g, ' ');
   check(/2 de 14 respondidas/.test(await placar()) && /1 certas/.test(await placar()), 'placar do nível: 2 de 14 respondidas, 1 certa', await placar());
-  await p.click('#auq_b08 .au-op >> nth=0'); await H.sleep(150);
-  check(await p.locator('#auq_b08 .au-fb.ok').count() === 1, 'questão de certo/errado (b08, gabarito Certo)');
+  const gb08 = await gabCE(p, 'b08');   // certo/errado: Certo é a 1ª opção, Errado a 2ª; o gabarito vem dos dados
+  await p.click(`#auq_b08 .au-op >> nth=${gb08 === 'C' ? 0 : 1}`); await H.sleep(150);
+  check(await p.locator('#auq_b08 .au-fb.ok').count() === 1 && await p.locator('#auq_b08 .au-op.certa .au-op-l').count() === 1, 'questão de certo/errado (b08): marcar o gabarito dos dados acerta', gb08);
   await p.click('.au-aba:has-text("Nível CACD")'); await H.sleep(200);
-  const cacd = await p.evaluate(() => ({ blocos: document.querySelectorAll('.au-grupo-q').length, texto: document.querySelectorAll('.au-texto').length, itens: document.querySelectorAll('.au-item-ce').length, me: document.querySelectorAll('.au-q:not(.au-grupo-q)').length, tags: [...document.querySelectorAll('.au-autoral')].every(x => /autoral/.test(x.textContent)) }));
-  check(cacd.blocos === 8 && cacd.texto === 8 && cacd.itens === 32 && cacd.me === 4 && cacd.tags, 'nível CACD: 8 blocos contextualizados (32 itens C/E) e 4 questões de múltipla escolha, todos "autoral"', JSON.stringify(cacd));
-  await p.click('#auq_c01 .au-item-ce >> nth=1 >> .au-op >> nth=0'); await H.sleep(150);
-  check(await p.locator('#auq_c01 .au-item-ce >> nth=1 >> .au-fb.no').innerText().then(t => /Você errou/.test(t) && /Gabarito: Errado/.test(t)), 'item de bloco CACD: feedback com gabarito e explicação');
+  const cacd = await p.evaluate(() => ({ blocos: document.querySelectorAll('.au-grupo-q').length, texto: document.querySelectorAll('.au-texto').length, itens: document.querySelectorAll('.au-item-ce').length, me: document.querySelectorAll('.au-q:not(.au-grupo-q)').length, tags: [...document.querySelectorAll('.au-autoral')].every(x => x.textContent.trim() === 'autoral') }));
+  check(cacd.blocos === 8 && cacd.texto === 8 && cacd.itens === 32 && cacd.me === 4 && cacd.tags, 'nível CACD: 8 blocos contextualizados (32 itens C/E) e 4 questões de múltipla escolha, todos com a etiqueta "autoral" (sem "estilo CACD")', JSON.stringify(cacd));
+  const gc01 = await gabItem(p, 'c01', 1), nomeG = gc01 === 'C' ? 'Certo' : 'Errado';
+  await p.click(`#auq_c01 .au-item-ce >> nth=1 >> .au-op >> nth=${gc01 === 'C' ? 1 : 0}`); await H.sleep(150);   // marca a opção OPOSTA ao gabarito (lido dos dados)
+  check(await p.locator('#auq_c01 .au-item-ce >> nth=1 >> .au-fb.no').innerText().then(t => /Você errou/.test(t) && t.includes('Gabarito: ' + nomeG) && /Aula \d+, seç/.test(t)), 'item de bloco CACD: feedback com gabarito (lido dos dados), explicação e remissão à aula', nomeG);
   await p.click('.au-aba:has-text("Básico")'); await H.sleep(150);
   check(await p.locator('#auq_b01 .au-fb').count() === 1, 'trocar de nível preserva as respostas da sessão');
   await p.click('text=Refazer este nível'); await H.sleep(200);

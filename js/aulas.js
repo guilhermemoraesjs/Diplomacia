@@ -153,7 +153,7 @@ function auQuestao(q, n) {
   return `<article class="au-q" id="auq_${q.id}"><div class="au-q-n">Questão ${n} <span class="au-autoral">autoral</span></div><p class="au-q-e">${auFmt(q.q)}</p>${auOpcoes(q.id, q.gab, ops, ce)}${auFeedback(q.id, q.gab, q.exp)}</article>`;
 }
 function auGrupo(g, n) {
-  return `<article class="au-q au-grupo-q" id="auq_${g.id}"><div class="au-q-n">Bloco ${n} <span class="au-autoral">autoral · estilo CACD</span></div><p class="au-q-e"><b>${auFmt(g.cmd)}</b></p><blockquote class="au-texto">${auFmt(g.texto)}</blockquote>${g.itens.map((it, k) => `<div class="au-item-ce"><div class="au-q-sub">Item ${k + 1}</div><p class="au-q-e">${auFmt(it.x)}</p>${auOpcoes(g.id + '.' + k, it.gab, [['C', 'Certo'], ['E', 'Errado']], true)}${auFeedback(g.id + '.' + k, it.gab, it.exp)}</div>`).join('')}</article>`;
+  return `<article class="au-q au-grupo-q" id="auq_${g.id}"><div class="au-q-n">Bloco ${n} <span class="au-autoral">autoral</span></div><p class="au-q-e"><b>${auFmt(g.cmd)}</b></p><blockquote class="au-texto">${auFmt(g.texto)}</blockquote>${g.itens.map((it, k) => `<div class="au-item-ce"><div class="au-q-sub">Item ${k + 1}</div><p class="au-q-e">${auFmt(it.x)}</p>${auOpcoes(g.id + '.' + k, it.gab, [['C', 'Certo'], ['E', 'Errado']], true)}${auFeedback(g.id + '.' + k, it.gab, it.exp)}</div>`).join('')}</article>`;
 }
 function auHtmlExercicios(a) {
   const abas = a.niveis.map(n => { const p = auPlacar(a, n.id); return `<button role="tab" aria-selected="${auNivel === n.id}" class="au-aba${auNivel === n.id ? ' on' : ''}" onclick="aulasNivel('${n.id}')"><b>${escHtml(n.nome)}</b><small>${p.resp}/${p.total}${p.resp ? ` · ${p.ok} certas` : ''}</small></button>`; }).join('');
