@@ -15,7 +15,7 @@
 const BACKUP_DB = 'chancelaria_backups', BACKUP_STORE = 'snapshots', BACKUP_MAX = 10, BACKUP_FORMATO = 2;
 /* Estado local que também precisa ser recuperável (não vai para a nuvem). */
 const LOCAL_RECUPERAVEIS = ['biblio_rascunho', 'chancelaria_timer'];
-const TIPO_CHAVE = (() => { const t = {}; ['diplo_materias', 'diplo_cronograma', 'diplo_revisao', 'diplo_questoes', 'diplo_discursivas', 'diplo_atualidades', 'diplo_notas', 'biblio_docs', 'biblio_pastas', 'biblio_expanded_folders', 'diplo_paises', 'paises_favoritos', 'dashboard_atividade', 'dashboard_streak', 'nav_order', 'flash_cards', 'flash_streak_dias', 'flash_tempos', 'diplo_questoes_hist', 'diplo_kb', 'diplo_estudo_log', 'srs_log'].forEach(k => { t[k] = 'array'; }); ['simulados_progresso', 'dashboard_metas', 'chancelaria_prefs'].forEach(k => { t[k] = 'object'; }); t.chancelaria_theme = 'string'; return t; })();
+const TIPO_CHAVE = (() => { const t = {}; ['diplo_materias', 'diplo_cronograma', 'diplo_revisao', 'diplo_questoes', 'diplo_discursivas', 'diplo_atualidades', 'diplo_notas', 'biblio_docs', 'biblio_pastas', 'biblio_expanded_folders', 'diplo_paises', 'paises_favoritos', 'dashboard_atividade', 'dashboard_streak', 'nav_order', 'flash_cards', 'flash_streak_dias', 'flash_tempos', 'diplo_questoes_hist', 'diplo_kb', 'diplo_estudo_log', 'srs_log', 'programa_progresso'].forEach(k => { t[k] = 'array'; }); ['simulados_progresso', 'dashboard_metas', 'chancelaria_prefs'].forEach(k => { t[k] = 'object'; }); t.chancelaria_theme = 'string'; return t; })();
 
 /* ---- coleta ---- */
 function coletarDadosUsuario() {

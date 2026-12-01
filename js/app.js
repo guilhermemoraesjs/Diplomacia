@@ -23,6 +23,7 @@ function reloadStateFromLocalStorage() {
   atualidades = (load('diplo_atualidades', []) || []).map(atNorm);
   kbItens = (load('diplo_kb', []) || []).map(kbNorm);
   notas = load('diplo_notas', []) || [];
+  if (typeof programaRecarregar === 'function') programaRecarregar();
   recarregarEstudoLog();
   renderSidebar();
   renderMaterias(); renderMateriaOptions(); renderCronograma(); renderRevisao();

@@ -23,7 +23,9 @@ const CLOUD_KEYS = [
   'dashboard_atividade', 'dashboard_streak', 'dashboard_metas', 'nav_order',
   'flash_cards', 'flash_streak_dias', 'flash_tempos',
   /* adicionadas na modernização v1.0.0 (todas novas — nenhuma substitui chave existente) */
-  'chancelaria_prefs', 'diplo_questoes_hist', 'diplo_kb', 'diplo_estudo_log', 'srs_log'
+  'chancelaria_prefs', 'diplo_questoes_hist', 'diplo_kb', 'diplo_estudo_log', 'srs_log',
+  /* Programa oficial do CACD (progresso por item do edital) — chave nova, não substitui nenhuma existente */
+  'programa_progresso'
 ];
 
 /* Chaves locais que NÃO vão para a nuvem (estado do aparelho). Listadas aqui
