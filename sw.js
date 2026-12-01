@@ -10,8 +10,8 @@
      "Atualizar agora" (mensagem SKIP_WAITING), para não interromper estudo.
    ========================================================================== */
 /* @generated:start (scripts/sync-version.js) */
-const APP_VERSION = "1.7.0";
-const APP_BUILD = 9;
+const APP_VERSION = "1.7.1";
+const APP_BUILD = 10;
 const CACHE_APP = 'chancelaria-app-' + APP_VERSION;
 const PRECACHE = [
   "./",

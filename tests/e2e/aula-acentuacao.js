@@ -71,7 +71,7 @@ const pctLP = p => p.evaluate(() => { const d = pgDados.disciplinas.find(x => x.
   check((await prog(p)).find(x => x.id === `aula:${U}:a03`).st === 0, 'desfazer a conclusão zera o registro (propaga entre aparelhos)');
 
   console.log('\n[Todas as aulas abrem e leem bem]');
-  const todas = await p.evaluate(async () => { const out = []; for (const a of auUnidade('lp-acentuacao').aulas) { aulasAbrir('lp-acentuacao', a.id); for (let i = 0; i < 60 && !document.getElementById('auTitulo'); i++) await new Promise(r => setTimeout(r, 50)); await new Promise(r => setTimeout(r, 60)); const c = document.querySelector('.au-corpo'); out.push([a.id, document.getElementById('auTitulo').textContent.length > 5, document.querySelectorAll('.au-sec').length + document.querySelectorAll('.au-q').length, !/\*\*|\|/.test(c.textContent), document.documentElement.scrollWidth <= innerWidth]); } return out; });
+  const todas = await p.evaluate(async () => { const out = []; for (const a of auUnidade('lp-acentuacao').aulas) { aulasAbrir('lp-acentuacao', a.id); for (let i = 0; i < 60 && !document.getElementById('auTitulo'); i++) await new Promise(r => setTimeout(r, 50)); await new Promise(r => setTimeout(r, 60)); const c = document.querySelector('.au-corpo'); out.push([a.id, document.getElementById('auTitulo').textContent.length > 5, document.querySelectorAll('.au-sec').length + document.querySelectorAll('.au-q').length, !/\*\*|\|/.test(c.textContent), document.documentElement.scrollWidth <= innerWidth, document.documentElement.scrollWidth <= innerWidth ? '' : document.documentElement.scrollWidth + '>' + innerWidth + ' ' + [...document.querySelectorAll('body *')].filter(e => e.getBoundingClientRect().right > innerWidth + 1).slice(0, 8).map(e => e.tagName + '.' + e.className + '@' + Math.round(e.getBoundingClientRect().right) + ':' + (e.textContent || '').slice(0, 30)).join(' | ')]); } return out; });
   check(todas.length === 14 && todas.every(x => x[1] && x[2] > 0 && x[3] && x[4]), 'as 14 aulas abrem, têm conteúdo, sem marcação bruta e sem rolagem horizontal', JSON.stringify(todas.filter(x => !(x[1] && x[2] > 0 && x[3] && x[4]))));
 
   console.log('\n[Exercícios]');
@@ -112,10 +112,11 @@ const pctLP = p => p.evaluate(() => { const d = pgDados.disciplinas.find(x => x.
     await q.click('.au-banner-i'); await H.sleep(250);
     let r = await w(); const alvos = await q.evaluate(() => [...document.querySelectorAll('.au-item')].map(e => e.getBoundingClientRect().height));
     check(r.sw <= r.w && alvos.length === 14 && alvos.every(h => h >= 44), 'lista de aulas sem rolagem horizontal; itens ≥ 44 px', JSON.stringify([r, Math.min(...alvos)]));
-    for (const id of ['a05', 'a09', 'a11', 'a12']) {
+    for (const id of [...Array.from({ length: 14 }, (_, k) => 'a' + String(k + 1).padStart(2, '0')).filter(x => x !== 'a12'), 'a12']) {   // todas as aulas (o botão de navegação com título longo estourou a largura); a12 por último
       await q.evaluate(i => aulasAbrir('lp-acentuacao', i), id); await q.waitForSelector('.au-corpo'); await H.sleep(200);
       r = await w(); const t = await q.evaluate(() => ({ tabs: [...document.querySelectorAll('.au-tab-wrap')].every(e => e.getBoundingClientRect().right <= innerWidth + 1), toc: !!document.querySelector('.au-toc summary') && document.querySelector('.au-toc summary').getBoundingClientRect().height >= 44, fonte: parseFloat(getComputedStyle(document.querySelector('.au-corpo')).fontSize) }));
-      check(r.sw <= r.w && t.tabs && t.toc && t.fonte >= 16, `aula ${id}: sem rolagem horizontal (tabelas rolam dentro do próprio quadro), sumário ≥ 44 px e texto ≥ 16 px`, JSON.stringify([r, t]));
+      check(r.sw <= r.w && t.tabs && (t.toc || id === 'a13') && t.fonte >= 16,   // a13 (exercícios) não tem sumário
+         `aula ${id}: sem rolagem horizontal (tabelas rolam dentro do próprio quadro), sumário ≥ 44 px e texto ≥ 16 px`, JSON.stringify([r, t]));
     }
     const nav = await q.evaluate(() => [...document.querySelectorAll('.au-nav .btn, .au-fim .btn')].map(b => b.getBoundingClientRect().height));
     check(nav.length >= 2 && nav.every(h => h >= 44), 'botões de navegação e de concluir ≥ 44 px', JSON.stringify(nav));
