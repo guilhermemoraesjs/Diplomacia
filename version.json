@@ -1,8 +1,8 @@
 {
-  "version": "1.6.0",
-  "build": 8,
+  "version": "1.7.1",
+  "build": 10,
   "date": "2026-12-01",
   "notes": [
-    "Programa do CACD: estrutura oficial do conteúdo programático (Edital nº 1/2026, Anexo III) em Diplomacia → Programa CACD. 8 disciplinas + idioma adicional (Espanhol ou Francês), com eixos, assuntos, subassuntos e tópicos na numeração do edital, incidência por fase e progresso por item (não iniciado, estudando, estudado, revisado)."
+    "Correção: botões de navegação entre aulas não ultrapassam mais a largura da tela quando o título da aula vizinha é longo (o título agora quebra em duas linhas). Aulas no Programa do CACD: primeira unidade de conteúdo didático, Língua Portuguesa, item 1.1 — Acentuação gráfica (14 partes, exercícios em 4 níveis com gabarito comentado)."
   ]
 }

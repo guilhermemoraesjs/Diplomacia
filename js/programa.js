@@ -17,7 +17,7 @@ const PG_ST = [
 ];
 let pgDados = null, pgProm = null, pgErro = null; const pgIdx = new Map();
 let pgProg = pgNormProg(load(PROGRAMA_KEY, []));
-const pgUI = { disc: null, fase: 0, status: 'todos', busca: '', abertos: new Set(), flash: null };
+const pgUI = { aula: null, disc: null, fase: 0, status: 'todos', busca: '', abertos: new Set(), flash: null };
 let pgUltimoFoco = null;
 
 /* ---------- persistência ---------- */
@@ -86,7 +86,7 @@ function renderPrograma() {
       : '<div class="loading" role="status">Carregando o programa oficial…</div>';
     if (!pgErro) pgCarregar().then(renderPrograma).catch(renderPrograma); return;
   }
-  el.innerHTML = pgUI.disc ? pgHtmlDisciplina(pgDados.disciplinas.find(d => d.id === pgUI.disc)) : pgHtmlInicio();
+  el.innerHTML = pgUI.aula && typeof aulasHtml === 'function' ? aulasHtml() : pgUI.disc ? pgHtmlDisciplina(pgDados.disciplinas.find(d => d.id === pgUI.disc)) : pgHtmlInicio();
   if (pgUI.flash) { const a = document.getElementById('pg_' + pgUI.flash); pgUI.flash = null; if (a) { a.scrollIntoView({ block: 'center' }); a.classList.add('pg-flash'); } }
 }
 function programaTentarNovamente() { pgErro = null; renderPrograma(); }
@@ -159,6 +159,7 @@ function pgHtmlDisciplina(d) {
   return `<div class="pg-voltar"><button class="btn ghost small" onclick="programaVoltar()">${icon('chevron-left', 14)} Programa</button><span class="pg-sub">Programa › ${escHtml(d.nome)}</span></div>
     <header class="pg-disc-topo" style="--dc:${d.cor}"><div><h2><i class="pg-cdot"></i>${escHtml(d.nome)}</h2><p class="pg-sub">${escHtml(d.cabecalho)} · ${d.segmentos.reduce((a, s) => a + s.eixos.length, 0)} eixos · ${d.id === 'li' ? '' : ''}Anexo III</p></div>
       <div class="pg-disc-prog"><div class="pg-pct sm">${r.pct}<small>%</small></div>${pgBarra(r)}<div class="pg-leg sm">${PG_ST.slice().reverse().map(s => `<span class="pg-leg-i"><i class="pg-dot ${s.cls}"></i>${r.c[s.k]}</span>`).join('')}<span class="pg-sub">de ${r.t} itens</span></div></div></header>
+    ${typeof aulasBanner === 'function' ? aulasBanner(d.id) : ''}
     <div class="pg-filtros"><div class="pg-chips" role="group" aria-label="Filtrar por situação">${chipS('todos', 'Tudo')}${chipS('pendente', 'Ainda não estudados')}${chipS('1', 'Estudando')}${chipS('2', 'Estudados')}${chipS('3', 'Revisados')}</div>
       <div class="pg-chips" role="group" aria-label="Filtrar por fase">${chipF(0, 'Qualquer fase')}${chipF(1, '1ª fase')}${chipF(2, '2ª fase')}</div></div>
     <div class="pg-filtros"><div class="pg-busca"><input type="search" id="pgBusca" value="${escHtml(pgUI.busca)}" placeholder="Buscar nesta disciplina" aria-label="Buscar nesta disciplina" oninput="programaBuscar(this.value)" autocomplete="off"></div>
@@ -174,13 +175,13 @@ function pgLinha(n) {
     : `<button class="pg-agr" onclick="programaMenu(event,'${n.id}')" aria-haspopup="menu" aria-label="${r.c[2] + r.c[3]} de ${r.t} itens estudados. Marcar todos"><span class="pg-agr-n">${r.c[2] + r.c[3]}/${r.t}</span>${pgBarra(r, true)}</button>`;
   return `<div class="pg-no n${Math.min(n._nivel, 4)}${ehD ? ' d' : ''}" id="pg_${n.id}" role="treeitem"${temFilhos ? ` aria-expanded="${aberto}"` : ''}>
     <div class="pg-linha">${temFilhos ? `<button class="pg-tog${aberto ? ' open' : ''}" onclick="programaAlternar('${n.id}')" aria-label="${aberto ? 'Recolher' : 'Expandir'} ${escHtml(n.nl || n.n || pgTitulo(n))}">${icon('chevron-right', 16)}</button>` : '<span class="pg-tog vazio"></span>'}
-      <button class="pg-txt" onclick="programaDetalhe('${n.id}')">${num}<span class="pg-titulo">${escHtml(pgTitulo(n))}</span></button>${ctl}</div>
+      <button class="pg-txt" onclick="programaDetalhe('${n.id}')">${num}<span class="pg-titulo">${escHtml(pgTitulo(n))}</span></button>${typeof aulasChip === 'function' ? aulasChip(n.id) : ''}${ctl}</div>
     ${aberto && filhos.length ? `<div class="pg-filhos" role="group">${filhos.map(pgLinha).join('')}</div>` : ''}</div>`;
 }
 
 /* ---------- ações ---------- */
-function programaAbrir(id, status) { pgUI.disc = id; pgUI.status = status || 'todos'; pgUI.busca = ''; pgUI.abertos = new Set(); renderPrograma(); window.scrollTo({ top: 0 }); }
-function programaVoltar() { pgUI.disc = null; pgUI.status = 'todos'; pgUI.busca = ''; renderPrograma(); window.scrollTo({ top: 0 }); }
+function programaAbrir(id, status) { pgUI.aula = null; pgUI.disc = id; pgUI.status = status || 'todos'; pgUI.busca = ''; pgUI.abertos = new Set(); renderPrograma(); window.scrollTo({ top: 0 }); }
+function programaVoltar() { pgUI.aula = null; pgUI.disc = null; pgUI.status = 'todos'; pgUI.busca = ''; renderPrograma(); window.scrollTo({ top: 0 }); }
 function programaFiltroFase(v) { pgUI.fase = v; renderPrograma(); }
 function programaFiltroStatus(v) { pgUI.status = v; renderPrograma(); }
 function programaBuscar(v) { pgUI.busca = v; const pos = v.length; renderPrograma(); const i = document.getElementById('pgBusca'); if (i) { i.focus(); try { i.setSelectionRange(pos, pos); } catch (e) {} } }
@@ -188,7 +189,7 @@ function programaAlternar(id) { pgUI.abertos.has(id) ? pgUI.abertos.delete(id) :
 function programaExpandirTudo() { const d = pgDados.disciplinas.find(x => x.id === pgUI.disc); d.segmentos.forEach(s => { const v = ns => ns.forEach(n => { if (n.k) { pgUI.abertos.add(n.id); v(n.k); } }); v(s.eixos); }); renderPrograma(); }
 function programaRecolherTudo() { pgUI.abertos = new Set(); renderPrograma(); }
 function programaIdioma(id) { const x = pgItem('_idioma'), t = Date.now(); if (x) { x.v = id; x.atualizadoEm = t; } else pgProg.push({ id: '_idioma', v: id, atualizadoEm: t }); pgSalvar(); renderPrograma(); }
-function programaIrPara(id) { const n = pgIdx.get(id); if (!n) return; pgUI.disc = n._d.id; pgUI.busca = ''; pgUI.status = 'todos'; pgUI.abertos = new Set(); for (let p = n._pai; p; p = p._pai) pgUI.abertos.add(p.id); pgUI.flash = id; renderPrograma(); }
+function programaIrPara(id) { const n = pgIdx.get(id); if (!n) return; pgUI.aula = null; pgUI.disc = n._d.id; pgUI.busca = ''; pgUI.status = 'todos'; pgUI.abertos = new Set(); for (let p = n._pai; p; p = p._pai) pgUI.abertos.add(p.id); pgUI.flash = id; renderPrograma(); }
 function programaDefinir(id, st) {
   const n = pgIdx.get(id); if (!n) return; const dlg = document.getElementById('pgDlg'), reabrir = !!(dlg && dlg.classList.contains('show'));
   pgDefinir(n._folhas.map(f => f.id), st);
@@ -234,6 +235,7 @@ function programaDetalhe(id, manter) {
       <div class="pg-seg-st" role="group">${PG_ST.map(s => `<button class="${folha && st === s.k ? 'sel ' : ''}${s.cls}" aria-pressed="${folha && st === s.k}" onclick="programaDefinir('${id}',${s.k})"><i class="pg-dot ${s.cls}"></i>${s.nome}</button>`).join('')}</div>
       ${folha ? '' : `<div class="pg-sub" style="margin-top:8px">Progresso atual: <b>${r.pct}%</b> (${r.c[2] + r.c[3]} de ${r.t}) · ${r.c[0]} não iniciados</div>`}</div>
     ${n.k ? `<div class="pg-dlg-filhos"><div class="pg-dlg-st-t">Dentro deste item (${n.k.length})</div>${n.k.map(f => `<button onclick="pgFechar(); programaIrPara('${f.id}')"><span class="pg-num${f.d ? ' d' : ''}">${f.d ? '↳' : escHtml(f.nl || f.n)}</span><span>${escHtml(pgTitulo(f)).slice(0, 110)}</span>${f.k ? `<span class="pg-sub">${pgContar(f._folhas).c[2] + pgContar(f._folhas).c[3]}/${f._folhas.length}</span>` : `<i class="pg-dot ${PG_ST[pgStatus(f.id)].cls}" title="${PG_ST[pgStatus(f.id)].nome}"></i>`}</button>`).join('')}</div>` : ''}
+    ${typeof aulasDetalheBloco === 'function' ? aulasDetalheBloco(id) : ''}
     <div class="pg-dlg-rodape"><button class="btn secondary small" onclick="pgFechar(); programaIrPara('${id}')">Mostrar na árvore</button></div></div>`;
   el.classList.add('show'); const b = el.querySelector('.icon-btn'); if (b && !manter) b.focus();
 }

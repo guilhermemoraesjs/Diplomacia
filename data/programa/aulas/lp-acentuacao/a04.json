@@ -1,0 +1,63 @@
+{
+  "id": "a04",
+  "tipo": "aula",
+  "titulo": "Proparoxítonas e proparoxítonas aparentes",
+  "objetivos": [
+    "Aplicar a regra de que todas as proparoxítonas são acentuadas.",
+    "Escolher entre acento agudo e circunflexo.",
+    "Reconhecer as proparoxítonas aparentes (história, série, água) e distingui-las de palavras como alegria.",
+    "Acentuar formas verbais proparoxítonas."
+  ],
+  "secoes": [
+    {
+      "id": "s1",
+      "titulo": "A regra geral: toda proparoxítona leva acento",
+      "blocos": [
+        { "t": "p", "x": "Começamos pela regra mais simples de todas, porque ela **não tem exceção**: **toda palavra proparoxítona (tônica na antepenúltima sílaba) recebe acento gráfico.** Não importa a terminação nem a classe da palavra: substantivo, adjetivo ou verbo." },
+        { "t": "regra", "titulo": "Proparoxítonas", "cond": "Palavra com a sílaba tônica na antepenúltima.", "ex": ["árvore|ÁR-vo-re", "máquina|MÁ-qui-na", "público|PÚ-bli-co", "último|ÚL-ti-mo", "sábado|SÁ-ba-do", "médico|MÉ-di-co", "ônibus|Ô-ni-bus", "pântano|PÂN-ta-no"], "obs": "Por quê? Em português, a antepenúltima não é uma posição “esperada” para a tônica em nenhuma terminação (Aula 1). A escrita avisa sempre." },
+        { "t": "fonte", "x": "Acordo Ortográfico, Base XI, 1º e 2º: levam acento agudo as proparoxítonas com vogal tônica aberta (árabe, cáustico, exército, hidráulico, líquido, músico, plástico, público, último) e circunflexo as de vogal fechada (cânfora, cômputo, dinâmico, êmbolo, excêntrico, lâmpada, nêspera, sôfrego, sonâmbulo, trôpego)." },
+        { "t": "pense", "q": "Para acentuar *máquina*, você precisa conhecer a terminação ou a classe gramatical da palavra?", "a": "Não. Basta reconhecer que a tônica está na antepenúltima sílaba (**MÁ**-qui-na). Todas as proparoxítonas são acentuadas." }
+      ]
+    },
+    {
+      "id": "s2",
+      "titulo": "Agudo ou circunflexo?",
+      "blocos": [
+        { "t": "p", "x": "A escolha do sinal depende do **timbre** da vogal tônica: **agudo** (´) para a vogal **aberta** (á, é, ó) e para o *i* e o *u* (í, ú), **circunflexo** (^) para a vogal **fechada** (â, ê, ô). Você escolhe pela pronúncia." },
+        { "t": "palavras", "rotulo": "Acento agudo (vogal aberta ou i/u)", "itens": ["árabe|Á-ra-be", "cáustico|CÁUS-ti-co", "esquálido|es-QUÁ-li-do", "exército|e-XÉR-ci-to", "hidráulico|hi-DRÁU-li-co", "líquido|LÍ-qui-do", "míope|MÍ-o-pe", "músico|MÚ-si-co", "plástico|PLÁS-ti-co", "rústico|RÚS-ti-co", "tétrico|TÉ-tri-co"] },
+        { "t": "palavras", "rotulo": "Acento circunflexo (vogal fechada)", "itens": ["cânfora|CÂN-fo-ra", "câmara|CÂ-ma-ra", "ânimo|Â-ni-mo", "cômputo|CÔM-pu-to", "dinâmico|di-NÂ-mi-co", "êmbolo|ÊM-bo-lo", "excêntrico|ex-CÊN-tri-co", "lâmpada|LÂM-pa-da", "nêspera|NÊS-pe-ra", "pêssego|PÊS-se-go", "sôfrego|SÔ-fre-go", "sonâmbulo|so-NÂM-bu-lo", "trôpego|TRÔ-pe-go"] },
+        { "t": "h", "x": "Vogal tônica antes de m ou n" },
+        { "t": "p", "x": "Quando a vogal tônica é **e** ou **o**, está no fim de sílaba e é seguida de **m** ou **n**, o timbre varia entre as pronúncias cultas. Na pronúncia brasileira, a vogal costuma ser **fechada**, e por isso se usa o **circunflexo**. O mesmo vale para o **a** tônico antes de *m* ou *n*, pronunciado fechado e nasal: *lâmpada, câmara, ânimo*." },
+        { "t": "palavras", "rotulo": "Circunflexo antes de m/n (norma brasileira)", "itens": ["econômico|e-co-NÔ-mi-co", "gênero|GÊ-ne-ro", "fenômeno|fe-NÔ-me-no", "anatômico|a-na-TÔ-mi-co", "cômodo|CÔ-mo-do", "acadêmico|a-ca-DÊ-mi-co", "cênico|CÊ-ni-co"] },
+        { "t": "divergencia", "x": "Em Portugal, nesses mesmos casos, a pronúncia é aberta e se escreve com agudo: *económico, género, fenómeno, académico*. O Acordo admite as duas grafias conforme a pronúncia (Base XI, 3º). O **VOLP**, que adotamos, registra a forma brasileira. Em prova de concurso brasileiro, use sempre o circunflexo nesses casos." },
+        { "t": "h", "x": "Formas verbais proparoxítonas" },
+        { "t": "p", "x": "Alguns tempos verbais geram proparoxítonas, e os alunos se esquecem de acentuá-los porque “são verbos”. A regra é a mesma:" },
+        { "t": "palavras", "rotulo": "Verbos proparoxítonos", "itens": ["éramos|É-ra-mos", "tínhamos|TÍ-nha-mos", "fôssemos|FÔS-se-mos", "amássemos|a-MÁS-se-mos", "amávamos|a-MÁ-va-mos"] }
+      ]
+    },
+    {
+      "id": "s3",
+      "titulo": "Proparoxítonas aparentes",
+      "blocos": [
+        { "t": "p", "x": "Lembra do que vimos na Aula 2? Terminações átonas como **-ia, -io, -ea, -eo, -oa, -ua, -ue, -uo, -ie** são tratadas como **ditongos crescentes**. Isso faz com que palavras como *história* (his-**tó**-ria) tenham a tônica na **penúltima** sílaba (são paroxítonas), mas soem e se comportem como proparoxítonas (*his-tó-ri-a*, com a tônica a três sílabas do fim)." },
+        { "t": "def", "termo": "Proparoxítona aparente", "x": "Paroxítona terminada em sequência de duas vogais átonas (ia, io, ea, eo, oa, ua, ue, uo, ie), considerada ditongo crescente. **Recebe acento** da mesma forma que as proparoxítonas." },
+        { "t": "regra", "titulo": "Proparoxítonas aparentes", "cond": "A tônica está imediatamente antes de uma terminação átona de duas vogais (-ia, -io, -ea, -eo, -oa, -ua, -ue, -uo, -ie), com ou sem s final.", "ex": ["área|Á-rea", "náusea|NÁU-sea", "etéreo|e-TÉ-reo", "níveo|NÍ-veo", "história|his-TÓ-ria", "glória|GLÓ-ria", "enciclopédia|en-ci-clo-PÉ-dia", "polícia|po-LÍ-cia", "pátria|PÁ-tria", "memória|me-MÓ-ria", "família|fa-MÍ-lia", "secretária|se-cre-TÁ-ria", "barbárie|bar-BÁ-rie", "série|SÉ-rie", "espécie|es-PÉ-cie", "lírio|LÍ-rio", "prélio|PRÉ-lio", "colégio|co-LÉ-gio", "mágoa|MÁ-goa", "nódoa|NÓ-doa", "língua|LÍN-gua", "exígua|e-XÍ-gua", "exíguo|e-XÍ-guo", "vácuo|VÁ-cuo", "água|Á-gua", "tênue|TÊ-nue", "gênio|GÊ-nio", "gêmeo|GÊ-meo", "fêmea|FÊ-mea", "Antônio|an-TÔ-nio", "Amazônia|a-ma-ZÔ-nia", "amêndoa|a-MÊN-doa", "argênteo|ar-GÊN-teo", "côdea|CÔ-dea", "Islândia|is-LÂN-dia", "Mântua|MÂN-tua"], "obs": "Os exemplos seguem o Acordo, Base XI, 1º, b e 2º, b, e o VOLP." },
+        { "t": "h", "x": "O cuidado: -ia com tônica no i não leva acento" },
+        { "t": "p", "x": "Muitas palavras terminadas em **-ia** **não** são proparoxítonas aparentes. A diferença está **em que sílaba cai a tônica**:" },
+        { "t": "tabela", "cab": ["Com acento (tônica **antes** do -ia)", "Sem acento (tônica **no i**)"], "linhas": [
+          ["his-**TÓ**-ria, **PÁ**-tria, me-**MÓ**-ria", "a-le-**GRI**-a, me-lo-**DI**-a, po-e-**SI**-a"],
+          ["po-**LÍ**-cia, fa-**MÍ**-lia", "ge-o-gra-**FI**-a, har-mo-**NI**-a, e-ner-**GI**-a"]
+        ], "leg": "Em *alegria*, a tônica é o *i* (a-le-**GRI**-a): é uma paroxítona comum terminada em *a*, sem acento. Em *história*, a tônica é o *ó*, e o *-ria* é átono." },
+        { "t": "palavras", "rotulo": "Paroxítonas terminadas em -ia/-io, com tônica no i (sem acento)", "itens": ["alegria|a-le-GRI-a", "melodia|me-lo-DI-a", "geografia|ge-o-gra-FI-a", "harmonia|har-mo-NI-a", "energia|e-ner-GI-a", "poesia|po-e-SI-a", "fantasia|fan-ta-SI-a", "ironia|i-ro-NI-a", "Maria|ma-RI-a"] },
+        { "t": "pegadinha", "x": "**ideia**, **jiboia**, **gratuito** parecem “terminar em -ia / -io”, mas não são proparoxítonas aparentes: em *ideia* (i-**DEI**-a), a tônica é o ditongo *ei*, e a terminação é só o *a*. Em *gratuito* (gra-**TUI**-to), o ditongo tônico é *ui*. Essas palavras **não têm acento** (Base IX, 3º)." },
+        { "t": "resolvido", "titulo": "Justifique o acento (ou a falta dele): *pêssego*, *série*, *alegria*, *amássemos*", "enunciado": "Para cada palavra, aplique o roteiro: tônica, classificação, regra.", "passos": [
+          "**pêssego:** **PÊS**-se-go. Tônica na antepenúltima: proparoxítona. Vogal fechada: acento **circunflexo**.",
+          "**série:** **SÉ**-rie. Tônica na penúltima, seguida de *-rie* (ditongo crescente átono): proparoxítona **aparente**. Vogal aberta: acento **agudo**.",
+          "**alegria:** a-le-**GRI**-a. A tônica é o *i* (penúltima), e a palavra termina em *-a*, sem a regra dos acentos: **sem acento**.",
+          "**amássemos:** a-**MÁS**-se-mos. Tônica na antepenúltima: proparoxítona (forma verbal). Vogal aberta: **agudo**."
+        ], "resposta": "pêssego (circunflexo), série (agudo), alegria (sem acento), amássemos (agudo)." },
+        { "t": "pense", "q": "Por que *história* leva acento e *alegria* não?", "a": "Em *história* (his-**TÓ**-ria), a tônica está **antes** da terminação átona *-ria*, por isso é uma proparoxítona aparente e leva acento. Em *alegria* (a-le-**GRI**-a), a tônica é o próprio *i*; é uma paroxítona terminada em *a*, sem acento." }
+      ]
+    }
+  ]
+}

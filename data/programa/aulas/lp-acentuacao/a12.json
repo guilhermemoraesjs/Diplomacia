@@ -1,0 +1,95 @@
+{
+  "id": "a12",
+  "tipo": "resumo",
+  "titulo": "Resumo de revisão: quadros de acentuação gráfica",
+  "objetivos": [
+    "Revisar rapidamente as regras e as condições de cada uma.",
+    "Ter à mão um roteiro único para acentuar qualquer palavra.",
+    "Lembrar as exceções e as armadilhas mais comuns."
+  ],
+  "secoes": [
+    {
+      "id": "s1",
+      "titulo": "O roteiro em seis perguntas",
+      "blocos": [
+        { "t": "aviso", "x": "Este quadro **não substitui as aulas**. Ele serve para revisar depois de estudá-las. Se alguma linha parecer estranha, volte à aula indicada." },
+        { "t": "tabela", "cab": ["#", "Pergunta", "Se a resposta for…", "Aula"], "linhas": [
+          ["1", "Como separo as sílabas? Há hiato, ditongo ou tritongo?", "Separe pela pronúncia, não pela escrita.", "2"],
+          ["2", "Qual é a sílaba tônica?", "Chame a palavra à distância; confira a terminação como pista.", "3"],
+          ["3", "É proparoxítona, paroxítona, oxítona ou monossílabo tônico?", "Conte a partir da **última** sílaba.", "3"],
+          ["4", "Aplico a regra da classe", "Veja o quadro da próxima seção.", "4 a 7"],
+          ["5", "Há **i** ou **u** tônico depois de outra vogal?", "Aplique as três perguntas do hiato.", "8"],
+          ["6", "É caso especial?", "*pôr, pôde, têm/vêm*, plural que muda a tônica, derivados em *-mente* e *-zinho*.", "9, 10, 11"]
+        ] }
+      ]
+    },
+    {
+      "id": "s2",
+      "titulo": "Quadro-resumo das regras por classe",
+      "blocos": [
+        { "t": "tabela", "cab": ["Classe", "Condição", "Acento", "Exemplos"], "linhas": [
+          ["**Proparoxítona**", "Toda proparoxítona", "**Sempre**", "árvore, público, lâmpada, éramos"],
+          ["**Proparoxítona aparente**", "Paroxítona terminada em -ia, -io, -ea, -eo, -oa, -ua, -ue, -uo, -ie (tônica antes da terminação)", "**Sempre**", "história, série, água, tênue, mágoa"],
+          ["**Paroxítona**", "Termina em **l, n, r, x, ps**", "**Sim**", "fácil, hífen, açúcar, tórax, bíceps"],
+          ["", "Termina em **ã(s), ão(s)**", "**Sim**", "ímã, órfão, bênção"],
+          ["", "Termina em **ei(s), i(s)**", "**Sim**", "jóquei, amáveis, lápis, júri"],
+          ["", "Termina em **um, uns, us, on(s)**", "**Sim**", "álbum, vírus, próton"],
+          ["", "Termina em **a, e, o, as, es, os, am, em, ens**", "**Não**", "casa, jovem, jovens, imagem"],
+          ["", "Ditongo tônico **ei, oi** (terminadas em vogal)", "**Não**", "ideia, heroico, jiboia"],
+          ["**Oxítona** / **monossílabo tônico**", "Termina em **a, e, o** (com ou sem **s**)", "**Sim**", "café, vovó, você, já, mês, pôs"],
+          ["", "Polissílaba em **-em, -ens**", "**Sim**", "também, armazéns, parabéns"],
+          ["", "Ditongo aberto **éi, éu, ói**", "**Sim**", "papéis, chapéu, herói, céu"],
+          ["", "Formas verbais + **lo(s)/la(s)**", "**Sim**", "amá-lo, fazê-la, pô-lo, atraí-lo"],
+          ["", "Termina em **i(s), u(s), consoante, im, um, ã, ão**, ou ditongo fechado", "**Não**", "aqui, caju, papel, jardim, coração, rei"],
+          ["", "Monossílabo em **-em/-ens**", "**Não**", "tem, bem, bens, tens"]
+        ] }
+      ]
+    },
+    {
+      "id": "s3",
+      "titulo": "Hiatos com i e u",
+      "blocos": [
+        { "t": "tabela", "cab": ["Situação", "Acento", "Exemplos"], "linhas": [
+          ["i/u **tônico**, depois de outra vogal, **sozinho** na sílaba (ou só com **s**)", "**Agudo**", "saída, saúde, baú, país, juízes, raízes"],
+          ["i/u tônico que forma sílaba com **l, m, n, r, z, nh**", "Não", "ruim, juiz, raiz, paul, sair, rainha, moinho"],
+          ["i/u tônico depois de **ditongo**, em **paroxítona**", "Não", "feiura, baiuca"],
+          ["i/u tônico depois de ditongo, **oxítona** em final de palavra ou com **s**", "**Agudo**", "Piauí, teiú, teiús"],
+          ["Ditongo tônico **iu/ui** depois de vogal", "Não", "caiu, saiu, construiu, distraiu"],
+          ["Hiatos **oo** e **ee** (formas verbais)", "Não", "voo, enjoo, leem, veem, creem"]
+        ] }
+      ]
+    },
+    {
+      "id": "s4",
+      "titulo": "Acordo, diferenciais e formas verbais",
+      "blocos": [
+        { "t": "tabela", "cab": ["Tema", "Regra", "Exemplos"], "linhas": [
+          ["Trema", "Suprimido (exceto derivados de nomes estrangeiros)", "tranquilo, frequente; mülleriano"],
+          ["Diferenciais suprimidos", "Sem acento", "para, pela, pelo, polo, pera"],
+          ["Diferenciais mantidos", "Obrigatórios: **pôr** (×por), **pôde** (×pode). Facultativos: **fôrma**, **dêmos**", "Vou pôr o livro por você. / Ontem ele pôde."],
+          ["têm / vêm", "3ª pessoa do plural, com circunflexo; singular sem acento", "ele tem, eles têm; ele vem, eles vêm"],
+          ["Compostos de ter/vir", "Singular: agudo; plural: circunflexo", "contém / contêm, mantém / mantêm"],
+          ["veem × vêm", "*Ver*: sem acento; *vir*: com circunflexo", "eles veem; eles vêm"],
+          ["Derivados em -mente e sufixos em z", "Perdem o acento agudo/circunflexo da base (o til fica)", "facilmente, cafezinho, orfãozinho"],
+          ["Plurais que mudam a tônica", "Reclassifique a palavra", "caráter → caracteres; júnior → juniores"]
+        ] }
+      ]
+    },
+    {
+      "id": "s5",
+      "titulo": "Mapa das armadilhas",
+      "blocos": [
+        { "t": "tabela", "cab": ["Parece que leva, mas não", "Parece que não leva, mas leva"], "linhas": [
+          ["ideia, heroico, jiboia (ditongo em paroxítona)", "jóquei, hóquei (terminam em -ei)"],
+          ["voo, enjoo, leem, veem (hiatos oo/ee)", "saída, saúde, baú (hiato com i/u sozinho)"],
+          ["ruim, juiz, raiz (i + consoante)", "raízes, juízes (o z passou à sílaba seguinte)"],
+          ["gratuito, saiu, construiu (ditongo ui/iu)", "caí, saí, construí (i tônico final)"],
+          ["jovens, itens, hifens (-ens paroxítona)", "prótons, elétrons (-ons)"],
+          ["tem, bem (monossílabos em -em)", "também, ninguém (oxítonas em -em)"],
+          ["fácil → facilmente (derivado em -mente)", "lápis, tênis, bônus (paroxítonas em -is/-us)"],
+          ["compor, repor, dispor (oxítonas em -r)", "pôr (exceção), pôs, compôs"]
+        ] }
+      ]
+    }
+  ]
+}

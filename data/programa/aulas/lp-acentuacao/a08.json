@@ -1,0 +1,124 @@
+{
+  "id": "a08",
+  "tipo": "aula",
+  "titulo": "Hiatos: i e u tônicos, oo e ee",
+  "objetivos": [
+    "Aplicar a regra do i e do u tônicos em hiato, com as suas três condições.",
+    "Explicar por que raiz não leva acento e raízes leva.",
+    "Distinguir caiu, caí e caía; saiu, saí e saía.",
+    "Escrever corretamente voo, enjoo, leem e veem."
+  ],
+  "secoes": [
+    {
+      "id": "s1",
+      "titulo": "Por que o hiato com i ou u pede acento",
+      "blocos": [
+        { "t": "p", "x": "Quando duas vogais ficam em **sílabas diferentes** (hiato), a escrita não precisa avisar na maioria dos casos: *poeta* (po-**E**-ta), *teatro* (te-**A**-tro). O problema aparece com o **i** e o **u**: eles também funcionam como semivogais e, por isso, o leitor poderia ler um ditongo onde há um hiato." },
+        { "t": "p", "x": "Sem acento, *saude* se leria *sau-de* (ditongo), e *pais* seria *pais* (1 sílaba). O **acento agudo** sobre o *i* ou o *u* tônico força a leitura em hiato: *sa-**ú**-de*, *pa-**ís***. Esse é o único objetivo da regra." },
+        { "t": "regra", "titulo": "i e u tônicos em hiato (Base X, 1º)", "cond": "Levam **acento agudo** o **i** e o **u** tônicos de palavras oxítonas e paroxítonas quando: **(1)** são **tônicos**; **(2)** vêm depois de **outra vogal** com a qual **não formam ditongo**; **(3)** ficam **sozinhos na sílaba** ou apenas com um **s** depois.", "ex": ["aí|a-Í", "caí|ca-Í", "baú|ba-Ú", "baús|ba-ÚS", "país|pa-ÍS", "países|pa-Í-ses", "saída|sa-Í-da", "saúde|sa-Ú-de", "juízo|ju-Í-zo", "juízes|ju-Í-zes", "ciúme|ci-Ú-me", "graúdo|gra-Ú-do", "miúdo|mi-Ú-do", "Araújo|a-ra-Ú-jo", "alaúde|a-la-Ú-de", "amiúde|a-mi-Ú-de", "egoísmo|e-go-ÍS-mo", "paraíso|pa-ra-Í-so", "faísca|fa-ÍS-ca", "ruína|ru-Í-na", "raízes|ra-Í-zes", "recaída|re-ca-Í-da", "sanduíche|san-du-Í-che", "cafeína|ca-fe-Í-na", "baía|ba-Í-a", "Luís|lu-ÍS", "Luísa|lu-Í-sa", "atraíam|a-tra-Í-am", "atraísse|a-tra-ÍS-se", "influíste|in-flu-ÍS-te", "jacuí|ja-cu-Í", "Esaú|e-sa-Ú", "viúva|vi-Ú-va", "balaústre|ba-la-ÚS-tre", "heroína|he-ro-Í-na"], "obs": "Exemplos de Base X, 1º: adaís, aí, atraí, baú, caís, Esaú, jacuí, Luís, país; alaúde, amiúde, Araújo, Ataíde, atraíam, atraísse, baía, balaústre, cafeína, ciúme, egoísmo, faísca, faúlha, graúdo, influíste, juízes, Luísa, miúdo, paraíso, raízes, recaída, ruína, saída, sanduíche." },
+        { "t": "h", "x": "As três perguntas" },
+        { "t": "lista", "ord": true, "itens": [
+          "**O i/u é tônico?** (Se for átono, é semivogal: não há hiato nem acento.)",
+          "**Vem logo depois de outra vogal, em sílaba separada?** (*sa-ú-de*: sim; *mui-to*: não, é ditongo.)",
+          "**Está sozinho na sílaba (ou só com s)?** (*sa-**ú**-de*, *pa-**ís***: sim. *ru-**im***, *ju-**iz***: não, há outra consoante.)"
+        ] }
+      ]
+    },
+    {
+      "id": "s2",
+      "titulo": "Quando o i ou o u tônico NÃO leva acento",
+      "blocos": [
+        { "t": "p", "x": "Se o *i* ou o *u* tônico forma sílaba com a **consoante seguinte** (**l, m, n, r, z** ou o dígrafo **nh**), ele **não** leva acento. A única consoante que não “puxa” o *i*/*u* é o **s** final: *país*, *baús* levam acento." },
+        { "t": "regra", "titulo": "i e u tônicos que formam sílaba com a consoante seguinte (Base X, 2º)", "cond": "Sem acento quando o *i* ou o *u* tônico, depois de vogal, forma sílaba com **l, m, n, r, z** ou **nh**.", "ex": [], "nao": ["ruim|ru-IM", "ruins|ru-INS", "juiz|ju-IZ", "raiz|ra-IZ", "paul|pa-UL", "Raul|ra-UL", "adail|a-da-IL", "ainda|a-IN-da", "constituinte|cons-ti-tu-IN-te", "oriundo|o-ri-UN-do", "triunfo|tri-UN-fo", "atrair|a-tra-IR", "influir|in-flu-IR", "sair|sa-IR", "cair|ca-IR", "bainha|ba-I-nha", "rainha|ra-I-nha", "moinho|mo-I-nho", "campainha|cam-pa-I-nha"], "obs": "Base X, 2º: bainha, moinho, rainha; adail, paul, Raul; Aboim, Coimbra, ruim; ainda, constituinte, oriundo, ruins, triunfo; atrair, demiurgo, influir, influirmos; juiz, raiz." },
+        { "t": "tabela", "cab": ["Sem acento (i/u + consoante)", "Com acento (i/u sozinho ou com s)", "O que mudou"], "linhas": [
+          ["**juiz** (ju-IZ)", "**juízes** (ju-Í-zes)", "No plural, o *z* passa para a sílaba seguinte, e o *i* fica sozinho."],
+          ["**raiz** (ra-IZ)", "**raízes** (ra-Í-zes)", "Mesmo fenômeno."],
+          ["**ruim** (ru-IM)", "**ruína** (ru-Í-na)", "Em *ruim*, o *m* fecha a sílaba; em *ruína*, o *i* está sozinho."],
+          ["**sair** (sa-IR)", "**saída** (sa-Í-da)", "Em *sair*, o *r* fecha a sílaba."],
+          ["**atrair** (a-tra-IR)", "**atraí** (a-tra-Í), **atraíam**", "Na forma terminada em vogal, há acento."],
+          ["**país** (pa-ÍS)", "**países** (pa-Í-ses)", "O *s* final **não** impede o acento: *país* tem acento."]
+        ] },
+        { "t": "pegadinha", "x": "**rainha**, **moinho**, **bainha**: o *i* é **tônico** (ra-**Í**-nha, mo-**Í**-nho), e há hiato com a vogal anterior. Mas o *i* forma sílaba com o **nh** seguinte, e por isso **não** leva acento (Base X, 2º). Quem lê *rai-nha* como ditongo acha que a regra é diferente; a conclusão (sem acento) é a mesma." }
+      ]
+    },
+    {
+      "id": "s3",
+      "titulo": "i e u depois de ditongo; os verbos em -air e -uir",
+      "blocos": [
+        { "t": "p", "x": "O Acordo trata à parte o i e o u tônicos que vêm **depois de um ditongo** (Base X, 4º a 6º):" },
+        { "t": "lista", "ord": false, "itens": [
+          "**Paroxítonas:** **sem acento** (*feiura, baiuca, boiuno, cheiinho, saiinha*).",
+          "**Oxítonas, em final de palavra ou seguidas de s:** **com acento** (*Piauí, teiú, teiús*). Se a consoante final for outra, **sem acento** (*cauim*).",
+          "**Ditongos tônicos iu e ui precedidos de vogal:** **sem acento** (*distraiu, instruiu, pauis*)."
+        ] },
+        { "t": "palavras", "rotulo": "Depois de ditongo (Base X, 4º a 6º)", "itens": ["feiura|fei-U-ra", "baiuca|bai-U-ca", "boiuno|boi-U-no", "cheiinho|chei-I-nho", "Piauí|pi-au-Í", "teiú|tei-Ú", "teiús|tei-ÚS", "cauim|cau-IM", "distraiu|dis-tra-IU", "instruiu|ins-tru-IU", "pauis|pa-UIS"] },
+        { "t": "h", "x": "A família de cair, sair e construir" },
+        { "t": "p", "x": "Esses verbos geram uma série muito cobrada, porque as formas parecem iguais e a acentuação muda com a **pessoa e o tempo**:" },
+        { "t": "tabela", "cab": ["Forma", "Tônica / encontro", "Acento?", "Por quê"], "linhas": [
+          ["**caiu, saiu, construiu**", "ca-**IU**, sa-**IU**, cons-tru-**IU**", "**Sem acento**", "Ditongo tônico *iu* depois de vogal (Base X, 6º)."],
+          ["**caí, saí, construí**", "ca-**Í**, sa-**Í**, cons-tru-**Í**", "**Com acento**", "*i* tônico sozinho em hiato, em final de palavra."],
+          ["**caía, saía, construía**", "ca-**Í**-a, sa-**Í**-a, cons-tru-**Í**-a", "**Com acento**", "*i* tônico sozinho em hiato."],
+          ["**caímos, saímos, construímos**", "ca-**Í**-mos…", "**Com acento**", "*i* tônico sozinho em hiato."],
+          ["**cair, sair, construir**", "ca-**IR**, sa-**IR**, cons-tru-**IR**", "**Sem acento**", "O *r* fecha a sílaba do *i* (Base X, 2º)."],
+          ["**saia** (verbo ou substantivo)", "**SAI**-a", "**Sem acento**", "Ditongo *ai* seguido de *a*: não há hiato."]
+        ] },
+        { "t": "palavras", "rotulo": "caiu × caí × caía; saiu × saí × saía", "itens": ["caiu|ca-IU", "caí|ca-Í", "caía|ca-Í-a", "saiu|sa-IU", "saí|sa-Í", "saía|sa-Í-a", "saia|SAI-a", "construiu|cons-tru-IU", "construí|cons-tru-Í", "construía|cons-tru-Í-a", "construímos|cons-tru-Í-mos"] },
+        { "t": "p", "x": "Mais dois pares de grafia confundida: **baía** (golfo: ba-**Í**-a, com acento) × **baia** (compartimento de estábulo: **BAI**-a, sem acento); e **fluido** (adjetivo ou substantivo: **FLUI**-do, ditongo *ui*) × **fluído** (particípio de *fluir*: flu-**Í**-do, hiato). Em *gratuito*, *fortuito* e *circuito*, o *ui* é ditongo: **sem acento**." },
+        { "t": "palavras", "rotulo": "Pares e ditongos ui", "itens": ["baía|ba-Í-a", "baia|BAI-a", "fluido|FLUI-do", "fluído|flu-Í-do", "gratuito|gra-TUI-to", "fortuito|for-TUI-to", "circuito|cir-CUI-to"] }
+      ]
+    },
+    {
+      "id": "s4",
+      "titulo": "Os hiatos oo e ee: o circunflexo desapareceu",
+      "blocos": [
+        { "t": "p", "x": "Antes do Acordo, escrevia-se *vôo*, *enjôo*, *lêem*, *vêem*. O Acordo **suprimiu** o circunflexo nos hiatos **oo** (Base IX, 8º) e nas formas verbais com **ee** (Base IX, 7º)." },
+        { "t": "tabela", "cab": ["Antes do Acordo", "Agora", "Observação"], "linhas": [
+          ["vôo, vôos", "**voo, voos**", "substantivo e verbo *voar*"],
+          ["enjôo", "**enjoo**", "substantivo e verbo *enjoar*"],
+          ["perdôo, abençôo", "**perdoo, abençoo**", "verbos em *-oar* (1ª pessoa do singular)"],
+          ["lêem, vêem", "**leem, veem**", "3ª pessoa do plural de *ler* e *ver*"],
+          ["crêem, dêem", "**creem, deem**", "*crer*; *dar* no subjuntivo"],
+          ["relêem, revêem, prevêem", "**releem, reveem, preveem**", "derivados de *ler* e *ver*"]
+        ] },
+        { "t": "palavras", "rotulo": "Hiatos oo e ee (sem circunflexo)", "itens": ["voo|VO-o", "voos|VO-os", "enjoo|en-JO-o", "abençoo|a-ben-ÇO-o", "perdoo|per-DO-o", "povoo|po-VO-o", "leem|LE-em", "veem|VE-em", "creem|CRE-em", "deem|DE-em", "descreem|des-CRE-em", "releem|re-LE-em", "reveem|re-VE-em", "preveem|pre-VE-em"] },
+        { "t": "alerta", "x": "Não confunda **veem** (verbo *ver*, sem acento) com **vêm** (verbo *vir*, com circunflexo), nem **leem** com **lêem** (forma antiga). A distinção entre *veem* e *vêm* é o tema da Aula 9." },
+        { "t": "p", "x": "**Hiatos com a, e, o tônicos** (*te-**A**-tro*, *po-**E**-ta*, *co-**E**-lho*, *co-o-pe-**RAR***) **não** têm regra própria: seguem as regras gerais por classificação (paroxítona sem acento, oxítona em -r sem acento etc.)." }
+      ]
+    },
+    {
+      "id": "s5",
+      "titulo": "Aprofundamento: arguir, averiguar e a interpretação do VOLP",
+      "blocos": [
+        { "t": "p", "x": "Há um caso técnico que costuma aparecer em provas mais exigentes. Os verbos **arguir** e **redarguir** têm o **u** tônico nas formas rizotônicas (aquelas em que a tônica cai no radical), mas, pelo Acordo, **não** recebem acento: *arguo, arguis, argui, arguem; argua, arguas, argua, arguam* (Base X, 7º)." },
+        { "t": "p", "x": "Já os verbos como **averiguar, apaziguar, enxaguar, desaguar** oferecem **dois paradigmas**: a tônica pode cair no **u** (*averiguo, averigue*, **sem** acento) ou na vogal anterior (*averíguo, averígue*, **com** acento no *i*). O Acordo registra as duas possibilidades (Base X, 7º)." },
+        { "t": "palavras", "rotulo": "Casos do Acordo (Base X, 7º)", "itens": ["arguo|AR-guo|dif", "arguis|AR-guis|dif", "argui|ar-GUI|dif", "averiguo|a-ve-ri-GU-o|dif", "averigue|a-ve-RI-gue|dif", "averíguo|a-ve-RÍ-guo|dif", "averígue|a-ve-RÍ-gue|dif"] },
+        { "t": "divergencia", "x": "A **Nota explicativa do VOLP** (5ª edição) registra que o Vocabulário **inclui o acento gráfico na sequência ui de hiato, quando a vogal tônica é o i**, como na 1ª pessoa do singular do pretérito perfeito: **arguí**. Isso é coerente com o que você viu em *caí, saí, construí, atribuí*: o *i* tônico sozinho em hiato recebe acento. O texto do Acordo, em si, não traz esse exemplo." },
+        { "t": "palavras", "rotulo": "Verbo arguir no pretérito", "itens": ["arguí|ar-gu-Í", "arguiu|ar-gu-IU"] }
+      ]
+    },
+    {
+      "id": "s6",
+      "titulo": "Roteiro, exercício resolvido e revisão",
+      "blocos": [
+        { "t": "p", "x": "Diante de duas vogais juntas em que uma é **i** ou **u**:" },
+        { "t": "lista", "ord": true, "itens": [
+          "**Pronuncie e separe as sílabas.** Há hiato?",
+          "**O i/u é a sílaba tônica?** Se não, não há acento.",
+          "**Está sozinho (ou só com s) na sílaba?** Se há outra consoante (l, m, n, r, z, nh), não acentue.",
+          "**Veio depois de ditongo?** Aplique as exceções (paroxítona: sem acento; oxítona em final de palavra: com acento).",
+          "**Dúvida em verbos em -air/-uir:** *caiu/saiu* (sem acento), *caí/saí/caía/caímos* (com acento)."
+        ] },
+        { "t": "resolvido", "titulo": "Justifique o acento (ou a falta dele): *raízes*, *raiz*, *saiu*, *saí*, *ruim*, *ruína*, *voo*, *leem*", "enunciado": "Aplique as três perguntas e as exceções.", "passos": [
+          "***raízes*** (ra-**Í**-zes): *i* tônico, depois de *a*, sozinho na sílaba (o *z* passou para a seguinte): **com acento**.",
+          "***raiz*** (ra-**IZ**): o *z* fecha a sílaba do *i*: **sem acento**.",
+          "***saiu*** (sa-**IU**): ditongo tônico *iu* depois de vogal: **sem acento**.",
+          "***saí*** (sa-**Í**): *i* tônico sozinho em hiato, no fim da palavra: **com acento**.",
+          "***ruim*** (ru-**IM**): o *m* fecha a sílaba: **sem acento**. ***ruína*** (ru-**Í**-na): *i* sozinho: **com acento**.",
+          "***voo*** e ***leem***: hiatos **oo** e **ee**: **sem circunflexo** desde 2009."
+        ], "resposta": "raízes (agudo), raiz (sem), saiu (sem), saí (agudo), ruim (sem), ruína (agudo), voo (sem), leem (sem)." },
+        { "t": "pense", "q": "Por que *raiz* não leva acento e *raízes* leva?", "a": "Em *raiz*, o *i* é tônico, mas o *z* final fecha a sílaba (ra-**IZ**): a consoante \"puxa\" o *i* e a regra não manda acentuar. Em *raízes*, o *z* vai para a sílaba seguinte (ra-**Í**-zes), e o *i* fica **sozinho** na sílaba tônica: o acento aparece para marcar o hiato." },
+        { "t": "fonte", "x": "Acordo Ortográfico, Base X (“Da acentuação das vogais tónicas/tônicas grafadas i e u das palavras oxítonas e paroxítonas”), 1º a 7º; Base IX, 7º e 8º (leem, veem, voo, enjoo); Nota explicativa do VOLP (5ª ed.), item 4 (arguí)." }
+      ]
+    }
+  ]
+}

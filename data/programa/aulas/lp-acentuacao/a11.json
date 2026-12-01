@@ -1,0 +1,459 @@
+{
+ "id": "a11",
+ "tipo": "aula",
+ "titulo": "Exceções, casos especiais e erros frequentes",
+ "objetivos": [
+  "Separar os casos que só parecem exceção daqueles que precisam ser memorizados.",
+  "Reconhecer os erros mais comuns por omissão e por excesso de acento.",
+  "Aplicar um roteiro de verificação em questões de múltipla escolha.",
+  "Explicar a regra por trás de cada correção."
+ ],
+ "secoes": [
+  {
+   "id": "s1",
+   "titulo": "Casos que parecem exceção, mas seguem as regras",
+   "blocos": [
+    {
+     "t": "p",
+     "x": "Muitos alunos “decoram exceções” que, na verdade, são aplicações de regras gerais. Isso desperdiça memória. Confira as palavras que mais geram dúvida e a regra que **já explica** cada uma."
+    },
+    {
+     "t": "tabela",
+     "cab": [
+      "Palavra",
+      "Classificação",
+      "Por que recebe (ou não) acento"
+     ],
+     "linhas": [
+      [
+       "**dê, lê, vê, crê**",
+       "monossílabos tônicos em *e*",
+       "Monossílabo tônico terminado em **e** leva acento (Aula 6). *De* (preposição) é átono: sem acento."
+      ],
+      [
+       "**ônibus**",
+       "proparoxítona (Ô-ni-bus)",
+       "Toda proparoxítona leva acento (Aula 4). Não é paroxítona em *-us*."
+      ],
+      [
+       "**lápis**",
+       "paroxítona em *-is*",
+       "Paroxítona terminada em **-is** leva acento (Aula 5). Singular e plural são iguais."
+      ],
+      [
+       "**bônus, ônus, vírus**",
+       "paroxítonas em *-us*",
+       "Paroxítona terminada em **-us** leva acento."
+      ],
+      [
+       "**país**",
+       "oxítona com hiato (pa-ÍS)",
+       "*i* tônico sozinho com *s* final (Aula 8). *Pais* (pai + mãe) é um monossílabo sem acento."
+      ],
+      [
+       "**ruim, juiz, raiz**",
+       "oxítonas com *i* seguido de consoante",
+       "O *i* forma sílaba com *m* ou *z*: sem acento. Em *raízes*, *juízes*, o *z* passa à sílaba seguinte: com acento."
+      ],
+      [
+       "**ideia, assembleia, heroico**",
+       "paroxítonas com ditongo tônico *ei/oi*",
+       "Sem acento (Base IX, 3º). *Herói* (oxítona) mantém."
+      ],
+      [
+       "**jóquei, hóquei**",
+       "paroxítonas em *-ei*",
+       "Levam acento pela **terminação -ei** (Aula 5), não por causa do ditongo."
+      ],
+      [
+       "**gratuito, circuito**",
+       "paroxítonas com ditongo tônico *ui*",
+       "O *ui* é ditongo: sem acento. *Fluído* (particípio de *fluir*) tem hiato."
+      ],
+      [
+       "**saiu / saí / saía**",
+       "verbo *sair*",
+       "*Saiu*: ditongo *iu*, sem acento. *Saí* e *saía*: *i* tônico em hiato, com acento."
+      ],
+      [
+       "**história, série, água**",
+       "proparoxítonas aparentes",
+       "Terminadas em ditongo crescente átono (*-ria, -rie, -gua*): com acento (Aula 4). *Alegria*, com tônica no *i*: sem acento."
+      ],
+      [
+       "**também × tem**",
+       "oxítona × monossílabo",
+       "Oxítona polissílaba em *-em*: acento. Monossílabo em *-em*: sem acento."
+      ],
+      [
+       "**fácil × facilmente**",
+       "base × derivado em -mente",
+       "O advérbio perde o acento da base (Base XIII, 1º)."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "titulo": "As exceções que precisam ser memorizadas",
+   "blocos": [
+    {
+     "t": "p",
+     "x": "Estas, sim, são casos particulares, previstos como tal no Acordo, e vale a pena ter na ponta da língua:"
+    },
+    {
+     "t": "lista",
+     "ord": true,
+     "itens": [
+      "**pôr** (verbo) × **por** (preposição). Só o infinitivo *pôr* leva circunflexo (Base VIII, 3º).",
+      "**pôde** (pretérito) × **pode** (presente) (Base IX, 6º, a).",
+      "**têm / vêm** e os compostos **contêm, mantêm, detêm, obtêm, convêm, advêm, intervêm, provêm…** (plural, com circunflexo); no singular, **contém, mantém…** com agudo (Base IX, 5º, c; VIII, 1º, c).",
+      "**Facultativos:** **fôrma/forma** e **dêmos/demos** (Base IX, 6º, b).",
+      "**Oxítonas finais em i/u depois de ditongo:** **Piauí, teiú** (com acento) × **cauim** (sem) (Base X, 5º).",
+      "**Plural que desloca a tônica:** **caráter → caracteres**, **júnior → juniores** (sem acento no plural).",
+      "**Plural em -ens de paroxítona em -n:** **hífen → hifens** (sem acento), mas **-ons** mantém (**próton → prótons**)."
+     ]
+    },
+    {
+     "t": "divergencia",
+     "x": "Ao lado do texto do Acordo, o **VOLP** (Nota explicativa, 5ª edição) adota três interpretações: mantém o acento em **paroxítonas com éi/ói terminadas em -r** (*Méier, destróier*), em **paroxítonas com ôo terminadas em -n** (*herôon*) e acentua **paroxítonas em -om** (*iândom, rádom*). Em dúvida de grafia, o VOLP é a referência prática."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "titulo": "Erros frequentes: acento que falta",
+   "blocos": [
+    {
+     "t": "erros",
+     "rotulo": "Omissão",
+     "itens": [
+      {
+       "e": "onibus",
+       "c": "ônibus",
+       "r": "Proparoxítona: toda proparoxítona leva acento."
+      },
+      {
+       "e": "maquina",
+       "c": "máquina",
+       "r": "Proparoxítona. *Maquina* existe, mas é forma do verbo *maquinar* (“ele maquina”).",
+       "h": true
+      },
+      {
+       "e": "publico",
+       "c": "público",
+       "r": "Proparoxítona. *Publico* existe, mas é forma do verbo *publicar* (“eu publico”).",
+       "h": true
+      },
+      {
+       "e": "ultimo",
+       "c": "último",
+       "r": "Proparoxítona. *Ultimo* existe, mas é forma do verbo *ultimar* (“eu ultimo”).",
+       "h": true
+      },
+      {
+       "e": "exercito",
+       "c": "exército",
+       "r": "Proparoxítona. *Exercito* existe, mas é forma do verbo *exercitar* (“eu exercito”).",
+       "h": true
+      },
+      {
+       "e": "orgao",
+       "c": "órgão",
+       "r": "Paroxítona terminada em -ão."
+      },
+      {
+       "e": "bencao",
+       "c": "bênção",
+       "r": "Paroxítona terminada em -ão (circunflexo: vogal fechada)."
+      },
+      {
+       "e": "carater",
+       "c": "caráter",
+       "r": "Paroxítona terminada em -r."
+      },
+      {
+       "e": "tambem",
+       "c": "também",
+       "r": "Oxítona polissílaba em -em."
+      },
+      {
+       "e": "alguem",
+       "c": "alguém",
+       "r": "Oxítona polissílaba em -em."
+      },
+      {
+       "e": "porem",
+       "c": "porém",
+       "r": "Oxítona polissílaba em -em. *Porem* existe, mas é forma do verbo *pôr* (“que eles porem”).",
+       "h": true
+      },
+      {
+       "e": "saude",
+       "c": "saúde",
+       "r": "Hiato com u tônico sozinho."
+      },
+      {
+       "e": "saida",
+       "c": "saída",
+       "r": "Hiato com i tônico sozinho."
+      },
+      {
+       "e": "bau",
+       "c": "baú",
+       "r": "Hiato com u tônico sozinho. *Bau* existe no VOLP com outro sentido (“estrada”).",
+       "h": true
+      },
+      {
+       "e": "ruina",
+       "c": "ruína",
+       "r": "Hiato com i tônico sozinho."
+      },
+      {
+       "e": "heroina",
+       "c": "heroína",
+       "r": "Hiato com i tônico sozinho."
+      },
+      {
+       "e": "cafeina",
+       "c": "cafeína",
+       "r": "Hiato com i tônico sozinho."
+      },
+      {
+       "e": "egoismo",
+       "c": "egoísmo",
+       "r": "Hiato com i tônico seguido de s."
+      },
+      {
+       "e": "sanduiche",
+       "c": "sanduíche",
+       "r": "Hiato com i tônico sozinho."
+      },
+      {
+       "e": "proteina",
+       "c": "proteína",
+       "r": "Hiato com i tônico sozinho."
+      }
+     ]
+    },
+    {
+     "t": "alerta",
+     "x": "**Cuidado: o acento pode trocar a palavra.** *Máquina* × *maquina* (ele maquina), *público* (adjetivo) × *publico* (eu publico), *último* × *ultimo* (eu ultimo), *exército* × *exercito* (eu exercito), *porém* × *porem* (que eles porem). Em todas elas, a forma sem acento **existe**, mas é outra palavra (forma verbal). Por isso, nesta tabela, a falta do acento é erro quando você quer escrever o substantivo ou o adjetivo."
+    },
+    {
+     "t": "p",
+     "x": "Em **formas verbais**, o erro mais comum é a omissão do circunflexo no plural de *ter*, *vir* e seus compostos, e do acento em *pôde*:"
+    },
+    {
+     "t": "tabela",
+     "cab": [
+      "Errado",
+      "Certo",
+      "Por quê"
+     ],
+     "linhas": [
+      [
+       "Eles **tem** razão.",
+       "Eles **têm** razão.",
+       "3ª pessoa do **plural** de *ter*."
+      ],
+      [
+       "Elas **vem** hoje.",
+       "Elas **vêm** hoje.",
+       "3ª pessoa do **plural** de *vir*."
+      ],
+      [
+       "Os livros **contem** erros.",
+       "Os livros **contêm** erros.",
+       "Plural de *conter*."
+      ],
+      [
+       "Ontem ele não **pode** vir.",
+       "Ontem ele não **pôde** vir.",
+       "Pretérito perfeito de *poder*."
+      ],
+      [
+       "Ele **mantêm** a calma.",
+       "Ele **mantém** a calma.",
+       "Singular: oxítona em -ém (agudo)."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "titulo": "Erros frequentes: acento que sobra",
+   "blocos": [
+    {
+     "t": "erros",
+     "rotulo": "Excesso",
+     "itens": [
+      {
+       "e": "idéia",
+       "c": "ideia",
+       "r": "Paroxítona com ditongo tônico ei: sem acento."
+      },
+      {
+       "e": "heróico",
+       "c": "heroico",
+       "r": "Paroxítona com ditongo tônico oi: sem acento."
+      },
+      {
+       "e": "jibóia",
+       "c": "jiboia",
+       "r": "Paroxítona com ditongo tônico oi."
+      },
+      {
+       "e": "vôo",
+       "c": "voo",
+       "r": "Hiato oo: sem circunflexo."
+      },
+      {
+       "e": "enjôo",
+       "c": "enjoo",
+       "r": "Hiato oo."
+      },
+      {
+       "e": "crêem",
+       "c": "creem",
+       "r": "Hiato ee em forma verbal."
+      },
+      {
+       "e": "lêem",
+       "c": "leem",
+       "r": "Hiato ee em forma verbal."
+      },
+      {
+       "e": "vêem",
+       "c": "veem",
+       "r": "Hiato ee em forma verbal (de *ver*)."
+      },
+      {
+       "e": "pêlo",
+       "c": "pelo",
+       "r": "Diferencial suprimido."
+      },
+      {
+       "e": "tranqüilo",
+       "c": "tranquilo",
+       "r": "Trema suprimido."
+      },
+      {
+       "e": "freqüente",
+       "c": "frequente",
+       "r": "Trema suprimido."
+      },
+      {
+       "e": "gratuíto",
+       "c": "gratuito",
+       "r": "Ditongo ui: sem acento."
+      },
+      {
+       "e": "juíz",
+       "c": "juiz",
+       "r": "O z fecha a sílaba do i."
+      },
+      {
+       "e": "raíz",
+       "c": "raiz",
+       "r": "O z fecha a sílaba do i."
+      },
+      {
+       "e": "ruím",
+       "c": "ruim",
+       "r": "O m fecha a sílaba do i."
+      },
+      {
+       "e": "saíu",
+       "c": "saiu",
+       "r": "Ditongo tônico iu depois de vogal."
+      },
+      {
+       "e": "construíu",
+       "c": "construiu",
+       "r": "Ditongo tônico iu depois de vogal."
+      },
+      {
+       "e": "ítem",
+       "c": "item",
+       "r": "Paroxítona em -em: sem acento."
+      },
+      {
+       "e": "ítens",
+       "c": "itens",
+       "r": "Paroxítona em -ens: sem acento."
+      },
+      {
+       "e": "jóvem",
+       "c": "jovem",
+       "r": "Paroxítona em -em: sem acento."
+      },
+      {
+       "e": "orígem",
+       "c": "origem",
+       "r": "Paroxítona em -em: sem acento."
+      },
+      {
+       "e": "imágem",
+       "c": "imagem",
+       "r": "Paroxítona em -em: sem acento."
+      }
+     ]
+    },
+    {
+     "t": "pegadinha",
+     "x": "Nas provas, o **excesso** de acento engana mais do que a falta, porque muita gente se lembra “de que tinha acento”. Pergunte sempre: **qual é a regra que manda acentuar?** Se você não consegue citá-la, provavelmente a palavra não leva acento."
+    },
+    {
+     "t": "pegadinha",
+     "x": "**hífens** é de uso corrente, mas o VOLP registra os plurais **hifens** e **hífenes**. **Item** e **itens**: sem acento (paroxítonas em -em/-ens)."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "titulo": "Roteiro de prova",
+   "blocos": [
+    {
+     "t": "p",
+     "x": "Em questões de múltipla escolha ou de certo/errado sobre acentuação, aplique este roteiro a **cada palavra** que o enunciado destaca:"
+    },
+    {
+     "t": "lista",
+     "ord": true,
+     "itens": [
+      "**Pronuncie e separe as sílabas.** Há hiato? ditongo? (Aula 2)",
+      "**Ache a tônica** e classifique: oxítona, paroxítona, proparoxítona, monossílabo. (Aula 3)",
+      "**Aplique a regra da classe.** Proparoxítona: sempre. Paroxítona: só nas terminações da lista. Oxítona e monossílabo: a/e/o, em/ens, ditongos abertos. (Aulas 4 a 7)",
+      "**Cheque o i/u tônico** ao lado de outra vogal. (Aula 8)",
+      "**Cheque as exceções:** pôr, pôde, têm/vêm, plural que desloca a tônica. (Aula 9)",
+      "**Se o item pede a justificativa**, diga a **classe** e a **regra** (por exemplo: “paroxítona terminada em -l”)."
+     ]
+    },
+    {
+     "t": "resolvido",
+     "titulo": "Assinale a única opção em que todas as palavras estão corretamente grafadas",
+     "enunciado": "(A) idéia, heróico, vôo.  (B) ideia, heroico, voo.  (C) ideia, heróico, voo.  (D) idéia, heroico, vôo.",
+     "passos": [
+      "**ideia** (paroxítona com ditongo tônico *ei*): sem acento. **idéia** está errada.",
+      "**heroico** (paroxítona com *oi*): sem acento. **heróico** está errada.",
+      "**voo** (hiato *oo*): sem circunflexo. **vôo** está errada.",
+      "Somente a opção **(B)** traz as três palavras na grafia atual."
+     ],
+     "resposta": "(B) ideia, heroico, voo."
+    },
+    {
+     "t": "pense",
+     "q": "*Ônibus* e *lápis* têm acento, mas são de classes diferentes. Explique.",
+     "a": "*Ônibus* (**Ô**-ni-bus) é **proparoxítona**: todas as proparoxítonas levam acento. *Lápis* (**LÁ**-pis) é **paroxítona** terminada em **-is**: terminação da lista das paroxítonas acentuadas. Classe diferente, regra diferente, mesma conclusão."
+    },
+    {
+     "t": "fonte",
+     "x": "A lista de exceções acima segue os 1º a 10º da Base IX, os 1º e 3º da Base VIII, os 5º e 6º da Base X e a Nota explicativa do VOLP (5ª ed.) para as interpretações do Vocabulário."
+    }
+   ]
+  }
+ ]
+}

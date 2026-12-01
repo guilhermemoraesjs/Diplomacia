@@ -45,5 +45,8 @@ Chave `programa_progresso` (nuvem e backup, como as demais): lista `[{id, st, at
 ## Atualizar a partir de uma retificação
 1. Edite `data/programa/fonte/anexo-iii-cacd-2026.txt` (uma linha por disciplina, texto literal). 2. `node scripts/gerar-programa.js`. 3. Atualize `fonte` no gerador (documento, SHA-256) e as contagens esperadas em `tests/unit/programa-dados.test.js`. 4. `node scripts/conferir-edital.js <novo.pdf>` e `npm test`.
 
-## Fora do escopo desta etapa
-Aulas, resumos, questões e materiais didáticos; ligação do progresso do programa com Cronograma/Central (próximas etapas).
+## Aulas (Etapa 2)
+O conteúdo didático fica em `data/programa/aulas/` e se vincula ao item oficial **sem alterar o programa** (ver `docs/AULAS.md`). A primeira unidade é *Acentuação gráfica* (item 1.1).
+
+## Fora do escopo
+Ligação do progresso do programa com Cronograma/Central (próximas etapas).

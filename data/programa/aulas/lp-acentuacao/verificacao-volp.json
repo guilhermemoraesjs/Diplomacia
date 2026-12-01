@@ -1,0 +1,2600 @@
+{
+ "fonte": "VOLP online da Academia Brasileira de Letras (https://www.academia.org.br/nossa-lingua/busca-no-vocabulario)",
+ "consultadoEm": "2026-12-01",
+ "total": 613,
+ "contagem": {
+  "verbete": 407,
+  "lema": 123,
+  "acordo": 69,
+  "flexao": 13,
+  "nota": 1
+ },
+ "palavras": {
+  "abdômen": {
+   "estado": "verbete",
+   "entrada": "abdômen s.m.; pl. abdomens e abdômenes"
+  },
+  "abençoo": {
+   "estado": "lema",
+   "entrada": "forma regular de “abençoar”, que é entrada do VOLP: abençoar v."
+  },
+  "abstém": {
+   "estado": "lema",
+   "entrada": "forma regular de “abster”, que é entrada do VOLP: abster v."
+  },
+  "abstêm": {
+   "estado": "lema",
+   "entrada": "forma regular de “abster”, que é entrada do VOLP: abster v."
+  },
+  "acadêmico": {
+   "estado": "verbete",
+   "entrada": "acadêmico adj. s.m."
+  },
+  "acórdão": {
+   "estado": "verbete",
+   "entrada": "acórdão s.m.; pl. acórdãos; cf. acordam, fl. do v. acordar"
+  },
+  "acordo": {
+   "estado": "verbete",
+   "entrada": "acordo (ô) s.m.; cf. acordo, fl. do v. acordar"
+  },
+  "açúcar": {
+   "estado": "verbete",
+   "entrada": "açúcar s.m. \"substância doce\"; cf. assucar"
+  },
+  "açúcares": {
+   "estado": "lema",
+   "entrada": "forma regular de “açúcar”, que é entrada do VOLP: açúcar s.m. \"substância doce\"; cf. assucar"
+  },
+  "adail": {
+   "estado": "verbete",
+   "entrada": "adail s.m."
+  },
+  "adorá-lo": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "advém": {
+   "estado": "lema",
+   "entrada": "forma regular de “advir”, que é entrada do VOLP: advir v."
+  },
+  "advêm": {
+   "estado": "lema",
+   "entrada": "forma regular de “advir”, que é entrada do VOLP: advir v."
+  },
+  "água": {
+   "estado": "verbete",
+   "entrada": "água s.f. \"substância líquida\"; cf. aguá"
+  },
+  "aguentar": {
+   "estado": "verbete",
+   "entrada": "aguentar (ü) v."
+  },
+  "aí": {
+   "estado": "verbete",
+   "entrada": "aí s.m. adv. interj."
+  },
+  "ainda": {
+   "estado": "verbete",
+   "entrada": "ainda adv."
+  },
+  "alaúde": {
+   "estado": "verbete",
+   "entrada": "alaúde s.m."
+  },
+  "álbum": {
+   "estado": "verbete",
+   "entrada": "álbum s.m."
+  },
+  "álbuns": {
+   "estado": "lema",
+   "entrada": "forma regular de “álbum”, que é entrada do VOLP: álbum s.m."
+  },
+  "alcaloide": {
+   "estado": "verbete",
+   "entrada": "alcaloide (ó) s.m."
+  },
+  "alegria": {
+   "estado": "verbete",
+   "entrada": "alegria s.f."
+  },
+  "alguém": {
+   "estado": "verbete",
+   "entrada": "alguém s.m. pron."
+  },
+  "amáreis": {
+   "estado": "lema",
+   "entrada": "forma regular de “amar”, que é entrada do VOLP: amar v."
+  },
+  "amássemos": {
+   "estado": "lema",
+   "entrada": "forma regular de “amar”, que é entrada do VOLP: amar v."
+  },
+  "amávamos": {
+   "estado": "lema",
+   "entrada": "forma regular de “amar”, que é entrada do VOLP: amar v."
+  },
+  "amáveis": {
+   "estado": "lema",
+   "entrada": "forma regular de “amável”, que é entrada do VOLP: amável adj.2g."
+  },
+  "amável": {
+   "estado": "verbete",
+   "entrada": "amável adj.2g."
+  },
+  "Amazônia": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "âmbar": {
+   "estado": "verbete",
+   "entrada": "âmbar s.m."
+  },
+  "amêndoa": {
+   "estado": "verbete",
+   "entrada": "amêndoa s.f."
+  },
+  "amiúde": {
+   "estado": "verbete",
+   "entrada": "amiúde adv."
+  },
+  "ampla": {
+   "estado": "lema",
+   "entrada": "forma regular de “amplo”, que é entrada do VOLP: amplo adj."
+  },
+  "análise": {
+   "estado": "verbete",
+   "entrada": "análise s.f.; cf. analise, fl. do v. analisar"
+  },
+  "anatômico": {
+   "estado": "verbete",
+   "entrada": "anatômico adj. s.m."
+  },
+  "anéis": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "ânimo": {
+   "estado": "verbete",
+   "entrada": "ânimo s.m.; cf. animo, fl. do v. animar"
+  },
+  "Antônio": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "ânus": {
+   "estado": "verbete",
+   "entrada": "ânus s.m.2n."
+  },
+  "anzóis": {
+   "estado": "lema",
+   "entrada": "forma regular de “anzol”, que é entrada do VOLP: anzol s.m."
+  },
+  "apoio": {
+   "estado": "verbete",
+   "entrada": "apoio (ô) s.m.; cf. apoio (ó), fl. do v. apoiar"
+  },
+  "aqui": {
+   "estado": "verbete",
+   "entrada": "aqui adv."
+  },
+  "árabe": {
+   "estado": "verbete",
+   "entrada": "árabe adj. s.2g. s.m."
+  },
+  "Araújo": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "área": {
+   "estado": "verbete",
+   "entrada": "área s.f. \"superfície limitada\"; cf. ária e ariá"
+  },
+  "argênteo": {
+   "estado": "verbete",
+   "entrada": "argênteo adj."
+  },
+  "arguem": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "argui": {
+   "estado": "lema",
+   "entrada": "forma regular de “arguir”, que é entrada do VOLP: arguir (ü) v."
+  },
+  "arguí": {
+   "estado": "lema",
+   "entrada": "forma regular de “arguir”, que é entrada do VOLP: arguir (ü) v."
+  },
+  "arguis": {
+   "estado": "lema",
+   "entrada": "forma regular de “arguir”, que é entrada do VOLP: arguir (ü) v."
+  },
+  "arguiu": {
+   "estado": "lema",
+   "entrada": "forma regular de “arguir”, que é entrada do VOLP: arguir (ü) v."
+  },
+  "arguo": {
+   "estado": "lema",
+   "entrada": "forma regular de “arguir”, que é entrada do VOLP: arguir (ü) v."
+  },
+  "armazém": {
+   "estado": "verbete",
+   "entrada": "armazém s.m."
+  },
+  "armazéns": {
+   "estado": "lema",
+   "entrada": "forma regular de “armazém”, que é entrada do VOLP: armazém s.m."
+  },
+  "árvore": {
+   "estado": "verbete",
+   "entrada": "árvore s.f.; cf. arvore, fl. do v. arvorar"
+  },
+  "assembleia": {
+   "estado": "verbete",
+   "entrada": "assembleia (é) s.f."
+  },
+  "até": {
+   "estado": "verbete",
+   "entrada": "até adv. prep."
+  },
+  "atraí-lo": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "atraíam": {
+   "estado": "lema",
+   "entrada": "forma regular de “atrair”, que é entrada do VOLP: atrair v."
+  },
+  "atrair": {
+   "estado": "verbete",
+   "entrada": "atrair v."
+  },
+  "atraísse": {
+   "estado": "lema",
+   "entrada": "forma regular de “atrair”, que é entrada do VOLP: atrair v."
+  },
+  "atum": {
+   "estado": "verbete",
+   "entrada": "atum s.m."
+  },
+  "automóveis": {
+   "estado": "lema",
+   "entrada": "forma regular de “automóvel”, que é entrada do VOLP: automóvel adj.2g. s.m."
+  },
+  "automóvel": {
+   "estado": "verbete",
+   "entrada": "automóvel adj.2g. s.m."
+  },
+  "avanço": {
+   "estado": "verbete",
+   "entrada": "avanço s.m."
+  },
+  "averigue": {
+   "estado": "lema",
+   "entrada": "forma regular de “averiguar”, que é entrada do VOLP: averiguar v."
+  },
+  "averígue": {
+   "estado": "lema",
+   "entrada": "forma regular de “averiguar”, que é entrada do VOLP: averiguar v."
+  },
+  "averiguo": {
+   "estado": "lema",
+   "entrada": "forma regular de “averiguar”, que é entrada do VOLP: averiguar v."
+  },
+  "averíguo": {
+   "estado": "lema",
+   "entrada": "forma regular de “averiguar”, que é entrada do VOLP: averiguar v."
+  },
+  "avidamente": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "avó": {
+   "estado": "verbete",
+   "entrada": "avó s.f. de avô; cf. avo e avô"
+  },
+  "avô": {
+   "estado": "verbete",
+   "entrada": "avô s.m.; f. avó; pl. avós e avôs; cf. avo e avó"
+  },
+  "avós": {
+   "estado": "flexao",
+   "entrada": "avô s.m.; f. avó; pl. avós e avôs; cf. avo e avó"
+  },
+  "avôs": {
+   "estado": "flexao",
+   "entrada": "avô s.m.; f. avó; pl. avós e avôs; cf. avo e avó"
+  },
+  "avozinha": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "avozinho": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "azuis": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "azul": {
+   "estado": "verbete",
+   "entrada": "azul adj.2g. s.m."
+  },
+  "baia": {
+   "estado": "verbete",
+   "entrada": "baia s.f. \"compartimento da cavalariça\"; cf. baía"
+  },
+  "baía": {
+   "estado": "verbete",
+   "entrada": "baía s.f. \"golfo\"; cf. baia"
+  },
+  "bainha": {
+   "estado": "verbete",
+   "entrada": "bainha s.f."
+  },
+  "baiuca": {
+   "estado": "verbete",
+   "entrada": "baiuca (ú) s.f."
+  },
+  "balaústre": {
+   "estado": "verbete",
+   "entrada": "balaústre s.m."
+  },
+  "banho": {
+   "estado": "verbete",
+   "entrada": "banho s.m."
+  },
+  "barbárie": {
+   "estado": "verbete",
+   "entrada": "barbárie s.f."
+  },
+  "barril": {
+   "estado": "verbete",
+   "entrada": "barril s.m."
+  },
+  "barris": {
+   "estado": "lema",
+   "entrada": "forma regular de “barril”, que é entrada do VOLP: barril s.m."
+  },
+  "batéis": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "baú": {
+   "estado": "verbete",
+   "entrada": "baú s.m. \"arca\", cf. bau"
+  },
+  "baús": {
+   "estado": "lema",
+   "entrada": "forma regular de “baú”, que é entrada do VOLP: baú s.m. \"arca\", cf. bau"
+  },
+  "bebê": {
+   "estado": "verbete",
+   "entrada": "bebê s.2g. (tb. s.m.); cf. bebe, fl. do v. beber"
+  },
+  "bebezito": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "bem": {
+   "estado": "verbete",
+   "entrada": "bem adv. s.m."
+  },
+  "bênção": {
+   "estado": "verbete",
+   "entrada": "bênção s.f.; pl. bênçãos"
+  },
+  "bençãozinha": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "bens": {
+   "estado": "verbete",
+   "entrada": "bens s.m.pl."
+  },
+  "beribéri": {
+   "estado": "verbete",
+   "entrada": "beribéri s.m."
+  },
+  "bíceps": {
+   "estado": "verbete",
+   "entrada": "bíceps s.m.2n."
+  },
+  "bilíngue": {
+   "estado": "verbete",
+   "entrada": "bilíngue (ü) adj. s.2g."
+  },
+  "bílis": {
+   "estado": "verbete",
+   "entrada": "bílis s.f.2n."
+  },
+  "boi": {
+   "estado": "verbete",
+   "entrada": "boi s.m."
+  },
+  "boia": {
+   "estado": "verbete",
+   "entrada": "boia (ó) s.f. \"corpo flutuante\"; cf. boiá"
+  },
+  "bois": {
+   "estado": "lema",
+   "entrada": "forma regular de “boi”, que é entrada do VOLP: boi s.m."
+  },
+  "boiuno": {
+   "estado": "verbete",
+   "entrada": "boiuno (ú) adj."
+  },
+  "bônus": {
+   "estado": "verbete",
+   "entrada": "bônus s.m.2n."
+  },
+  "brasileiro": {
+   "estado": "verbete",
+   "entrada": "brasileiro adj. s.m."
+  },
+  "cá": {
+   "estado": "verbete",
+   "entrada": "cá s.m. adv."
+  },
+  "cadáver": {
+   "estado": "verbete",
+   "entrada": "cadáver s.m."
+  },
+  "caderno": {
+   "estado": "verbete",
+   "entrada": "caderno s.m."
+  },
+  "café": {
+   "estado": "verbete",
+   "entrada": "café s.m. \"fruto do cafeeiro\"; cf. cafe"
+  },
+  "cafeína": {
+   "estado": "verbete",
+   "entrada": "cafeína s.f."
+  },
+  "cafezada": {
+   "estado": "verbete",
+   "entrada": "cafezada s.f."
+  },
+  "cafezinho": {
+   "estado": "verbete",
+   "entrada": "cafezinho s.m."
+  },
+  "caí": {
+   "estado": "verbete",
+   "entrada": "caí s.m."
+  },
+  "caía": {
+   "estado": "lema",
+   "entrada": "forma regular de “cair”, que é entrada do VOLP: cair v."
+  },
+  "cair": {
+   "estado": "verbete",
+   "entrada": "cair v."
+  },
+  "caiu": {
+   "estado": "lema",
+   "entrada": "forma regular de “cair”, que é entrada do VOLP: cair v."
+  },
+  "caixa": {
+   "estado": "verbete",
+   "entrada": "caixa s.f. s.m. s.2g.; cf. cacha s.f., fl. do v. cachar, e caxa"
+  },
+  "caju": {
+   "estado": "verbete",
+   "entrada": "caju s.m."
+  },
+  "câmara": {
+   "estado": "verbete",
+   "entrada": "câmara s.f. \"aposento\"; cf. camará"
+  },
+  "campainha": {
+   "estado": "verbete",
+   "entrada": "campainha (aí) s.f."
+  },
+  "câncer": {
+   "estado": "verbete",
+   "entrada": "câncer s.m."
+  },
+  "candidamente": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "cânfora": {
+   "estado": "verbete",
+   "entrada": "cânfora s.f.; cf. canfora, fl. do v. canforar"
+  },
+  "cantam": {
+   "estado": "lema",
+   "entrada": "forma regular de “cantar”, que é entrada do VOLP: cantar v. s.m."
+  },
+  "cantar": {
+   "estado": "verbete",
+   "entrada": "cantar v. s.m."
+  },
+  "cantei": {
+   "estado": "lema",
+   "entrada": "forma regular de “cantar”, que é entrada do VOLP: cantar v. s.m."
+  },
+  "cantou": {
+   "estado": "lema",
+   "entrada": "forma regular de “cantar”, que é entrada do VOLP: cantar v. s.m."
+  },
+  "caracóis": {
+   "estado": "lema",
+   "entrada": "forma regular de “caracol”, que é entrada do VOLP: caracol s.m."
+  },
+  "caracteres": {
+   "estado": "flexao",
+   "entrada": "caráter s.m.; pl. caracteres"
+  },
+  "caráter": {
+   "estado": "verbete",
+   "entrada": "caráter s.m.; pl. caracteres"
+  },
+  "carro": {
+   "estado": "verbete",
+   "entrada": "carro s.m."
+  },
+  "casa": {
+   "estado": "verbete",
+   "entrada": "casa s.f."
+  },
+  "cauim": {
+   "estado": "verbete",
+   "entrada": "cauim s.m."
+  },
+  "cáustico": {
+   "estado": "verbete",
+   "entrada": "cáustico adj. s.m.; cf. caustico, fl. do v. causticar"
+  },
+  "cem": {
+   "estado": "verbete",
+   "entrada": "cem num.; cf. sem"
+  },
+  "cênico": {
+   "estado": "verbete",
+   "entrada": "cênico adj."
+  },
+  "cerca": {
+   "estado": "verbete",
+   "entrada": "cerca (ê) s.f. adv.; cf. cerca, fl. do v. cercar"
+  },
+  "céu": {
+   "estado": "verbete",
+   "entrada": "céu s.m."
+  },
+  "céus": {
+   "estado": "lema",
+   "entrada": "forma regular de “céu”, que é entrada do VOLP: céu s.m."
+  },
+  "chapéu": {
+   "estado": "verbete",
+   "entrada": "chapéu s.m. interj."
+  },
+  "chapéus": {
+   "estado": "lema",
+   "entrada": "forma regular de “chapéu”, que é entrada do VOLP: chapéu s.m. interj."
+  },
+  "chapeuzinho": {
+   "estado": "verbete",
+   "entrada": "chapeuzinho s.m."
+  },
+  "chave": {
+   "estado": "verbete",
+   "entrada": "chave s.f."
+  },
+  "chazeiro": {
+   "estado": "verbete",
+   "entrada": "chazeiro adj. s.m."
+  },
+  "cheiinho": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "cinquenta": {
+   "estado": "verbete",
+   "entrada": "cinquenta (ü) num."
+  },
+  "cipó": {
+   "estado": "verbete",
+   "entrada": "cipó s.m.f. \"planta\"; cf. cipo"
+  },
+  "circuito": {
+   "estado": "verbete",
+   "entrada": "circuito s.m."
+  },
+  "ciúme": {
+   "estado": "verbete",
+   "entrada": "ciúme s.m."
+  },
+  "claro": {
+   "estado": "verbete",
+   "entrada": "claro adj. s.m. adv."
+  },
+  "côdea": {
+   "estado": "verbete",
+   "entrada": "côdea s.f."
+  },
+  "coelho": {
+   "estado": "verbete",
+   "entrada": "coelho (ê) s.m."
+  },
+  "colégio": {
+   "estado": "verbete",
+   "entrada": "colégio s.m."
+  },
+  "colher": {
+   "estado": "verbete",
+   "entrada": "colher s.f. \"talher\"; cf. colher (ê)"
+  },
+  "comeu": {
+   "estado": "lema",
+   "entrada": "forma regular de “comer”, que é entrada do VOLP: comer v. s.m."
+  },
+  "cômodo": {
+   "estado": "verbete",
+   "entrada": "cômodo adj. s.m."
+  },
+  "compô-la": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "cômputo": {
+   "estado": "verbete",
+   "entrada": "cômputo s.m.; cf. computo, fl. do v. computar"
+  },
+  "comum": {
+   "estado": "verbete",
+   "entrada": "comum adj.2g. s.m."
+  },
+  "constituinte": {
+   "estado": "verbete",
+   "entrada": "constituinte adj. s.2g. s.f."
+  },
+  "constrói": {
+   "estado": "lema",
+   "entrada": "forma regular de “construir”, que é entrada do VOLP: construir v."
+  },
+  "construí": {
+   "estado": "lema",
+   "entrada": "forma regular de “construir”, que é entrada do VOLP: construir v."
+  },
+  "construía": {
+   "estado": "lema",
+   "entrada": "forma regular de “construir”, que é entrada do VOLP: construir v."
+  },
+  "construímos": {
+   "estado": "lema",
+   "entrada": "forma regular de “construir”, que é entrada do VOLP: construir v."
+  },
+  "construiu": {
+   "estado": "lema",
+   "entrada": "forma regular de “construir”, que é entrada do VOLP: construir v."
+  },
+  "contém": {
+   "estado": "lema",
+   "entrada": "forma regular de “conter”, que é entrada do VOLP: conter v."
+  },
+  "contêm": {
+   "estado": "lema",
+   "entrada": "forma regular de “conter”, que é entrada do VOLP: conter v."
+  },
+  "convém": {
+   "estado": "lema",
+   "entrada": "forma regular de “convir”, que é entrada do VOLP: convir v."
+  },
+  "convêm": {
+   "estado": "lema",
+   "entrada": "forma regular de “convir”, que é entrada do VOLP: convir v."
+  },
+  "cooperar": {
+   "estado": "verbete",
+   "entrada": "cooperar v."
+  },
+  "cor": {
+   "estado": "verbete",
+   "entrada": "cor s.m. \"coração\"; cf. cor (ô)"
+  },
+  "coração": {
+   "estado": "verbete",
+   "entrada": "coração s.m.f."
+  },
+  "coro": {
+   "estado": "verbete",
+   "entrada": "coro s.m. \"vento de noroeste\", etc.; cf. coro (ô) e coró"
+  },
+  "coronéis": {
+   "estado": "lema",
+   "entrada": "forma regular de “coronel”, que é entrada do VOLP: coronel s.m."
+  },
+  "corrói": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "cortês": {
+   "estado": "verbete",
+   "entrada": "cortês adj.2g."
+  },
+  "cortesmente": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "córtex": {
+   "estado": "verbete",
+   "entrada": "córtex (cs) s.m.; pl. córtices"
+  },
+  "crê": {
+   "estado": "lema",
+   "entrada": "forma regular de “crer”, que é entrada do VOLP: crer v."
+  },
+  "creem": {
+   "estado": "lema",
+   "entrada": "forma regular de “crer”, que é entrada do VOLP: crer v."
+  },
+  "cruéis": {
+   "estado": "lema",
+   "entrada": "forma regular de “cruel”, que é entrada do VOLP: cruel adj.2g."
+  },
+  "cútis": {
+   "estado": "verbete",
+   "entrada": "cútis s.f.2n."
+  },
+  "dá-la": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "dândi": {
+   "estado": "verbete",
+   "entrada": "dândi s.m."
+  },
+  "dê": {
+   "estado": "verbete",
+   "entrada": "dê s.m. \"nome da letra d\"; pl. dês ou dd; cf. de"
+  },
+  "debilmente": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "deem": {
+   "estado": "lema",
+   "entrada": "forma regular de “dar”, que é entrada do VOLP: dar v."
+  },
+  "demos": {
+   "estado": "lema",
+   "entrada": "forma regular de “dar”, que é entrada do VOLP: dar v."
+  },
+  "dêmos": {
+   "estado": "lema",
+   "entrada": "forma regular de “dar”, que é entrada do VOLP: dar v."
+  },
+  "depois": {
+   "estado": "verbete",
+   "entrada": "depois adv."
+  },
+  "dês": {
+   "estado": "verbete",
+   "entrada": "dês prep.; na loc. dês que"
+  },
+  "descobrimento": {
+   "estado": "verbete",
+   "entrada": "descobrimento s.m."
+  },
+  "descreem": {
+   "estado": "lema",
+   "entrada": "forma regular de “descrer”, que é entrada do VOLP: descrer v."
+  },
+  "deste": {
+   "estado": "verbete",
+   "entrada": "deste (ê) contr. de de e este (ê); cf. deste, fl. do v. dar"
+  },
+  "destrói": {
+   "estado": "lema",
+   "entrada": "forma regular de “destruir”, que é entrada do VOLP: destruir v."
+  },
+  "destróier": {
+   "estado": "verbete",
+   "entrada": "destróier s.m."
+  },
+  "detê-lo": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "detém": {
+   "estado": "lema",
+   "entrada": "forma regular de “deter”, que é entrada do VOLP: deter v."
+  },
+  "detêm": {
+   "estado": "lema",
+   "entrada": "forma regular de “deter”, que é entrada do VOLP: deter v."
+  },
+  "deu": {
+   "estado": "flexao",
+   "entrada": "déu s.m.; na loc. de déu em déu; cf. deu, fl. do v. dar"
+  },
+  "devêreis": {
+   "estado": "lema",
+   "entrada": "forma regular de “dever”, que é entrada do VOLP: dever v. s.m."
+  },
+  "dinamicamente": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "dinâmico": {
+   "estado": "verbete",
+   "entrada": "dinâmico adj."
+  },
+  "distraiu": {
+   "estado": "lema",
+   "entrada": "forma regular de “distrair”, que é entrada do VOLP: distrair v."
+  },
+  "dó": {
+   "estado": "verbete",
+   "entrada": "dó s.m."
+  },
+  "dócil": {
+   "estado": "verbete",
+   "entrada": "dócil adj.2g."
+  },
+  "dói": {
+   "estado": "verbete",
+   "entrada": "dói s.m."
+  },
+  "dois": {
+   "estado": "verbete",
+   "entrada": "dois num."
+  },
+  "dominó": {
+   "estado": "verbete",
+   "entrada": "dominó s.m."
+  },
+  "é": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "econômico": {
+   "estado": "verbete",
+   "entrada": "econômico adj."
+  },
+  "éden": {
+   "estado": "verbete",
+   "entrada": "éden s.m."
+  },
+  "egoísmo": {
+   "estado": "verbete",
+   "entrada": "egoísmo s.m."
+  },
+  "elétron": {
+   "estado": "verbete",
+   "entrada": "elétron s.m."
+  },
+  "elétrons": {
+   "estado": "lema",
+   "entrada": "forma regular de “elétron”, que é entrada do VOLP: elétron s.m."
+  },
+  "êmbolo": {
+   "estado": "verbete",
+   "entrada": "êmbolo s.m.; cf. embolo, fl. do v. embolar"
+  },
+  "enciclopédia": {
+   "estado": "verbete",
+   "entrada": "enciclopédia s.f."
+  },
+  "energia": {
+   "estado": "verbete",
+   "entrada": "energia s.f."
+  },
+  "enjoo": {
+   "estado": "verbete",
+   "entrada": "enjoo (ô) s.m."
+  },
+  "entretém": {
+   "estado": "verbete",
+   "entrada": "entretém s.m."
+  },
+  "entretêm": {
+   "estado": "lema",
+   "entrada": "forma regular de “entreter”, que é entrada do VOLP: entreter v."
+  },
+  "equestre": {
+   "estado": "verbete",
+   "entrada": "equestre (ü) adj.2g."
+  },
+  "éramos": {
+   "estado": "lema",
+   "entrada": "forma regular de “ser”, que é entrada do VOLP: ser v. s.m."
+  },
+  "és": {
+   "estado": "flexao",
+   "entrada": "és não és s.m.2n.; na loc. por um és não és"
+  },
+  "Esaú": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "espécie": {
+   "estado": "verbete",
+   "entrada": "espécie s.f."
+  },
+  "espontaneamente": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "esquálido": {
+   "estado": "verbete",
+   "entrada": "esquálido adj."
+  },
+  "está": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "estás": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "estoico": {
+   "estado": "verbete",
+   "entrada": "estoico (ó) adj. s.m."
+  },
+  "etéreo": {
+   "estado": "verbete",
+   "entrada": "etéreo adj."
+  },
+  "europeia": {
+   "estado": "verbete",
+   "entrada": "europeia (é) adj. s.f. de"
+  },
+  "excêntrico": {
+   "estado": "verbete",
+   "entrada": "excêntrico adj. s.m."
+  },
+  "exceto": {
+   "estado": "verbete",
+   "entrada": "exceto adj. s.m. prep."
+  },
+  "exército": {
+   "estado": "verbete",
+   "entrada": "exército (z) s.m.; cf. exercito, fl. do v. exercitar"
+  },
+  "exígua": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "exíguo": {
+   "estado": "verbete",
+   "entrada": "exíguo (z) adj."
+  },
+  "fá-lo": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "fáceis": {
+   "estado": "lema",
+   "entrada": "forma regular de “fácil”, que é entrada do VOLP: fácil adj.2g. adv."
+  },
+  "fácil": {
+   "estado": "verbete",
+   "entrada": "fácil adj.2g. adv."
+  },
+  "facilmente": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "faísca": {
+   "estado": "verbete",
+   "entrada": "faísca s.f."
+  },
+  "falei": {
+   "estado": "lema",
+   "entrada": "forma regular de “falar”, que é entrada do VOLP: falar v. s.m."
+  },
+  "família": {
+   "estado": "verbete",
+   "entrada": "família s.f."
+  },
+  "fantasia": {
+   "estado": "verbete",
+   "entrada": "fantasia s.f."
+  },
+  "faróis": {
+   "estado": "lema",
+   "entrada": "forma regular de “farol”, que é entrada do VOLP: farol s.m."
+  },
+  "fazê-la": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "fé": {
+   "estado": "verbete",
+   "entrada": "fé s.f. \"confiança\"; cf. fê"
+  },
+  "fê-lo": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "feiura": {
+   "estado": "verbete",
+   "entrada": "feiura (ú) s.f."
+  },
+  "fêmea": {
+   "estado": "verbete",
+   "entrada": "fêmea s.f."
+  },
+  "fênix": {
+   "estado": "verbete",
+   "entrada": "fênix (cs ou s) s.f.2n."
+  },
+  "fenômeno": {
+   "estado": "verbete",
+   "entrada": "fenômeno s.m."
+  },
+  "fiéis": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "filho": {
+   "estado": "verbete",
+   "entrada": "filho adj. s.m. \"descendente\"; cf. filhó"
+  },
+  "fizésseis": {
+   "estado": "lema",
+   "entrada": "forma regular de “fazer”, que é entrada do VOLP: fazer v."
+  },
+  "flor": {
+   "estado": "verbete",
+   "entrada": "flor (ô) s.f."
+  },
+  "floresta": {
+   "estado": "verbete",
+   "entrada": "floresta s.f."
+  },
+  "fluido": {
+   "estado": "verbete",
+   "entrada": "fluido adj. s.m.; cf. fluído, fl. do v. fluir"
+  },
+  "fluído": {
+   "estado": "flexao",
+   "entrada": "fluido adj. s.m.; cf. fluído, fl. do v. fluir"
+  },
+  "fora": {
+   "estado": "verbete",
+   "entrada": "fora s.m. adv. prep. interj.; cf. fora (ô), fl. do v. ser e do v. ir"
+  },
+  "fórceps": {
+   "estado": "verbete",
+   "entrada": "fórceps s.m.2n."
+  },
+  "forma": {
+   "estado": "verbete",
+   "entrada": "forma s.f. \"disposição exterior de algo\"; cf. forma (ô)"
+  },
+  "fôrma": {
+   "estado": "verbete",
+   "entrada": "fôrma s.f. \"molde\"; cf. forma (ô) e forma s.f. e fl. do v. formar"
+  },
+  "fortuito": {
+   "estado": "verbete",
+   "entrada": "fortuito adj."
+  },
+  "fórum": {
+   "estado": "verbete",
+   "entrada": "fórum s.m."
+  },
+  "fóruns": {
+   "estado": "lema",
+   "entrada": "forma regular de “fórum”, que é entrada do VOLP: fórum s.m."
+  },
+  "fósseis": {
+   "estado": "lema",
+   "entrada": "forma regular de “fóssil”, que é entrada do VOLP: fóssil adj.2g. s.m."
+  },
+  "fôssemos": {
+   "estado": "lema",
+   "entrada": "forma regular de “ser”, que é entrada do VOLP: ser v. s.m."
+  },
+  "fóssil": {
+   "estado": "verbete",
+   "entrada": "fóssil adj.2g. s.m."
+  },
+  "frequentar": {
+   "estado": "verbete",
+   "entrada": "frequentar (ü) v."
+  },
+  "frequente": {
+   "estado": "verbete",
+   "entrada": "frequente (ü) adj.2g."
+  },
+  "fuzil": {
+   "estado": "verbete",
+   "entrada": "fuzil s.m. \"arma\"; cf. fúsil"
+  },
+  "fuzis": {
+   "estado": "verbete",
+   "entrada": "fuzis s.m.pl."
+  },
+  "geleia": {
+   "estado": "verbete",
+   "entrada": "geleia (é) s.f."
+  },
+  "gêmeo": {
+   "estado": "verbete",
+   "entrada": "gêmeo adj. s.m."
+  },
+  "gênero": {
+   "estado": "verbete",
+   "entrada": "gênero s.m."
+  },
+  "gênio": {
+   "estado": "verbete",
+   "entrada": "gênio s.m."
+  },
+  "geografia": {
+   "estado": "verbete",
+   "entrada": "geografia s.f."
+  },
+  "glória": {
+   "estado": "verbete",
+   "entrada": "glória s.f.; cf. gloria, fl. do v. gloriar"
+  },
+  "graficamente": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "grátis": {
+   "estado": "verbete",
+   "entrada": "grátis adj.2g.2n. adv."
+  },
+  "gratuito": {
+   "estado": "verbete",
+   "entrada": "gratuito adj."
+  },
+  "graúdo": {
+   "estado": "verbete",
+   "entrada": "graúdo adj. s.m."
+  },
+  "guitarra": {
+   "estado": "verbete",
+   "entrada": "guitarra s.f."
+  },
+  "habitá-la": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "haréns": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "harmonia": {
+   "estado": "verbete",
+   "entrada": "harmonia s.f. \"consonância\"; cf. harmônia"
+  },
+  "herói": {
+   "estado": "verbete",
+   "entrada": "herói s.m.; f. heroína"
+  },
+  "heroico": {
+   "estado": "verbete",
+   "entrada": "heroico (ó) adj."
+  },
+  "heroína": {
+   "estado": "verbete",
+   "entrada": "heroína s.f."
+  },
+  "heróis": {
+   "estado": "lema",
+   "entrada": "forma regular de “herói”, que é entrada do VOLP: herói s.m.; f. heroína"
+  },
+  "heroísmo": {
+   "estado": "verbete",
+   "entrada": "heroísmo s.m."
+  },
+  "heroizito": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "herôon": {
+   "estado": "verbete",
+   "entrada": "herôon s.m."
+  },
+  "hidráulico": {
+   "estado": "verbete",
+   "entrada": "hidráulico adj. s.m."
+  },
+  "hífen": {
+   "estado": "verbete",
+   "entrada": "hífen s.m.; pl. hifens e hífenes"
+  },
+  "hifens": {
+   "estado": "flexao",
+   "entrada": "hífen s.m.; pl. hifens e hífenes"
+  },
+  "história": {
+   "estado": "verbete",
+   "entrada": "história s.f.; cf. historia, fl. do v. historiar"
+  },
+  "histórico": {
+   "estado": "verbete",
+   "entrada": "histórico adj. s.m."
+  },
+  "homem": {
+   "estado": "verbete",
+   "entrada": "homem s.m."
+  },
+  "homens": {
+   "estado": "lema",
+   "entrada": "forma regular de “homem”, que é entrada do VOLP: homem s.m."
+  },
+  "hóquei": {
+   "estado": "verbete",
+   "entrada": "hóquei s.m."
+  },
+  "hotéis": {
+   "estado": "lema",
+   "entrada": "forma regular de “hotel”, que é entrada do VOLP: hotel s.m."
+  },
+  "hübneriano": {
+   "estado": "verbete",
+   "entrada": "hübneriano adj."
+  },
+  "húmus": {
+   "estado": "verbete",
+   "entrada": "húmus s.m.2n."
+  },
+  "ideia": {
+   "estado": "verbete",
+   "entrada": "ideia (é) s.f."
+  },
+  "iguais": {
+   "estado": "lema",
+   "entrada": "forma regular de “igual”, que é entrada do VOLP: igual adj. s.2g."
+  },
+  "ilhéu": {
+   "estado": "verbete",
+   "entrada": "ilhéu adj. s.m.; f. ilhoa (ô)"
+  },
+  "ilheuzito": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "ímã": {
+   "estado": "verbete",
+   "entrada": "ímã s.m. \"atraidor\"; cf. imã"
+  },
+  "imagem": {
+   "estado": "verbete",
+   "entrada": "imagem s.f."
+  },
+  "ímãs": {
+   "estado": "lema",
+   "entrada": "forma regular de “ímã”, que é entrada do VOLP: ímã s.m. \"atraidor\"; cf. imã"
+  },
+  "imóvel": {
+   "estado": "verbete",
+   "entrada": "imóvel adj.2g. s.m."
+  },
+  "ímpar": {
+   "estado": "verbete",
+   "entrada": "ímpar adj.2g. s.m. \"indivisível por dois\"; cf. empar e impar"
+  },
+  "influir": {
+   "estado": "verbete",
+   "entrada": "influir v."
+  },
+  "influíste": {
+   "estado": "lema",
+   "entrada": "forma regular de “influir”, que é entrada do VOLP: influir v."
+  },
+  "ingenuamente": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "instruiu": {
+   "estado": "lema",
+   "entrada": "forma regular de “instruir”, que é entrada do VOLP: instruir v."
+  },
+  "intervém": {
+   "estado": "lema",
+   "entrada": "forma regular de “intervir”, que é entrada do VOLP: intervir v."
+  },
+  "intervêm": {
+   "estado": "lema",
+   "entrada": "forma regular de “intervir”, que é entrada do VOLP: intervir v."
+  },
+  "íris": {
+   "estado": "verbete",
+   "entrada": "íris s.m.f.2n."
+  },
+  "irmã": {
+   "estado": "verbete",
+   "entrada": "irmã s.f. de irmão; cf. irma"
+  },
+  "ironia": {
+   "estado": "verbete",
+   "entrada": "ironia s.f."
+  },
+  "Islândia": {
+   "estado": "verbete",
+   "entrada": "Islândia top. \"país da Europa\"; cf. islandês"
+  },
+  "item": {
+   "estado": "verbete",
+   "entrada": "item s.m."
+  },
+  "itens": {
+   "estado": "lema",
+   "entrada": "forma regular de “item”, que é entrada do VOLP: item s.m."
+  },
+  "já": {
+   "estado": "verbete",
+   "entrada": "já adv. conj."
+  },
+  "jabuti": {
+   "estado": "verbete",
+   "entrada": "jabuti adj. s.2g. s.m."
+  },
+  "jacaré": {
+   "estado": "verbete",
+   "entrada": "jacaré s.m."
+  },
+  "jacuí": {
+   "estado": "verbete",
+   "entrada": "jacuí s.m."
+  },
+  "jardim": {
+   "estado": "verbete",
+   "entrada": "jardim s.m."
+  },
+  "jejum": {
+   "estado": "verbete",
+   "entrada": "jejum s.m."
+  },
+  "jiboia": {
+   "estado": "verbete",
+   "entrada": "jiboia (ó) s.f."
+  },
+  "joia": {
+   "estado": "verbete",
+   "entrada": "joia (ó) adj.2g. s.f. interj."
+  },
+  "jóquei": {
+   "estado": "verbete",
+   "entrada": "jóquei s.m."
+  },
+  "jovem": {
+   "estado": "verbete",
+   "entrada": "jovem adj. s.2g."
+  },
+  "jovens": {
+   "estado": "lema",
+   "entrada": "forma regular de “jovem”, que é entrada do VOLP: jovem adj. s.2g."
+  },
+  "judô": {
+   "estado": "verbete",
+   "entrada": "judô s.m."
+  },
+  "juiz": {
+   "estado": "verbete",
+   "entrada": "juiz s.m.; f. juíza"
+  },
+  "juízes": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "juízo": {
+   "estado": "verbete",
+   "entrada": "juízo s.m."
+  },
+  "júnior": {
+   "estado": "verbete",
+   "entrada": "júnior adj. s.2g.; pl. juniores (ô)"
+  },
+  "juniores": {
+   "estado": "flexao",
+   "entrada": "júnior adj. s.2g.; pl. juniores (ô)"
+  },
+  "júri": {
+   "estado": "verbete",
+   "entrada": "júri s.m. \"reunião de jurados\"; cf. juri"
+  },
+  "lá": {
+   "estado": "verbete",
+   "entrada": "lá s.m. adv. \"nota musical\", etc.; cf. lã"
+  },
+  "ladrão": {
+   "estado": "verbete",
+   "entrada": "ladrão adj. s.m.; f. ladra, ladroa e ladrona"
+  },
+  "lâmpada": {
+   "estado": "verbete",
+   "entrada": "lâmpada s.f."
+  },
+  "lampadazita": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "lápis": {
+   "estado": "verbete",
+   "entrada": "lápis s.m.2n."
+  },
+  "látex": {
+   "estado": "verbete",
+   "entrada": "látex (cs) s.m."
+  },
+  "lê": {
+   "estado": "verbete",
+   "entrada": "lê s.m. \"nome da letra l\"; pl. lês ou ll"
+  },
+  "leem": {
+   "estado": "lema",
+   "entrada": "forma regular de “ler”, que é entrada do VOLP: ler v."
+  },
+  "leis": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "leite": {
+   "estado": "verbete",
+   "entrada": "leite s.m."
+  },
+  "lençóis": {
+   "estado": "verbete",
+   "entrada": "Lençóis top. \"município da Bahia\"; cf. lençoense"
+  },
+  "lês": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "líder": {
+   "estado": "verbete",
+   "entrada": "líder s.2g."
+  },
+  "língua": {
+   "estado": "verbete",
+   "entrada": "língua s.f. s.m. s.2g."
+  },
+  "linguiça": {
+   "estado": "verbete",
+   "entrada": "linguiça (ü) s.f."
+  },
+  "linguista": {
+   "estado": "verbete",
+   "entrada": "linguista (ü) adj. s.2g."
+  },
+  "linguístico": {
+   "estado": "verbete",
+   "entrada": "linguístico (ü) adj."
+  },
+  "líquen": {
+   "estado": "verbete",
+   "entrada": "líquen s.m."
+  },
+  "líquido": {
+   "estado": "verbete",
+   "entrada": "líquido (u ou ü) adj. s.m.; cf. liquido, fl. do v. liquidar"
+  },
+  "lírio": {
+   "estado": "verbete",
+   "entrada": "lírio adj. s.m."
+  },
+  "livro": {
+   "estado": "verbete",
+   "entrada": "livro s.m."
+  },
+  "lucidamente": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "Luís": {
+   "estado": "verbete",
+   "entrada": "luís s.m."
+  },
+  "Luísa": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "luz": {
+   "estado": "verbete",
+   "entrada": "luz s.f."
+  },
+  "má": {
+   "estado": "verbete",
+   "entrada": "má adj. f. de mau"
+  },
+  "mágoa": {
+   "estado": "verbete",
+   "entrada": "mágoa s.f.; cf. magoa, fl. do v. magoar"
+  },
+  "mal": {
+   "estado": "verbete",
+   "entrada": "mal s.m. adv. conj."
+  },
+  "manhã": {
+   "estado": "verbete",
+   "entrada": "manhã s.f. \"a primeira parte do dia\"; cf. manha"
+  },
+  "mantém": {
+   "estado": "verbete",
+   "entrada": "mantém s.m.; cf. mantem, fl. do v. mantar"
+  },
+  "mantêm": {
+   "estado": "lema",
+   "entrada": "forma regular de “manter”, que é entrada do VOLP: manter v."
+  },
+  "Mântua": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "mão": {
+   "estado": "verbete",
+   "entrada": "mão s.f."
+  },
+  "máquina": {
+   "estado": "verbete",
+   "entrada": "máquina s.f.; cf. maquina, fl. do v. maquinar"
+  },
+  "mar": {
+   "estado": "verbete",
+   "entrada": "mar s.m."
+  },
+  "maracujá": {
+   "estado": "verbete",
+   "entrada": "maracujá s.m."
+  },
+  "Maria": {
+   "estado": "verbete",
+   "entrada": "maria s.f."
+  },
+  "mártir": {
+   "estado": "verbete",
+   "entrada": "mártir adj. s.2g."
+  },
+  "mausoléu": {
+   "estado": "verbete",
+   "entrada": "mausoléu s.m."
+  },
+  "mazinha": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "médico": {
+   "estado": "verbete",
+   "entrada": "médico adj. s.m.; cf. medico, fl. do v. medicar"
+  },
+  "Méier": {
+   "estado": "nota",
+   "entrada": "consta na Nota explicativa do VOLP (5ª ed.)"
+  },
+  "mel": {
+   "estado": "verbete",
+   "entrada": "mel s.m."
+  },
+  "melodia": {
+   "estado": "verbete",
+   "entrada": "melodia s.f. \"sequência de notas\"; cf. melódia"
+  },
+  "memória": {
+   "estado": "verbete",
+   "entrada": "memória s.f.; cf. memoria, fl. do v. memoriar"
+  },
+  "mês": {
+   "estado": "verbete",
+   "entrada": "mês s.m."
+  },
+  "mesa": {
+   "estado": "verbete",
+   "entrada": "mesa adj. s.2g."
+  },
+  "metrô": {
+   "estado": "verbete",
+   "entrada": "metrô s.m. \"redução de metropolitano\"; cf. metro"
+  },
+  "meu": {
+   "estado": "verbete",
+   "entrada": "meu pron."
+  },
+  "mim": {
+   "estado": "verbete",
+   "entrada": "mim pron."
+  },
+  "míope": {
+   "estado": "verbete",
+   "entrada": "míope adj. s.2g."
+  },
+  "miosótis": {
+   "estado": "verbete",
+   "entrada": "miosótis s.m."
+  },
+  "miúdo": {
+   "estado": "verbete",
+   "entrada": "miúdo adj. s.m."
+  },
+  "moeda": {
+   "estado": "verbete",
+   "entrada": "moeda s.f."
+  },
+  "mói": {
+   "estado": "lema",
+   "entrada": "forma regular de “moer”, que é entrada do VOLP: moer v."
+  },
+  "moinho": {
+   "estado": "verbete",
+   "entrada": "moinho s.m."
+  },
+  "mulher": {
+   "estado": "verbete",
+   "entrada": "mulher s.f."
+  },
+  "mülleriano": {
+   "estado": "verbete",
+   "entrada": "mülleriano adj."
+  },
+  "músico": {
+   "estado": "verbete",
+   "entrada": "músico adj. s.m.; cf. musico, fl. do v. musicar"
+  },
+  "nascer": {
+   "estado": "verbete",
+   "entrada": "nascer v."
+  },
+  "náusea": {
+   "estado": "verbete",
+   "entrada": "náusea s.f."
+  },
+  "nêspera": {
+   "estado": "verbete",
+   "entrada": "nêspera s.f. \"fruta\"; cf. nespera"
+  },
+  "nêutron": {
+   "estado": "verbete",
+   "entrada": "nêutron s.m.; pl. nêutrons e nêutrones"
+  },
+  "nêutrons": {
+   "estado": "flexao",
+   "entrada": "nêutron s.m.; pl. nêutrons e nêutrones"
+  },
+  "ninguém": {
+   "estado": "verbete",
+   "entrada": "ninguém pron."
+  },
+  "níveo": {
+   "estado": "verbete",
+   "entrada": "níveo adj."
+  },
+  "nó": {
+   "estado": "verbete",
+   "entrada": "nó s.m. \"entrelaçamento de dois fios\"; cf. nô"
+  },
+  "nódoa": {
+   "estado": "verbete",
+   "entrada": "nódoa s.f.; cf. nodoa, fl. do v. nodoar"
+  },
+  "nós": {
+   "estado": "verbete",
+   "entrada": "nós pron.; cf. noz"
+  },
+  "nu": {
+   "estado": "verbete",
+   "entrada": "nu adj. s.m."
+  },
+  "oásis": {
+   "estado": "verbete",
+   "entrada": "oásis s.m.2n."
+  },
+  "obtém": {
+   "estado": "lema",
+   "entrada": "forma regular de “obter”, que é entrada do VOLP: obter v."
+  },
+  "obtêm": {
+   "estado": "lema",
+   "entrada": "forma regular de “obter”, que é entrada do VOLP: obter v."
+  },
+  "olá": {
+   "estado": "verbete",
+   "entrada": "olá interj.; cf. ola"
+  },
+  "olé": {
+   "estado": "verbete",
+   "entrada": "olé s.m. interj."
+  },
+  "ônibus": {
+   "estado": "verbete",
+   "entrada": "ônibus s.m.2n."
+  },
+  "ônix": {
+   "estado": "verbete",
+   "entrada": "ônix (cs) s.m.2n. \"variedade de ágata\"; cf. onixe"
+  },
+  "ônus": {
+   "estado": "verbete",
+   "entrada": "ônus s.m.2n."
+  },
+  "órfã": {
+   "estado": "verbete",
+   "entrada": "órfã adj. s.f. de órfão"
+  },
+  "órfão": {
+   "estado": "verbete",
+   "entrada": "órfão adj. s.m.; f. órfã"
+  },
+  "órfãos": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "orfãozinho": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "órfãs": {
+   "estado": "lema",
+   "entrada": "forma regular de “órfã”, que é entrada do VOLP: órfã adj. s.f. de órfão"
+  },
+  "órgão": {
+   "estado": "verbete",
+   "entrada": "órgão s.m."
+  },
+  "órgãos": {
+   "estado": "lema",
+   "entrada": "forma regular de “órgão”, que é entrada do VOLP: órgão s.m."
+  },
+  "origem": {
+   "estado": "verbete",
+   "entrada": "origem s.f."
+  },
+  "origens": {
+   "estado": "lema",
+   "entrada": "forma regular de “origem”, que é entrada do VOLP: origem s.f."
+  },
+  "oriundo": {
+   "estado": "verbete",
+   "entrada": "oriundo adj. s.m."
+  },
+  "pá": {
+   "estado": "verbete",
+   "entrada": "pá s.f. \"instrumento para cavar\"; cf. pan"
+  },
+  "pacto": {
+   "estado": "verbete",
+   "entrada": "pacto s.m."
+  },
+  "painéis": {
+   "estado": "lema",
+   "entrada": "forma regular de “painel”, que é entrada do VOLP: painel s.m."
+  },
+  "pais": {
+   "estado": "lema",
+   "entrada": "forma regular de “pai”, que é entrada do VOLP: pai s.m. \"progenitor\"; cf. paí"
+  },
+  "país": {
+   "estado": "verbete",
+   "entrada": "país s.m."
+  },
+  "países": {
+   "estado": "flexao",
+   "entrada": "Países Baixos top. \"país da Europa\"; Reino dos Países Baixos (oficial); cf. holândes e neerlandêsTopônimo Este verbete faz parte do Vocabulário de Topônimos e Gentílicos"
+  },
+  "paletó": {
+   "estado": "verbete",
+   "entrada": "paletó s.m."
+  },
+  "pântano": {
+   "estado": "verbete",
+   "entrada": "pântano s.m."
+  },
+  "papéis": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "papel": {
+   "estado": "verbete",
+   "entrada": "papel adj. s.2g. s.m."
+  },
+  "para": {
+   "estado": "verbete",
+   "entrada": "para prep.; cf. pará s.m."
+  },
+  "parabéns": {
+   "estado": "verbete",
+   "entrada": "parabéns s.m.pl."
+  },
+  "Paraguai": {
+   "estado": "verbete",
+   "entrada": "Paraguai top. \"país da América do Sul\"; República do Paraguai (oficial); cf. paraguaiano e paraguaio"
+  },
+  "paraíso": {
+   "estado": "verbete",
+   "entrada": "paraíso s.m."
+  },
+  "paranoico": {
+   "estado": "verbete",
+   "entrada": "paranoico (ó) adj. s.m."
+  },
+  "partiu": {
+   "estado": "lema",
+   "entrada": "forma regular de “partir”, que é entrada do VOLP: partir v."
+  },
+  "passa": {
+   "estado": "verbete",
+   "entrada": "passa s.f."
+  },
+  "passou": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "pastéis": {
+   "estado": "lema",
+   "entrada": "forma regular de “pastel”, que é entrada do VOLP: pastel adj.2g.2n. s.m."
+  },
+  "pátria": {
+   "estado": "verbete",
+   "entrada": "pátria s.f."
+  },
+  "pau": {
+   "estado": "verbete",
+   "entrada": "pau adj.2g. s.m."
+  },
+  "pauis": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "paul": {
+   "estado": "verbete",
+   "entrada": "paul (a-ú) s.m.; pl. pauis"
+  },
+  "pé": {
+   "estado": "verbete",
+   "entrada": "pé s.m. \"extremidade do membro inferior\"; cf. pê"
+  },
+  "pela": {
+   "estado": "verbete",
+   "entrada": "pela contr. de per e a; cf. pela (é) e pelã"
+  },
+  "pelo": {
+   "estado": "verbete",
+   "entrada": "pelo contr. de per e o; cf. pelo (ê) s.m. e pelo (é), fl. do v. pelar"
+  },
+  "pera": {
+   "estado": "verbete",
+   "entrada": "pera (ê) s.f. \"fruta\"; cf. pera (é)"
+  },
+  "perdoo": {
+   "estado": "lema",
+   "entrada": "forma regular de “perdoar”, que é entrada do VOLP: perdoar v."
+  },
+  "pêssego": {
+   "estado": "verbete",
+   "entrada": "pêssego s.m."
+  },
+  "pessegozito": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "Piauí": {
+   "estado": "verbete",
+   "entrada": "Piauí top. \"estado do Brasil\"; cf. piauiense"
+  },
+  "piloto": {
+   "estado": "verbete",
+   "entrada": "piloto (ô) s.2g. s.m.; cf. piloto, fl. do v. pilotar"
+  },
+  "pincéis": {
+   "estado": "lema",
+   "entrada": "forma regular de “pincel”, que é entrada do VOLP: pincel s.m."
+  },
+  "plástico": {
+   "estado": "verbete",
+   "entrada": "plástico adj. s.m."
+  },
+  "plateia": {
+   "estado": "verbete",
+   "entrada": "plateia (é) s.f."
+  },
+  "pó": {
+   "estado": "verbete",
+   "entrada": "pó s.m."
+  },
+  "pô-la": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "pode": {
+   "estado": "lema",
+   "entrada": "forma regular de “poder”, que é entrada do VOLP: poder v. s.m."
+  },
+  "pôde": {
+   "estado": "lema",
+   "entrada": "forma regular de “poder”, que é entrada do VOLP: poder v. s.m."
+  },
+  "poesia": {
+   "estado": "verbete",
+   "entrada": "poesia s.f."
+  },
+  "poeta": {
+   "estado": "verbete",
+   "entrada": "poeta s.2g.; cf. poetisa"
+  },
+  "pois": {
+   "estado": "verbete",
+   "entrada": "pois adv. conj."
+  },
+  "pólen": {
+   "estado": "verbete",
+   "entrada": "pólen s.m."
+  },
+  "polícia": {
+   "estado": "verbete",
+   "entrada": "polícia s.m.f. \"leis que asseguram a ordem\"; cf. policia, fl. do v. policiar e políscia"
+  },
+  "polo": {
+   "estado": "verbete",
+   "entrada": "polo (ó) s.m. \"extremidade\", etc.; cf. polo (ô) e poló"
+  },
+  "pônei": {
+   "estado": "verbete",
+   "entrada": "pônei s.m."
+  },
+  "pontapé": {
+   "estado": "verbete",
+   "entrada": "pontapé s.m."
+  },
+  "por": {
+   "estado": "verbete",
+   "entrada": "por prep.; cf. pôr v."
+  },
+  "pôr": {
+   "estado": "verbete",
+   "entrada": "pôr v.; cf. por prep."
+  },
+  "porém": {
+   "estado": "verbete",
+   "entrada": "porém s.m. conj.; cf. porem, fl. do v. pôr"
+  },
+  "português": {
+   "estado": "verbete",
+   "entrada": "português adj. s.m."
+  },
+  "pôs": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "possuí-la": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "pouco": {
+   "estado": "verbete",
+   "entrada": "pouco adv. pron. s.m."
+  },
+  "povoo": {
+   "estado": "lema",
+   "entrada": "forma regular de “povoar”, que é entrada do VOLP: povoar v."
+  },
+  "prato": {
+   "estado": "verbete",
+   "entrada": "prato adj. s.m."
+  },
+  "prélio": {
+   "estado": "verbete",
+   "entrada": "prélio s.m."
+  },
+  "preveem": {
+   "estado": "lema",
+   "entrada": "forma regular de “prever”, que é entrada do VOLP: prever v."
+  },
+  "proteína": {
+   "estado": "verbete",
+   "entrada": "proteína s.f."
+  },
+  "próton": {
+   "estado": "verbete",
+   "entrada": "próton s.m."
+  },
+  "prótons": {
+   "estado": "lema",
+   "entrada": "forma regular de “próton”, que é entrada do VOLP: próton s.m."
+  },
+  "provém": {
+   "estado": "lema",
+   "entrada": "forma regular de “provir”, que é entrada do VOLP: provir v."
+  },
+  "provêm": {
+   "estado": "lema",
+   "entrada": "forma regular de “provir”, que é entrada do VOLP: provir v."
+  },
+  "público": {
+   "estado": "verbete",
+   "entrada": "público adj. s.m.; cf. publico, fl. do v. publicar"
+  },
+  "purê": {
+   "estado": "verbete",
+   "entrada": "purê s.m."
+  },
+  "quartéis": {
+   "estado": "lema",
+   "entrada": "forma regular de “quartel”, que é entrada do VOLP: quartel s.m."
+  },
+  "quem": {
+   "estado": "verbete",
+   "entrada": "quem pron."
+  },
+  "quórum": {
+   "estado": "verbete",
+   "entrada": "quórum s.m."
+  },
+  "rádom": {
+   "estado": "verbete",
+   "entrada": "rádom s.m."
+  },
+  "rainha": {
+   "estado": "verbete",
+   "entrada": "rainha s.f. de rei"
+  },
+  "raiz": {
+   "estado": "verbete",
+   "entrada": "raiz s.f."
+  },
+  "raízes": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "Raul": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "ré": {
+   "estado": "verbete",
+   "entrada": "ré s.m.f. \"acusada\", \"nota musical\" etc.; s.f. de réu; cf. rê"
+  },
+  "real": {
+   "estado": "verbete",
+   "entrada": "real adj.2g. s.m."
+  },
+  "recaída": {
+   "estado": "verbete",
+   "entrada": "recaída s.f."
+  },
+  "refém": {
+   "estado": "verbete",
+   "entrada": "refém s.m."
+  },
+  "reféns": {
+   "estado": "lema",
+   "entrada": "forma regular de “refém”, que é entrada do VOLP: refém s.m."
+  },
+  "rei": {
+   "estado": "verbete",
+   "entrada": "rei s.m.; f. rainha"
+  },
+  "reis": {
+   "estado": "lema",
+   "entrada": "forma regular de “rei”, que é entrada do VOLP: rei s.m.; f. rainha"
+  },
+  "réis": {
+   "estado": "verbete",
+   "entrada": "réis s.m.pl."
+  },
+  "releem": {
+   "estado": "lema",
+   "entrada": "forma regular de “reler”, que é entrada do VOLP: reler v."
+  },
+  "repô-la": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "repórter": {
+   "estado": "verbete",
+   "entrada": "repórter s.2g."
+  },
+  "réptil": {
+   "estado": "verbete",
+   "entrada": "réptil adj.2g. s.m.; pl. répteis"
+  },
+  "retém": {
+   "estado": "verbete",
+   "entrada": "retém adj. s.2g. s.m."
+  },
+  "réu": {
+   "estado": "verbete",
+   "entrada": "réu adj. s.m.; f. ré"
+  },
+  "reveem": {
+   "estado": "lema",
+   "entrada": "forma regular de “rever”, que é entrada do VOLP: rever v."
+  },
+  "revólver": {
+   "estado": "verbete",
+   "entrada": "revólver s.m. \"arma\"; cf. revolver"
+  },
+  "ritmo": {
+   "estado": "verbete",
+   "entrada": "ritmo s.m."
+  },
+  "robô": {
+   "estado": "verbete",
+   "entrada": "robô s.m."
+  },
+  "romanticamente": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "rouxinóis": {
+   "estado": "lema",
+   "entrada": "forma regular de “rouxinol”, que é entrada do VOLP: rouxinol s.m."
+  },
+  "ruim": {
+   "estado": "verbete",
+   "entrada": "ruim adj.2g. s.m."
+  },
+  "ruína": {
+   "estado": "verbete",
+   "entrada": "ruína s.f."
+  },
+  "ruins": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "rústico": {
+   "estado": "verbete",
+   "entrada": "rústico adj. s.m.; cf. rustico, fl. do v. rusticar"
+  },
+  "sábado": {
+   "estado": "verbete",
+   "entrada": "sábado s.m."
+  },
+  "sabão": {
+   "estado": "verbete",
+   "entrada": "sabão s.m."
+  },
+  "sabia": {
+   "estado": "flexao",
+   "entrada": "sabiá s.2g. cf. sábia s.f. e sabia, fl. do v. saber"
+  },
+  "sabiá": {
+   "estado": "verbete",
+   "entrada": "sabiá s.2g. cf. sábia s.f. e sabia, fl. do v. saber"
+  },
+  "sábia": {
+   "estado": "verbete",
+   "entrada": "sábia s.f. \"planta\"; cf. sabiá e sabia, fl. do v. saber"
+  },
+  "saguão": {
+   "estado": "verbete",
+   "entrada": "saguão s.m."
+  },
+  "saí": {
+   "estado": "verbete",
+   "entrada": "saí s.m.f.; cf. sai, fl. do v. sair"
+  },
+  "saia": {
+   "estado": "verbete",
+   "entrada": "saia s.f.; cf. saía, fl. do v. sair"
+  },
+  "saía": {
+   "estado": "flexao",
+   "entrada": "saia s.f.; cf. saía, fl. do v. sair"
+  },
+  "saída": {
+   "estado": "verbete",
+   "entrada": "saída s.f."
+  },
+  "sair": {
+   "estado": "verbete",
+   "entrada": "sair v."
+  },
+  "saiu": {
+   "estado": "lema",
+   "entrada": "forma regular de “sair”, que é entrada do VOLP: sair v."
+  },
+  "sanduíche": {
+   "estado": "verbete",
+   "entrada": "sanduíche s.m."
+  },
+  "saudade": {
+   "estado": "verbete",
+   "entrada": "saudade s.f."
+  },
+  "saúde": {
+   "estado": "verbete",
+   "entrada": "saúde s.f. interj."
+  },
+  "secretária": {
+   "estado": "verbete",
+   "entrada": "secretária s.f. \"mesa de escrever\"; cf. secretaria, s.f. e fl. do v. secretariar"
+  },
+  "sem": {
+   "estado": "verbete",
+   "entrada": "sem prep.; cf. cem"
+  },
+  "série": {
+   "estado": "verbete",
+   "entrada": "série s.f.; cf. serie, fl. do v. seriar"
+  },
+  "seu": {
+   "estado": "verbete",
+   "entrada": "seu s.m. pron."
+  },
+  "só": {
+   "estado": "verbete",
+   "entrada": "só adj.2g. s.m. adv."
+  },
+  "sobrevém": {
+   "estado": "lema",
+   "entrada": "forma regular de “sobrevir”, que é entrada do VOLP: sobrevir v."
+  },
+  "sobrevêm": {
+   "estado": "lema",
+   "entrada": "forma regular de “sobrevir”, que é entrada do VOLP: sobrevir v."
+  },
+  "sofá": {
+   "estado": "verbete",
+   "entrada": "sofá s.m."
+  },
+  "sôfrego": {
+   "estado": "verbete",
+   "entrada": "sôfrego adj."
+  },
+  "sóis": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "sol": {
+   "estado": "verbete",
+   "entrada": "sol s.m."
+  },
+  "somente": {
+   "estado": "verbete",
+   "entrada": "somente adv."
+  },
+  "sonâmbulo": {
+   "estado": "verbete",
+   "entrada": "sonâmbulo adj. s.m.; cf. sonambulo, fl. do v. sonambular"
+  },
+  "sós": {
+   "estado": "lema",
+   "entrada": "forma regular de “só”, que é entrada do VOLP: só adj.2g. s.m. adv."
+  },
+  "sótão": {
+   "estado": "verbete",
+   "entrada": "sótão s.m.; pl. sótãos"
+  },
+  "sótãos": {
+   "estado": "flexao",
+   "entrada": "sótão s.m.; pl. sótãos"
+  },
+  "sul": {
+   "estado": "verbete",
+   "entrada": "sul adj.2g. s.m."
+  },
+  "também": {
+   "estado": "verbete",
+   "entrada": "também adv. conj."
+  },
+  "táxi": {
+   "estado": "verbete",
+   "entrada": "táxi (cs) s.m. \"automóvel\"; cf. taxi s.m.f., taxe (cs) s.f. e taxe, fl. do v. taxar"
+  },
+  "teatro": {
+   "estado": "verbete",
+   "entrada": "teatro s.m."
+  },
+  "teiú": {
+   "estado": "verbete",
+   "entrada": "teiú s.m."
+  },
+  "teiús": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "tem": {
+   "estado": "lema",
+   "entrada": "forma regular de “ter”, que é entrada do VOLP: ter v."
+  },
+  "têm": {
+   "estado": "lema",
+   "entrada": "forma regular de “ter”, que é entrada do VOLP: ter v."
+  },
+  "tênis": {
+   "estado": "verbete",
+   "entrada": "tênis s.m.2n."
+  },
+  "tens": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "tênue": {
+   "estado": "verbete",
+   "entrada": "tênue adj.2g."
+  },
+  "tétrico": {
+   "estado": "verbete",
+   "entrada": "tétrico adj."
+  },
+  "tínhamos": {
+   "estado": "lema",
+   "entrada": "forma regular de “ter”, que é entrada do VOLP: ter v."
+  },
+  "tônus": {
+   "estado": "verbete",
+   "entrada": "tônus s.m.2n."
+  },
+  "tórax": {
+   "estado": "verbete",
+   "entrada": "tórax (cs) s.m.2n."
+  },
+  "tranquilidade": {
+   "estado": "verbete",
+   "entrada": "tranquilidade (ü) s.f."
+  },
+  "tranquilo": {
+   "estado": "verbete",
+   "entrada": "tranquilo (ü) adj."
+  },
+  "três": {
+   "estado": "verbete",
+   "entrada": "três num."
+  },
+  "triunfo": {
+   "estado": "verbete",
+   "entrada": "triunfo s.m."
+  },
+  "troféu": {
+   "estado": "verbete",
+   "entrada": "troféu s.m."
+  },
+  "troféus": {
+   "estado": "lema",
+   "entrada": "forma regular de “troféu”, que é entrada do VOLP: troféu s.m."
+  },
+  "trôpego": {
+   "estado": "verbete",
+   "entrada": "trôpego adj.; cf. tropego, fl. do v. tropegar"
+  },
+  "tu": {
+   "estado": "verbete",
+   "entrada": "tu pron. adj. s.m."
+  },
+  "último": {
+   "estado": "verbete",
+   "entrada": "último adj. s.m.; cf. ultimo, fl. do v. ultimar"
+  },
+  "unicamente": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "urubu": {
+   "estado": "verbete",
+   "entrada": "urubu adj. s.2g. s.m."
+  },
+  "Uruguai": {
+   "estado": "verbete",
+   "entrada": "Uruguai top. \"país da América do Sul\"; República Oriental do Uruguai (oficial); cf. uruguaio"
+  },
+  "úteis": {
+   "estado": "lema",
+   "entrada": "forma regular de “útil”, que é entrada do VOLP: útil adj.2g. s.m."
+  },
+  "útil": {
+   "estado": "verbete",
+   "entrada": "útil adj.2g. s.m."
+  },
+  "vácuo": {
+   "estado": "verbete",
+   "entrada": "vácuo adj. s.m."
+  },
+  "vê": {
+   "estado": "verbete",
+   "entrada": "vê s.m."
+  },
+  "vê-la": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "veem": {
+   "estado": "lema",
+   "entrada": "forma regular de “ver”, que é entrada do VOLP: ver v. s.m."
+  },
+  "vejo": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "velho": {
+   "estado": "verbete",
+   "entrada": "velho adj. s.m."
+  },
+  "vem": {
+   "estado": "lema",
+   "entrada": "forma regular de “vir”, que é entrada do VOLP: vir v."
+  },
+  "vêm": {
+   "estado": "lema",
+   "entrada": "forma regular de “vir”, que é entrada do VOLP: vir v."
+  },
+  "vens": {
+   "estado": "lema",
+   "entrada": "forma regular de “vir”, que é entrada do VOLP: vir v."
+  },
+  "Vênus": {
+   "estado": "verbete",
+   "entrada": "vênus s.f."
+  },
+  "véu": {
+   "estado": "verbete",
+   "entrada": "véu s.m."
+  },
+  "véus": {
+   "estado": "lema",
+   "entrada": "forma regular de “véu”, que é entrada do VOLP: véu s.m."
+  },
+  "vintém": {
+   "estado": "verbete",
+   "entrada": "vintém s.m."
+  },
+  "vintenzito": {
+   "estado": "acordo",
+   "entrada": "consta no texto do Acordo Ortográfico (Anexo I)"
+  },
+  "vírus": {
+   "estado": "verbete",
+   "entrada": "vírus s.m.2n."
+  },
+  "viúva": {
+   "estado": "verbete",
+   "entrada": "viúva s.f."
+  },
+  "você": {
+   "estado": "verbete",
+   "entrada": "você pron."
+  },
+  "volátil": {
+   "estado": "verbete",
+   "entrada": "volátil adj.2g. s.m."
+  },
+  "voo": {
+   "estado": "verbete",
+   "entrada": "voo (ô) s.m."
+  },
+  "voos": {
+   "estado": "lema",
+   "entrada": "forma regular de “voo”, que é entrada do VOLP: voo (ô) s.m."
+  },
+  "zângão": {
+   "estado": "verbete",
+   "entrada": "zângão s.m. \"macho da abelha\"; cf. zangam, fl. do v. zangar; pl. zângãos"
+  }
+ },
+ "incorretas": {
+  "onibus": {
+   "estado": "nao-registrada"
+  },
+  "maquina": {
+   "estado": "presente-no-volp",
+   "entrada": "máquina s.f.; cf. maquina, fl. do v. maquinar"
+  },
+  "publico": {
+   "estado": "presente-no-volp",
+   "entrada": "público adj. s.m.; cf. publico, fl. do v. publicar"
+  },
+  "ultimo": {
+   "estado": "presente-no-volp",
+   "entrada": "último adj. s.m.; cf. ultimo, fl. do v. ultimar"
+  },
+  "exercito": {
+   "estado": "presente-no-volp",
+   "entrada": "exército (z) s.m.; cf. exercito, fl. do v. exercitar"
+  },
+  "orgao": {
+   "estado": "nao-registrada"
+  },
+  "bencao": {
+   "estado": "nao-registrada"
+  },
+  "carater": {
+   "estado": "nao-registrada"
+  },
+  "tambem": {
+   "estado": "nao-registrada"
+  },
+  "alguem": {
+   "estado": "nao-registrada"
+  },
+  "porem": {
+   "estado": "presente-no-volp",
+   "entrada": "porém s.m. conj.; cf. porem, fl. do v. pôr"
+  },
+  "saude": {
+   "estado": "nao-registrada"
+  },
+  "saida": {
+   "estado": "nao-registrada"
+  },
+  "bau": {
+   "estado": "presente-no-volp",
+   "entrada": "bau s.m. \"estrada\"; cf. baú"
+  },
+  "ruina": {
+   "estado": "nao-registrada"
+  },
+  "heroina": {
+   "estado": "nao-registrada"
+  },
+  "cafeina": {
+   "estado": "nao-registrada"
+  },
+  "egoismo": {
+   "estado": "nao-registrada"
+  },
+  "sanduiche": {
+   "estado": "nao-registrada"
+  },
+  "proteina": {
+   "estado": "nao-registrada"
+  },
+  "idéia": {
+   "estado": "nao-registrada"
+  },
+  "heróico": {
+   "estado": "nao-registrada"
+  },
+  "jibóia": {
+   "estado": "nao-registrada"
+  },
+  "vôo": {
+   "estado": "nao-registrada"
+  },
+  "enjôo": {
+   "estado": "nao-registrada"
+  },
+  "crêem": {
+   "estado": "nao-registrada"
+  },
+  "lêem": {
+   "estado": "nao-registrada"
+  },
+  "vêem": {
+   "estado": "nao-registrada"
+  },
+  "pêlo": {
+   "estado": "nao-registrada"
+  },
+  "tranqüilo": {
+   "estado": "nao-registrada"
+  },
+  "freqüente": {
+   "estado": "nao-registrada"
+  },
+  "gratuíto": {
+   "estado": "nao-registrada"
+  },
+  "juíz": {
+   "estado": "nao-registrada"
+  },
+  "raíz": {
+   "estado": "nao-registrada"
+  },
+  "ruím": {
+   "estado": "nao-registrada"
+  },
+  "saíu": {
+   "estado": "nao-registrada"
+  },
+  "construíu": {
+   "estado": "nao-registrada"
+  },
+  "ítem": {
+   "estado": "nao-registrada"
+  },
+  "ítens": {
+   "estado": "nao-registrada"
+  },
+  "jóvem": {
+   "estado": "nao-registrada"
+  },
+  "orígem": {
+   "estado": "nao-registrada"
+  },
+  "imágem": {
+   "estado": "nao-registrada"
+  }
+ }
+}
