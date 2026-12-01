@@ -14,8 +14,11 @@ Dados e Firestore: [`docs/SINCRONIZACAO.md`](../../../docs/SINCRONIZACAO.md) e [
   Arquivo fora do escopo = remover do PR ou justificar ao usuário.
 - Compartilhados (`version.json`, `CHANGELOG.md`, `data/programa/aulas/index.json`, `tests/e2e/run-suites.js`) alterados uma vez, de forma coerente.
 
-## 2. Revisão dos testes da unidade (criados pelo conteúdo)
-- Leia `tests/unit/aula-<unidade>.test.js` e `tests/e2e/aula-<unidade>.js`: cada verificação testa algo real, sem asserção que sempre passa
+## 2. Testes da unidade: revisão dos unitários (criados pelo conteúdo) e E2E (criados aqui)
+- Revise `tests/unit/aula-<unidade>.test.js`, criado pelo conteúdo.
+- Crie ou mantenha `tests/e2e/aula-<unidade>.js` (responsabilidade desta Skill): acesso pelo Programa, leitura de **todas** as aulas, progresso
+  (registro na lista do Programa, sem alterar o item oficial), exercícios, e desktop (1280 px) e iPhone (390 e 320 px); inclua a suíte em `run-suites.js`.
+- Em ambos: cada verificação testa algo real, sem asserção que sempre passa
   (política contra falso positivo em `docs/TESTES.md`), sem posição de gabarito fixa, sem esperas frágeis.
 - Teste de layout precisa abrir a tela **visível** (elemento oculto mede 0 e passa em falso).
 - Exigências devem respeitar a estrutura real da aula (ex.: página de exercícios sem sumário) **sem** reduzir a cobertura.

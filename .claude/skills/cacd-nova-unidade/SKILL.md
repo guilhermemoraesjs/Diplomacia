@@ -1,6 +1,6 @@
 ---
 name: cacd-nova-unidade
-description: Roteiro para planejar e produzir uma unidade didática nova da Chancelaria (aulas, exemplos, exercícios em níveis até o CACD, gabaritos comentados, testes da unidade e registro de fontes), no padrão aprovado na unidade-piloto "Acentuação gráfica". Use ao iniciar ou ampliar qualquer unidade do Programa do CACD.
+description: Roteiro para planejar e produzir uma unidade didática nova da Chancelaria (aulas, exemplos, exercícios em níveis até o CACD, gabaritos comentados, testes unitários da unidade e registro de fontes), no padrão aprovado na unidade-piloto "Acentuação gráfica". Use ao iniciar ou ampliar qualquer unidade do Programa do CACD.
 ---
 
 # Nova unidade didática do CACD
@@ -38,20 +38,20 @@ Papel: produção didática (futuro agente `cacd-conteudo`; até lá, a sessão 
 - **Equilíbrio:** distribua as letras corretas e a proporção certo/errado (sem padrão previsível); embaralhe as alternativas.
 - Respostas dos exercícios não geram progresso; só a conclusão das aulas grava (ver `docs/AULAS.md`).
 
-## Fase D — Testes da unidade (criados aqui; validados pela integração)
+## Fase D — Testes unitários da unidade (criados aqui; revisados e validados pela integração)
 - `tests/unit/aula-<unidade>.test.js`: vínculo literal com o edital (e hash de `cacd-2026.json`), estrutura das aulas, blocos válidos,
   exercícios (gabarito comentado, origem autoral, equilíbrio), fontes com URL/identificação, pendências registradas.
-- `tests/e2e/aula-<unidade>.js`: acesso pelo Programa, leitura de **todas** as aulas, progresso (registro na lista do Programa, sem alterar o item
-  oficial), exercícios, e desktop (1280 px) e iPhone (390 e 320 px) sem rolagem horizontal. Teste de layout deve abrir a tela **visível**.
 - Verificadores específicos do tema (como o motor de regras e o VOLP da acentuação) vão em `scripts/aulas/`, com evidência gravada na unidade.
-- A execução e a validação final dos testes são da Skill `chancelaria-integracao` (futuro agente `chancelaria-engenharia`).
+- **Testes E2E não são criados aqui:** a criação e a manutenção de `tests/e2e/` (inclusive `aula-<unidade>.js`) são da Skill
+  `chancelaria-integracao` (futuro agente `chancelaria-engenharia`), que também revisa os testes unitários, executa a suíte completa e valida a integração.
+  No relatório, indique o que o E2E da unidade precisa cobrir (acesso, leitura das aulas, progresso, exercícios, desktop e iPhone).
 
 ## Fase E — Registro e revisão inicial
 - Em `unidade.json`: fontes consultadas, indicadas e não consultadas, divergências, **limitações** e **pendências** (o que não pôde ser confirmado).
 - **Revisão inicial do autor:** releia contra o checklist de `cacd-revisao-pedagogica` e corrija o que achar. Ela **não substitui** a revisão
   pedagógica final, que é independente.
-- Entregue um relatório: arquivos criados, decisões de recorte, fontes, pendências, testes criados e o que precisa de validação técnica.
+- Entregue um relatório: arquivos criados, decisões de recorte, fontes, pendências, testes unitários criados e o que precisa de validação técnica.
 
 ## Limites
 Sem autorização expressa: não altere `cacd-2026.json`, `js/`, `css/` ou outros módulos, não faça merge e não publique (ver `CLAUDE.md`).
-Arquivos compartilhados (`data/programa/aulas/index.json`, `version.json`, `CHANGELOG.md`, `run-suites.js`) ficam com a integração.
+Arquivos compartilhados (`data/programa/aulas/index.json`, `version.json`, `CHANGELOG.md`, `run-suites.js`), `tests/e2e/` e `docs/AULAS.md` ficam com a integração.

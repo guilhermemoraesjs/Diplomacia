@@ -59,17 +59,17 @@ As Skills apontam para os documentos de `docs/`; não repita o conteúdo deles n
 - A **sessão principal** é a coordenadora: divide a tarefa, aciona as Skills (e, quando existirem, os agentes), consolida as entregas e é o
   único ponto de contato com o usuário. Não há agente coordenador separado.
 - Futuro agente **`cacd-conteudo`**: produção didática (`cacd-nova-unidade`, `cacd-fontes-oficiais`). Faz **só a revisão inicial** do próprio
-  trabalho e **pode criar os testes específicos da unidade**.
-- Futuro agente **`chancelaria-engenharia`**: parte técnica e integração (`chancelaria-integracao`). **Revisa, executa e valida** os testes criados
-  pelo `cacd-conteudo` antes da integração.
+  trabalho e **pode criar os testes unitários específicos da unidade** (`tests/unit/aula-<unidade>.test.js`).
+- Futuro agente **`chancelaria-engenharia`**: parte técnica e integração (`chancelaria-integracao`). **Revisa, executa e valida** os testes unitários
+  criados pelo `cacd-conteudo`, cria e mantém os testes E2E (inclusive os da unidade) e executa a suíte completa antes da integração.
 - A **revisão pedagógica final** (`cacd-revisao-pedagogica`) é uma etapa independente, nunca feita por quem redigiu a unidade.
 - Enquanto os agentes não existirem, a sessão principal executa os papéis, mantendo as mesmas etapas e a mesma separação entre redação e revisão.
 
 ### Responsáveis por diretório
 | Caminho | Responsável |
 |---|---|
-| `data/programa/aulas/<unidade>/`, `scripts/aulas/` (da unidade), `tests/unit/aula-<unidade>.test.js`, `tests/e2e/aula-<unidade>.js`, `docs/AULAS.md` | conteúdo |
-| `js/`, `css/`, `index.html`, `sw.js`, `manifest.webmanifest`, demais `tests/` e `scripts/`, docs técnicos | engenharia |
+| `data/programa/aulas/<unidade>/`, `scripts/aulas/` específicos da unidade, `tests/unit/aula-<unidade>.test.js` | conteúdo |
+| `js/`, `css/`, `index.html`, `sw.js`, `manifest.webmanifest`, `tests/e2e/` (inclusive `aula-<unidade>.js`), demais `tests/` e `scripts/`, integração, documentação técnica (inclusive `docs/AULAS.md`, salvo autorização específica em outra tarefa) | engenharia |
 | **Compartilhados:** `version.json`, `js/version.js`, `CHANGELOG.md`, `data/programa/aulas/index.json`, `tests/e2e/run-suites.js` | engenharia (uma alteração por PR) |
 | **Sensíveis:** `data/programa/cacd-2026.json`, `data/programa/fonte/`, `infra/`, `vercel.json`, `.github/`, `CLAUDE.md`, `.claude/` | coordenação, só com autorização do usuário |
 
