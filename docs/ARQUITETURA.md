@@ -41,6 +41,7 @@ destrutiva): um documento por chave (`chancelaria_users/{uid}/dados/{chave}`) co
 | Chave | Conteúdo | Novidade v1.0.0 |
 |---|---|---|
 | `diplo_materias`, `diplo_revisao`, `diplo_notas`, `diplo_paises`, `paises_favoritos`, `simulados_progresso`, `dashboard_*`, `nav_order`, `chancelaria_theme`, `biblio_*`, `flash_*` | como antes | — |
+| `programa_progresso` | progresso do **Programa oficial do CACD**: lista `[{id, st, atualizadoEm}]` (st 0–3) + `{id:'_idioma', v:'esp'\|'fra'}`; mesclada por `id` entre aparelhos | v1.6.0 (chave nova) |
 | `diplo_cronograma` | itens (formato original mantido: `data` = `dd/mm/aaaa`, `feito`) | + `assunto`, `prioridade`, `duracaoMin`, `sessoes[]`, `concluidoEm`, `reagend`, `historico[]` |
 | `diplo_questoes` | questões | + enunciado, assunto, banca, ano, alternativas, gabarito, comentário, tags, obs, revisar |
 | `diplo_discursivas` | propostas | + `tipo`, `limiteLinhas`, `producoes[]` (versões, avaliação) |

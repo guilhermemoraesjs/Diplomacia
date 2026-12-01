@@ -1,10 +1,8 @@
 {
-  "version": "1.5.0",
-  "build": 7,
-  "date": "2026-11-20",
+  "version": "1.6.0",
+  "build": 8,
+  "date": "2026-12-01",
   "notes": [
-    "Barra inferior do celular: Simulados e Flashcards entram no lugar de Questões (que passa para \"Mais\").",
-    "Simulados, modo Estudo: resultado claro de acerto/erro — painel \"Você acertou\"/\"Você errou\" com sua resposta e o gabarito, marcadores \"Sua resposta\" e \"Gabarito\" nas alternativas, placar da sessão e grade de itens verde/vermelha. A resposta fica travada depois do feedback (use \"Refazer este item\").",
-    "Atualização como no Minha-Leitura: aviso no topo \"Nova versão disponível (vX) · Atualizar agora\" que fica até atualizar, e linha \"Versão do app vX · Verificar atualização\" na Central. Toda mudança no app exige uma versão nova (verificação no CI)."
+    "Programa do CACD: estrutura oficial do conteúdo programático (Edital nº 1/2026, Anexo III) em Diplomacia → Programa CACD. 8 disciplinas + idioma adicional (Espanhol ou Francês), com eixos, assuntos, subassuntos e tópicos na numeração do edital, incidência por fase e progresso por item (não iniciado, estudando, estudado, revisado)."
   ]
 }

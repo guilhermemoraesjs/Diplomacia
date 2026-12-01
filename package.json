@@ -11,6 +11,8 @@
     "test:update": "firebase emulators:exec --config infra/firebase.json --only auth,firestore --project estudamais-e8a60 \"node tests/e2e/run-suites.js atualizacao\"",
     "test:sync": "firebase emulators:exec --config infra/firebase.json --only auth,firestore --project estudamais-e8a60 \"node tests/e2e/run-suites.js sync-emulador\"",
     "test:all": "npm test && npm run test:e2e",
+    "programa:gerar": "node scripts/gerar-programa.js",
+    "programa:check": "node scripts/gerar-programa.js --check",
     "version:sync": "node scripts/sync-version.js",
     "version:check": "node scripts/sync-version.js --check",
     "release:patch": "node scripts/sync-version.js --bump patch",

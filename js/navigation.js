@@ -14,6 +14,7 @@ const NAV_GRUPOS = [
 const NAV_ITEMS = [
   { id: 'inicio', icone: 'home', label: 'Central de Estudos', curto: 'Central', grupo: 'estudo', atalho: 'i' },
   { id: 'cronograma', icone: 'calendar', label: 'Cronograma', curto: 'Cronograma', grupo: 'estudo', atalho: 'c' },
+  { id: 'programa', icone: 'target', label: 'Programa do CACD', curto: 'Programa', grupo: 'estudo', atalho: 'e' },
   { id: 'materias', icone: 'book-open', label: 'Matérias e edital', curto: 'Matérias', grupo: 'estudo', atalho: 'm' },
   { id: 'revisao', icone: 'repeat', label: 'Revisão espaçada', curto: 'Revisão', grupo: 'estudo', atalho: 'r' },
   { id: 'questoes', icone: 'help-circle', label: 'Banco de questões', curto: 'Questões', grupo: 'pratica', atalho: 'q' },
@@ -35,6 +36,7 @@ const NAV_BOTTOM = ['inicio', 'cronograma', 'simulados', 'flashcards', 'revisao'
 /* Rotas que reaproveitam uma view + subview já existente */
 const NAV_ROTAS_REUTILIZADAS = {
   questoes: { tab: 'diplomacia', sub: 'questoes' },
+  programa: { tab: 'diplomacia', sub: 'programa' },
   materias: { tab: 'diplomacia', sub: 'materias' },
   notas: { tab: 'diplomacia', sub: 'notas' },
   cronograma: { tab: 'diplomacia', sub: 'cronograma' },
@@ -132,6 +134,7 @@ const NAV_AO_ABRIR_SUB = {
   cronograma: () => typeof renderCronograma === 'function' && renderCronograma(),
   discursiva: () => typeof renderDiscursivas === 'function' && renderDiscursivas(),
   atualidades: () => typeof renderAtualidades === 'function' && renderAtualidades(),
+  programa: () => typeof renderPrograma === 'function' && renderPrograma(),
   materias: () => typeof renderMaterias === 'function' && renderMaterias(),
   notas: () => typeof renderNotas === 'function' && renderNotas()
 };

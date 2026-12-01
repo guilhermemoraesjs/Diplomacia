@@ -20,9 +20,9 @@
 <script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-firestore-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-auth-compat.js"></script>
-<link rel="stylesheet" href="css/style.css?v=7">
-<link rel="stylesheet" href="css/modern.css?v=7">
-<link rel="stylesheet" href="css/modulos.css?v=7">
+<link rel="stylesheet" href="css/style.css?v=8">
+<link rel="stylesheet" href="css/modern.css?v=8">
+<link rel="stylesheet" href="css/modulos.css?v=8">
 </head>
 <body data-theme="dark" data-active-tab="inicio">
 
@@ -83,12 +83,17 @@
   <section class="view" id="view-diplomacia">
     <h3 class="section-title">Diplomacia — CACD</h3>
     <div class="subtabs">
+      <button class="subtab-btn" data-sub="programa" onclick="goSub('programa'); renderPrograma()">Programa CACD</button>
       <button class="subtab-btn active" data-sub="materias" onclick="goSub('materias')">Matérias</button>
       <button class="subtab-btn" data-sub="cronograma" onclick="goSub('cronograma')">Cronograma</button>
       <button class="subtab-btn" data-sub="questoes" onclick="goSub('questoes')">Questões</button>
       <button class="subtab-btn" data-sub="discursiva" onclick="goSub('discursiva')">Discursiva</button>
       <button class="subtab-btn" data-sub="atualidades" onclick="goSub('atualidades')">Atualidades</button>
       <button class="subtab-btn" data-sub="notas" onclick="goSub('notas')">Anotações</button>
+    </div>
+
+    <div class="subview" id="sub-programa">
+      <div id="programaRoot"></div>
     </div>
 
     <div class="subview active" id="sub-materias">
@@ -846,48 +851,49 @@
      carregados (variáveis e funções globais compartilhadas). app.js é
      sempre o último, pois orquestra a renderização inicial de tudo.
      ========================================================================== -->
-<script src="js/version.js?v=7"></script>
-<script src="js/config.js?v=7"></script>
-<script src="js/utils.js?v=7"></script>
-<script src="js/icons.js?v=7"></script>
-<script src="js/backup.js?v=7"></script>
-<script src="js/migrations.js?v=7"></script>
-<script src="js/sync.js?v=7"></script>
-<script src="js/migracao.js?v=7"></script>
-<script src="js/theme-auth.js?v=7"></script>
-<script src="js/navigation.js?v=7"></script>
-<script src="js/srs-core.js?v=7"></script>
-<script src="js/materias.js?v=7"></script>
-<script src="js/estudo-log.js?v=7"></script>
-<script src="js/cronograma.js?v=7"></script>
-<script src="js/revisao.js?v=7"></script>
-<script src="js/questoes.js?v=7"></script>
-<script src="js/discursiva.js?v=7"></script>
-<script src="js/atualidades.js?v=7"></script>
-<script src="js/conhecimento.js?v=7"></script>
-<script src="js/notas.js?v=7"></script>
+<script src="js/version.js?v=8"></script>
+<script src="js/config.js?v=8"></script>
+<script src="js/utils.js?v=8"></script>
+<script src="js/icons.js?v=8"></script>
+<script src="js/backup.js?v=8"></script>
+<script src="js/migrations.js?v=8"></script>
+<script src="js/sync.js?v=8"></script>
+<script src="js/migracao.js?v=8"></script>
+<script src="js/theme-auth.js?v=8"></script>
+<script src="js/navigation.js?v=8"></script>
+<script src="js/srs-core.js?v=8"></script>
+<script src="js/materias.js?v=8"></script>
+<script src="js/programa.js?v=8"></script>
+<script src="js/estudo-log.js?v=8"></script>
+<script src="js/cronograma.js?v=8"></script>
+<script src="js/revisao.js?v=8"></script>
+<script src="js/questoes.js?v=8"></script>
+<script src="js/discursiva.js?v=8"></script>
+<script src="js/atualidades.js?v=8"></script>
+<script src="js/conhecimento.js?v=8"></script>
+<script src="js/notas.js?v=8"></script>
 <script src="vendor/d3.min.js"></script>
 <script src="vendor/topojson-client.min.js"></script>
-<script src="js/paises.js?v=7"></script>
-<script src="js/dashboard.js?v=7"></script>
-<script src="js/simulados.js?v=7"></script>
-<script src="js/biblioteca-pastas.js?v=7"></script>
-<script src="js/biblioteca-documentos.js?v=7"></script>
-<script src="js/biblioteca-editor.js?v=7"></script>
-<script src="js/biblioteca-revisao.js?v=7"></script>
-<script src="js/biblioteca-busca.js?v=7"></script>
-<script src="js/biblioteca-extras.js?v=7"></script>
-<script src="js/flashcards-data.js?v=7"></script>
-<script src="js/flashcards-srs.js?v=7"></script>
-<script src="js/flashcards-stats.js?v=7"></script>
-<script src="js/flashcards-review.js?v=7"></script>
-<script src="js/flashcards-ui.js?v=7"></script>
-<script src="js/flashcards-integracao.js?v=7"></script>
-<script src="js/revisao-hub.js?v=7"></script>
-<script src="js/central.js?v=7"></script>
-<script src="js/stats.js?v=7"></script>
-<script src="js/configuracoes.js?v=7"></script>
-<script src="js/app.js?v=7"></script>
-<script src="js/updater.js?v=7"></script>
+<script src="js/paises.js?v=8"></script>
+<script src="js/dashboard.js?v=8"></script>
+<script src="js/simulados.js?v=8"></script>
+<script src="js/biblioteca-pastas.js?v=8"></script>
+<script src="js/biblioteca-documentos.js?v=8"></script>
+<script src="js/biblioteca-editor.js?v=8"></script>
+<script src="js/biblioteca-revisao.js?v=8"></script>
+<script src="js/biblioteca-busca.js?v=8"></script>
+<script src="js/biblioteca-extras.js?v=8"></script>
+<script src="js/flashcards-data.js?v=8"></script>
+<script src="js/flashcards-srs.js?v=8"></script>
+<script src="js/flashcards-stats.js?v=8"></script>
+<script src="js/flashcards-review.js?v=8"></script>
+<script src="js/flashcards-ui.js?v=8"></script>
+<script src="js/flashcards-integracao.js?v=8"></script>
+<script src="js/revisao-hub.js?v=8"></script>
+<script src="js/central.js?v=8"></script>
+<script src="js/stats.js?v=8"></script>
+<script src="js/configuracoes.js?v=8"></script>
+<script src="js/app.js?v=8"></script>
+<script src="js/updater.js?v=8"></script>
 </body>
 </html>
