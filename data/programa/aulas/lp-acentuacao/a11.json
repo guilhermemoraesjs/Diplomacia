@@ -106,7 +106,7 @@
      "t": "lista",
      "ord": true,
      "itens": [
-      "**pôr** (verbo) × **por** (preposição). Só o infinitivo *pôr* leva circunflexo (Base VIII, 3º).",
+      "**pôr** (verbo) × **por** (preposição). Só o infinitivo *pôr* tem acento **diferencial** (circunflexo; Base VIII, 3º).",
       "**pôde** (pretérito) × **pode** (presente) (Base IX, 6º, a).",
       "**têm / vêm** e os compostos **contêm, mantêm, detêm, obtêm, convêm, advêm, intervêm, provêm…** (plural, com circunflexo); no singular, **contém, mantém…** com agudo (Base IX, 5º, c; VIII, 1º, c).",
       "**Facultativos:** **fôrma/forma** e **dêmos/demos** (Base IX, 6º, b).",
@@ -117,7 +117,7 @@
     },
     {
      "t": "divergencia",
-     "x": "Ao lado do texto do Acordo, o **VOLP** (Nota explicativa, 5ª edição) adota três interpretações: mantém o acento em **paroxítonas com éi/ói terminadas em -r** (*Méier, destróier*), em **paroxítonas com ôo terminadas em -n** (*herôon*) e acentua **paroxítonas em -om** (*iândom, rádom*). Em dúvida de grafia, o VOLP é a referência prática."
+     "x": "Ao lado do texto do Acordo, o **VOLP** (Nota explicativa, 5ª edição) adota quatro interpretações: mantém o acento em **paroxítonas com éi/ói terminadas em -r** (*Méier, destróier*), em **paroxítonas com ôo terminadas em -n** (*herôon*), acentua **paroxítonas em -om** (*iândom, rádom*) e registra o acento no *ui* de hiato quando o *i* é tônico (*arguí*, Aula 8). Em dúvida de grafia, o VOLP é a referência prática."
     }
    ]
   },
@@ -186,7 +186,7 @@
       {
        "e": "porem",
        "c": "porém",
-       "r": "Oxítona polissílaba em -em. *Porem* existe, mas é forma do verbo *pôr* (“que eles porem”).",
+       "r": "Oxítona polissílaba em -em. *Porem* existe, mas é forma do verbo *pôr* (“para eles porem a mesa”).",
        "h": true
       },
       {
@@ -239,7 +239,7 @@
     },
     {
      "t": "alerta",
-     "x": "**Cuidado: o acento pode trocar a palavra.** *Máquina* × *maquina* (ele maquina), *público* (adjetivo) × *publico* (eu publico), *último* × *ultimo* (eu ultimo), *exército* × *exercito* (eu exercito), *porém* × *porem* (que eles porem). Em todas elas, a forma sem acento **existe**, mas é outra palavra (forma verbal). Por isso, nesta tabela, a falta do acento é erro quando você quer escrever o substantivo ou o adjetivo."
+     "x": "**Cuidado: o acento pode trocar a palavra.** *Máquina* × *maquina* (ele maquina), *público* (adjetivo) × *publico* (eu publico), *último* × *ultimo* (eu ultimo), *exército* × *exercito* (eu exercito), *porém* × *porem* (para eles porem a mesa). Em todas elas, a forma sem acento **existe**, mas é outra palavra (forma verbal). Por isso, nesta tabela, a falta do acento é erro quando você quer escrever o substantivo ou o adjetivo."
     },
     {
      "t": "p",
@@ -404,7 +404,7 @@
     },
     {
      "t": "pegadinha",
-     "x": "Nas provas, o **excesso** de acento engana mais do que a falta, porque muita gente se lembra “de que tinha acento”. Pergunte sempre: **qual é a regra que manda acentuar?** Se você não consegue citá-la, provavelmente a palavra não leva acento."
+     "x": "O acento que sobra também engana: grafias antigas (*idéia, vôo*) ainda “parecem certas”. Pergunte sempre: **qual é a regra que manda acentuar?** Se você não consegue citá-la, provavelmente a palavra não leva acento, salvo os acentos diferenciais da Aula 9."
     },
     {
      "t": "pegadinha",
@@ -414,7 +414,7 @@
   },
   {
    "id": "s5",
-   "titulo": "Roteiro de prova",
+   "titulo": "Roteiro para resolver questões",
    "blocos": [
     {
      "t": "p",

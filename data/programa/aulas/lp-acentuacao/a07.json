@@ -35,7 +35,7 @@
           ["barril, fuzil", "barris, fuzis", "oxítona em **-il** → **-is** (sem acento)"],
           ["azul, paul", "azuis, pauis", "oxítona em **-ul** → **-uis** (sem acento, Base X, 6º)"]
         ], "leg": "Atenção: isso vale para **oxítonas**. Em paroxítonas terminadas em *-l* (*fácil, nível, útil*), o plural é *fáceis, níveis, úteis*: **-eis** com acento por outra regra (paroxítona em -eis, Aula 5)." },
-        { "t": "palavras", "rotulo": "Singulares e plurais em -il e -ul (sem acento)", "itens": ["barril|bar-RIL", "barris|bar-RIS", "fuzil|fu-ZIL", "fuzis|fu-ZIS", "azul|a-ZUL", "azuis|a-ZUIS", "paul|PAUL", "pauis|PAUIS"] }
+        { "t": "palavras", "rotulo": "Singulares e plurais em -il e -ul (sem acento)", "itens": ["barril|bar-RIL", "barris|bar-RIS", "fuzil|fu-ZIL", "fuzis|fu-ZIS", "azul|a-ZUL", "azuis|a-ZUIS", "paul|pa-UL", "pauis|pa-UIS"] }
       ]
     },
     {
@@ -46,7 +46,7 @@
         { "t": "tabela", "cab": ["Classe", "Com ditongo aberto", "Acento?"], "linhas": [
           ["Monossílabo tônico", "céu, réu, dói, réis", "**Sim**"],
           ["Oxítona", "chapéu, papéis, herói, anzóis", "**Sim**"],
-          ["Paroxítona", "ideia, assembleia, boia, heroico, jiboia", "**Não** (desde 2009)"]
+          ["Paroxítona", "ideia, assembleia, boia, heroico, jiboia", "**Não** (pelo Acordo)"]
         ] },
         { "t": "p", "x": "Uma família de palavras mostra as três situações lado a lado:" },
         { "t": "palavras", "rotulo": "A família de herói", "itens": ["herói|he-RÓI|a", "heróis|he-RÓIS|a", "heroico|he-ROI-co", "heroína|he-ro-Í-na", "heroísmo|he-ro-ÍS-mo"] },

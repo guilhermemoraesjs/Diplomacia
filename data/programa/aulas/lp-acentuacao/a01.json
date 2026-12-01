@@ -19,7 +19,7 @@
         { "t": "tabela", "cab": ["Sinal", "Nome", "Para que serve", "Exemplos"], "linhas": [
           ["´", "acento agudo", "Marca a sílaba tônica quando a vogal é aberta (á, é, ó) e também as vogais **i** e **u** tônicas de certos hiatos (í, ú).", "café, avó, saída, baú"],
           ["^", "acento circunflexo", "Marca a sílaba tônica quando a vogal é fechada (â, ê, ô).", "você, avô, lâmpada"],
-          ["`", "acento grave", "Indica a **crase** (a + a). Não marca sílaba tônica. É assunto de outra unidade.", "à, àquele"],
+          ["`", "acento grave", "Indica a **crase** (a + a). Não marca sílaba tônica. Não é ensinado nesta unidade: a crase (Base XII) será tratada na futura unidade de Morfossintaxe (item 1.2 do edital).", "à, àquele"],
           ["~", "til", "Sinal de nasalidade (ã, õ). Não é acento tônico: pode estar numa sílaba átona.", "irmã, mãe, órfão"],
           ["¨", "trema", "Foi **suprimido** das palavras portuguesas pelo Acordo (Base XIV).", "antes: tranqüilo; hoje: tranquilo"],
           ["ç", "cedilha", "É a letra *c* com valor de /s/ antes de *a*, *o*, *u*. Não é acento.", "cabeça"]
@@ -54,7 +54,7 @@
         { "t": "tabela", "cab": ["Se a palavra termina em…", "…a tônica costuma ser a…", "Exemplos sem acento"], "linhas": [
           ["a, e, o (com ou sem s), am, em, ens", "penúltima sílaba", "casa, mesa, livros, cantam, homem, jovens"],
           ["consoante (l, r, z…), i(s), u(s), im, um, ã, ão", "última sílaba", "papel, cantar, feliz, jardim, atum, irmã, coração"]
-        ], "leg": "É uma **tendência** para entender a lógica do sistema, não uma regra de prova. As regras que valem são as das próximas aulas." },
+        ], "leg": "É uma **tendência** para entender a lógica do sistema, não uma regra do Acordo. As regras que valem são as das próximas aulas." },
         { "t": "p", "x": "Veja como o acento gráfico “avisa” a exceção ao padrão:" },
         { "t": "lista", "ord": false, "itens": [
           "**café** termina em *e* (o padrão seria a penúltima), mas a tônica é a última: o acento gráfico avisa. Já **casa** segue o padrão e dispensa o sinal.",
@@ -88,7 +88,7 @@
         { "t": "resolvido", "titulo": "Por que *café* leva acento gráfico e *casa* não?", "enunciado": "Explique a diferença usando os conceitos desta aula.", "passos": [
           "**Pronúncia e tônica:** ca-**FÉ** (tônica na última sílaba) e **CA**-sa (tônica na penúltima).",
           "**Padrão pela terminação:** palavras terminadas em *e* ou *a* costumam ser paroxítonas (tônica na penúltima).",
-          "**Comparação:** *casa* segue o padrão; *café* foge dele (termina em *e*, mas é oxítona).",
+          "**Comparação:** *casa* segue o padrão; *café* foge dele (termina em *e*, mas é oxítona: a tônica está na última sílaba, o que veremos na Aula 3).",
           "**Conclusão:** só *café* precisa de acento gráfico, e ele é agudo porque o *e* tônico é aberto."
         ], "resposta": "*Café* leva acento porque sua tônica foge do padrão; *casa* segue o padrão e dispensa o sinal." }
       ]
@@ -97,7 +97,7 @@
       "id": "s5",
       "titulo": "Mapa da unidade e como estudar",
       "blocos": [
-        { "t": "p", "x": "Esta unidade é a primeira parte do item oficial **1.1 do edital (Sistema gráfico: ortografia, acentuação e pontuação; legibilidade)**. Ela cobre **somente a acentuação gráfica**; ortografia, pontuação e legibilidade terão unidades próprias." },
+        { "t": "p", "x": "Esta unidade é a primeira parte do item oficial **1.1 do edital (Sistema gráfico: ortografia, acentuação e pontuação; legibilidade)**. Ela cobre **somente a acentuação gráfica**; ortografia, pontuação e legibilidade terão unidades próprias. O acento grave (a crase, Base XII) também fica de fora: será tratado na futura unidade de **Morfossintaxe** (item 1.2 do edital), junto com a regência." },
         { "t": "lista", "ord": true, "itens": [
           "**Introdução** (esta aula).",
           "**Pré-requisito I:** sílabas e encontros vocálicos.",
@@ -121,7 +121,7 @@
           "Marque cada aula como concluída ao terminar; a unidade mostra o seu avanço.",
           "Só faça os exercícios depois das aulas 1 a 11; depois use a revisão ativa em intervalos de dias (a Aula 14 sugere um calendário)."
         ] },
-        { "t": "fonte", "x": "As regras seguem o texto do **Acordo Ortográfico da Língua Portuguesa** (Bases VII a XIV, promulgado no Brasil pelo Decreto nº 6.583/2008) e o **VOLP** da Academia Brasileira de Letras. A lista completa de fontes, com as divergências registradas, está na página da unidade." }
+        { "t": "fonte", "x": "As regras seguem o texto do **Acordo Ortográfico da Língua Portuguesa** (Bases VII a XI, XIII e XIV, que tratam de acentuação e de supressão de acentos e do trema; a Base XII, do acento grave, fica de fora; promulgado no Brasil pelo Decreto nº 6.583/2008) e o **VOLP** da Academia Brasileira de Letras. A lista completa de fontes, com as divergências registradas, está na página da unidade." }
       ]
     }
   ]

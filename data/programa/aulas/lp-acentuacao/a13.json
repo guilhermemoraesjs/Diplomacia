@@ -5,9 +5,9 @@
  "objetivos": [
   "Aplicar as regras em questões de dificuldade crescente.",
   "Aprender com o gabarito comentado, e não apenas conferir a alternativa.",
-  "Treinar o formato certo/errado, o mesmo usado pela banca do CACD."
+  "Treinar o formato certo/errado (julgar afirmações), além da múltipla escolha."
  ],
- "origem": "Todas as questões desta unidade são **autorais**, escritas para este curso. Nenhuma é questão oficial do Cebraspe nem de outra banca, e nenhuma foi retirada de prova anterior. Os enunciados do nível CACD imitam o *estilo* de contextualização e de julgamento certo/errado, sem reproduzir itens reais.",
+ "origem": "Todas as questões desta unidade são **autorais**, escritas para este curso. Nenhuma é questão oficial do Cebraspe nem de outra banca, e nenhuma foi retirada de prova anterior. Os blocos do nível CACD usam textos contextualizados e o julgamento certo/errado como prática; o nome do nível não indica equivalência com o formato nem com a dificuldade de qualquer prova. As questões de múltipla escolha com cinco alternativas (c09 a c12) são **prática complementar** e não seguem o formato certo/errado.",
  "niveis": [
   {
    "id": "basico",
@@ -27,7 +27,7 @@
   {
    "id": "cacd",
    "nome": "Nível CACD",
-   "desc": "Textos contextualizados, itens de certo/errado e alternativas plausíveis."
+   "desc": "Textos contextualizados, itens de certo/errado e alternativas plausíveis. As questões de cinco alternativas são prática complementar."
   }
  ],
  "exercicios": [
@@ -43,7 +43,7 @@
     "fácil, lápis, órfão"
    ],
    "gab": "C",
-   "exp": "Em *café* (ca-**FÉ**), *jardim* (jar-**DIM**) e *caju* (ca-**JU**), a tônica está na última sílaba. *Casa, mesa, livro* são paroxítonas; *árvore, público, lâmpada* são proparoxítonas; *fácil, lápis, órfão* são paroxítonas.",
+   "exp": "Em *café* (ca-**FÉ**), *jardim* (jar-**DIM**) e *caju* (ca-**JU**), a tônica está na última sílaba. *Casa, mesa, livro* são paroxítonas; *árvore, público, lâmpada* são proparoxítonas; *fácil, lápis, órfão* são paroxítonas (Aula 3, seção 2).",
    "ver": [
     "café",
     "jardim",
@@ -62,7 +62,7 @@
     "monossílabo tônico"
    ],
    "gab": "C",
-   "exp": "**PÚ**-bli-co: a tônica (*pú*) é a antepenúltima sílaba. Toda proparoxítona recebe acento gráfico.",
+   "exp": "**PÚ**-bli-co: a tônica (*pú*) é a antepenúltima sílaba, então a palavra é **proparoxítona** (Aula 3, seção 2), e toda proparoxítona leva acento gráfico (Aula 4, seção 1). Não é *oxítona*, pois a tônica não está na última sílaba (pu-bli-**CO**); não é *paroxítona*, pois a tônica não está na penúltima (pu-**BLI**-co); e não é *monossílabo tônico*, pois tem três sílabas (Aula 3, seção 4).",
    "ver": [
     "público"
    ]
@@ -79,7 +79,7 @@
     "saú-de"
    ],
    "gab": "A",
-   "exp": "As vogais *a* e *ú* estão em sílabas diferentes (hiato): **sa-ú-de**. O *ú* é tônico e fica sozinho na sílaba, por isso leva acento. Em *saudade* (sau-da-de), ao contrário, *au* é ditongo.",
+   "exp": "As vogais *a* e *ú* estão em sílabas diferentes (hiato): **sa-ú-de**. O *ú* é tônico e fica sozinho na sílaba, por isso leva acento (Aula 2, seção 4; Aula 8, seção 1). Em *saudade* (sau-da-de), ao contrário, *au* é ditongo. *Sau-de* trata *au* como ditongo, o que não ocorre em *saúde*. *Sa-úde* junta o *ú* e o *e* na mesma sílaba, e *saú-de* junta o *a* e o *ú*: nos dois casos, vogais em hiato aparecem na mesma sílaba, e a separação correta deixa uma vogal em cada sílaba (Aula 2, seção 2).",
    "ver": [
     "saúde"
    ]
@@ -96,7 +96,7 @@
     "país"
    ],
    "gab": "D",
-   "exp": "*País* (pa-**ÍS**) tem duas sílabas: o *i* é tônico e forma hiato com o *a*. *Pais* (1 sílaba), *rei* e *pouco* têm **ditongos** (ai, ei, ou).",
+   "exp": "*País* (pa-**ÍS**) tem duas sílabas: o *i* é tônico e forma hiato com o *a*. *Pais* (1 sílaba), *rei* e *pouco* têm **ditongos** (ai, ei, ou) (Aula 2, seção 4).",
    "ver": [
     "país",
     "pais"
@@ -109,14 +109,14 @@
    "q": "Em qual palavra há um **tritongo**?",
    "alt": [
     "caixa",
-    "Paraguai",
+    "iguais",
     "mãe",
     "saúde"
    ],
    "gab": "B",
-   "exp": "Em *Paraguai* (pa-ra-**GUAI**), a sílaba *guai* tem semivogal (*u*) + vogal (*a*) + semivogal (*i*): tritongo. *Caixa* e *mãe* têm ditongo; *saúde* tem hiato.",
+   "exp": "Em *iguais* (i-**GUAIS**), a sílaba *guais* tem semivogal (*u*) + vogal (*a*) + semivogal (*i*): tritongo (Aula 2, seção 3). *Caixa* e *mãe* têm ditongo (*ai*, *ãe*); *saúde* tem hiato (*a-ú*).",
    "ver": [
-    "Paraguai",
+    "iguais",
     "caixa"
    ]
   },
@@ -132,7 +132,7 @@
     "Não há sílaba tônica."
    ],
    "gab": "B",
-   "exp": "Ca-**DER**-no: a tônica é a penúltima sílaba. Toda palavra de duas ou mais sílabas tem uma sílaba tônica, mesmo sem acento gráfico. *Caderno* é paroxítona.",
+   "exp": "Ca-**DER**-no: a tônica é a penúltima sílaba (Aula 3, seção 1). *Ca* e *no* são átonas: *ca* é pretônica (vem antes da tônica) e *no* é postônica (vem depois). Toda palavra de duas ou mais sílabas tem uma sílaba tônica, mesmo sem acento gráfico (Aula 1, seção 2), então “não há sílaba tônica” está errado. *Caderno* é paroxítona (Aula 3, seção 2).",
    "ver": [
     "caderno"
    ]
@@ -143,15 +143,15 @@
    "tipo": "me",
    "q": "Qual das palavras é um **monossílabo tônico**?",
    "alt": [
-    "pé",
+    "sol",
     "de",
     "me",
     "o"
    ],
    "gab": "A",
-   "exp": "*Pé* é pronunciado com força própria. *De*, *me* e *o* são monossílabos **átonos** (preposição, pronome oblíquo e artigo), que se apoiam na palavra vizinha e nunca são acentuados.",
+   "exp": "*Sol* é pronunciado com força própria: é monossílabo **tônico**. *De*, *me* e *o* são monossílabos **átonos** (preposição, pronome oblíquo e artigo), que se apoiam na palavra vizinha e nunca são acentuados (Aula 3, seção 4).",
    "ver": [
-    "pé"
+    "sol"
    ]
   },
   {
@@ -160,7 +160,7 @@
    "tipo": "ce",
    "q": "Julgue o item: todo acento agudo ou circunflexo marca a sílaba tônica da palavra.",
    "gab": "C",
-   "exp": "Certo. O acento gráfico (agudo ou circunflexo) registra sempre a sílaba tônica, mesmo que a escrita não o faça em todas as palavras. (O acento grave, da crase, é diferente: não marca tônica.)"
+   "exp": "Certo. O acento gráfico (agudo ou circunflexo) sempre marca uma sílaba tônica: muitas palavras têm tônica sem acento gráfico, mas toda sílaba com acento é tônica (Aula 1, seção 2). O acento grave, da crase, é diferente: não marca tônica (Aula 1, seção 1), e a crase será estudada na unidade de Morfossintaxe."
   },
   {
    "id": "b09",
@@ -168,7 +168,7 @@
    "tipo": "ce",
    "q": "Julgue o item: toda sílaba tônica recebe acento gráfico.",
    "gab": "E",
-   "exp": "Errado. A maioria das palavras tem sílaba tônica **sem** acento gráfico (*casa, jardim, livro*). O acento gráfico só aparece quando uma regra o exige."
+   "exp": "Errado. A maioria das palavras tem sílaba tônica **sem** acento gráfico (*casa, jardim, livro*). O acento gráfico só aparece quando uma regra o exige (Aula 1, seção 2)."
   },
   {
    "id": "b10",
@@ -182,7 +182,7 @@
     "saída"
    ],
    "gab": "C",
-   "exp": "**LÂM**-pa-da tem a tônica na antepenúltima sílaba. *Café* é oxítona; *fácil*, paroxítona terminada em -l; *saída*, paroxítona com hiato.",
+   "exp": "**LÂM**-pa-da tem a tônica na antepenúltima sílaba: toda proparoxítona leva acento (Aula 4, seção 1). *Café* é oxítona, com acento pela terminação em *e* tônico (Aula 6, seção 1); *fácil* é paroxítona terminada em *-l* (Aula 5, seção 2); *saída* é paroxítona, com acento por causa do hiato (Aula 8, seção 1). Nenhuma das três é proparoxítona.",
    "ver": [
     "lâmpada",
     "café",
@@ -202,7 +202,7 @@
     "támbem"
    ],
    "gab": "B",
-   "exp": "*Também* (tam-**BÉM**) é oxítona polissílaba terminada em *-em*: leva acento agudo na última sílaba.",
+   "exp": "*Também* (tam-**BÉM**) é oxítona polissílaba terminada em *-em*: leva acento agudo na última sílaba (Aula 6, seção 2). *Tambem* omite o acento que a regra exige. *Tâmbem* e *támbem* acentuam a primeira sílaba, que é átona: o acento gráfico só marca a tônica (Aula 1, seção 2), que aqui é *-bém*.",
    "ver": [
     "também"
    ]
@@ -219,7 +219,7 @@
     "ideia"
    ],
    "gab": "D",
-   "exp": "*Ideia* (i-**DEI**-a) é paroxítona com o ditongo tônico *ei*; o acento desse ditongo foi suprimido nas paroxítonas (Base IX, 3º).",
+   "exp": "*Ideia* (i-**DEI**-a) é paroxítona com o ditongo tônico *ei*: o acento desse ditongo foi suprimido nas paroxítonas (Aula 5, seção 4; Base IX, 3º). *Idéia* é a grafia anterior ao Acordo. *Ideía* trata como hiato o que é ditongo: o acento de hiato só vale para *i* e *u* tônicos (Aula 8, seção 1). *Idea* perde o *i* e muda a palavra.",
    "ver": [
     "ideia"
    ]
@@ -236,7 +236,7 @@
     "já"
    ],
    "gab": "D",
-   "exp": "Monossílabos tônicos terminados em **a, e, o** (com ou sem *s*) são acentuados: **já**. *Sol, mar* e *luz* terminam em consoante e não levam acento.",
+   "exp": "Monossílabos tônicos terminados em **a, e, o** (com ou sem *s*) são acentuados: **já** (Aula 6, seção 1). *Sol, mar* e *luz* terminam em consoante e não levam acento (Aula 6, seção 4).",
    "ver": [
     "já",
     "sol",
@@ -256,7 +256,7 @@
     "monossílabo"
    ],
    "gab": "B",
-   "exp": "A-**ÇÚ**-car: tônica na penúltima sílaba. É paroxítona terminada em **-r** (terminação da lista das paroxítonas acentuadas).",
+   "exp": "A-**ÇÚ**-car: tônica na penúltima sílaba, então é paroxítona (Aula 3, seção 2), terminada em **-r**, terminação da lista das paroxítonas acentuadas (Aula 5, seção 2). Não é oxítona (a tônica não está em *car*), nem proparoxítona (a antepenúltima é *a*), nem monossílabo (tem três sílabas).",
    "ver": [
     "açúcar"
    ]
@@ -273,7 +273,7 @@
     "fácil, útil, amavél"
    ],
    "gab": "B",
-   "exp": "*Fácil, útil* e *amável* são paroxítonas terminadas em **-l** e levam acento agudo. As outras alternativas omitem o acento (*util, facil, amavel*) ou o colocam na sílaba errada (*amavél*).",
+   "exp": "*Fácil, útil* e *amável* são paroxítonas terminadas em **-l** e levam acento agudo. As outras alternativas omitem o acento (*util, facil, amavel*) ou o colocam na sílaba errada (*amavél*) (Aula 5, seção 2).",
    "ver": [
     "fácil",
     "útil",
@@ -286,13 +286,13 @@
    "tipo": "me",
    "q": "Por que *jóquei* leva acento e *ideia* não?",
    "alt": [
-    "*Jóquei* é paroxítona terminada em **-ei**, terminação que exige acento; em *ideia*, o ditongo tônico *ei* de paroxítona perdeu o acento e a palavra termina em *-a*.",
-    "*Jóquei* é oxítona, e *ideia* é paroxítona.",
-    "*Jóquei* tem hiato, e *ideia* tem ditongo.",
-    "As duas deveriam levar acento, e a segunda é uma exceção."
+    "*Jóquei* termina em *-ei*, terminação que exige acento na paroxítona; *ideia* termina em *-a*, e seu ditongo *ei* perdeu o acento.",
+    "*Jóquei* é oxítona, categoria que exige acento; *ideia* é paroxítona, categoria que o dispensa.",
+    "*Jóquei* tem hiato, que exige acento; *ideia* tem ditongo, que não exige.",
+    "As duas deveriam levar acento; a falta de acento em *ideia* é uma exceção sem regra, mantida por tradição."
    ],
    "gab": "A",
-   "exp": "*Jóquei* (**JÓ**-quei) é paroxítona terminada em -ei: a regra das paroxítonas em **-ei(s)** manda acentuar. *Ideia* (i-**DEI**-a) é paroxítona terminada em *-a*, com ditongo tônico *ei*, caso em que o acento foi suprimido (Base IX, 3º).",
+   "exp": "*Jóquei* (**JÓ**-quei) é paroxítona terminada em *-ei*, terminação que exige acento (Aula 5, seção 2). *Ideia* (i-**DEI**-a) é paroxítona terminada em *-a*, com ditongo tônico *ei*, e o acento do ditongo foi suprimido nas paroxítonas (Aula 5, seção 4; Base IX, 3º). *Jóquei* não é oxítona (a tônica está em *jó*), nem tem hiato (*quei* é ditongo), e não há exceção sem regra: são duas regras distintas, a da terminação em *-ei* e a do ditongo em paroxítona terminada em *-a*.",
    "ver": [
     "jóquei",
     "ideia"
@@ -310,7 +310,7 @@
     "casa, mesa, livro"
    ],
    "gab": "C",
-   "exp": "*História, série* e *água* têm a tônica antes de uma terminação átona de duas vogais (*-ria, -rie, -gua*) e levam acento. Em *alegria, melodia* e *poesia*, a tônica é o *i* (a-le-**GRI**-a), e não há acento. *Ideia, jiboia, joia* têm ditongo tônico; *casa, mesa, livro* são paroxítonas comuns.",
+   "exp": "*História, série* e *água* têm a tônica antes de uma terminação átona de duas vogais (*-ria, -rie, -gua*) e levam acento. Em *alegria, melodia* e *poesia*, a tônica é o *i* (a-le-**GRI**-a), e não há acento. *Ideia, jiboia, joia* têm ditongo tônico; *casa, mesa, livro* são paroxítonas comuns (Aula 4, seção 3).",
    "ver": [
     "história",
     "série",
@@ -332,7 +332,7 @@
     "tem – tem"
    ],
    "gab": "B",
-   "exp": "*Os alunos* (plural) → **têm** (circunflexo); *o professor* (singular) → **tem** (sem acento, monossílabo em -em).",
+   "exp": "*Os alunos* (plural) → **têm** (circunflexo); *o professor* (singular) → **tem** (sem acento, monossílabo em -em) (Aula 9, seção 3; Aula 6, seção 2). As demais combinações usam a forma errada para um dos sujeitos: *tem* para o plural ou *têm* para o singular.",
    "ver": [
     "têm",
     "tem"
@@ -350,7 +350,7 @@
     "Os diplomatas veem o problema e vêm opinar."
    ],
    "gab": "D",
-   "exp": "*Ver* (3ª pessoa do plural): **veem**, sem acento (hiato *ee*). *Vir* (plural): **vêm**, com circunflexo. Só a frase com *veem* e *vêm* acerta as duas formas; as demais trocam uma delas (*vêem*, *vem*).",
+   "exp": "*Ver* (3ª pessoa do plural): **veem**, sem acento (hiato *ee*). *Vir* (plural): **vêm**, com circunflexo. Só a frase com *veem* e *vêm* acerta as duas formas; as demais trocam uma delas (*vêem*, *vem*) (Aula 9, seção 3; Aula 8, seção 4).",
    "ver": [
     "veem",
     "vêm"
@@ -368,7 +368,7 @@
     "herói, heroico, heroina, heroismo"
    ],
    "gab": "C",
-   "exp": "*Herói*: oxítona com ditongo aberto (acento). *Heroico*: paroxítona com ditongo tônico *oi* (sem acento). *Heroína* e *heroísmo*: hiato com *i* tônico (acento).",
+   "exp": "*Herói*: oxítona com ditongo aberto (acento; Aula 7, seção 2). *Heroico*: paroxítona com ditongo tônico *oi* (sem acento; Aula 7, seção 3). *Heroína* e *heroísmo*: hiato com *i* tônico (acento; Aula 8, seção 1). Por isso erram *heróico* (acento que a paroxítona perdeu), *heroi* (falta o acento do ditongo aberto da oxítona) e *heroina* e *heroismo* (falta o acento do hiato).",
    "ver": [
     "herói",
     "heroico",
@@ -388,7 +388,7 @@
     "raíz – raizes"
    ],
    "gab": "A",
-   "exp": "*Raiz* (ra-**IZ**): o *z* fecha a sílaba do *i*; sem acento. *Raízes* (ra-**Í**-zes): o *z* passa para a sílaba seguinte, e o *i* fica sozinho em hiato; com acento.",
+   "exp": "*Raiz* (ra-**IZ**): o *z* fecha a sílaba do *i*; sem acento. *Raízes* (ra-**Í**-zes): o *z* passa para a sílaba seguinte, e o *i* fica sozinho em hiato; com acento (Aula 8, seção 2). *Raíz* acentua o *i* mesmo com o *z* fechando a sílaba, e *raizes* omite o acento do hiato do plural.",
    "ver": [
     "raiz",
     "raízes"
@@ -406,7 +406,7 @@
     "caractéres"
    ],
    "gab": "C",
-   "exp": "No plural, a tônica se desloca: ca-rac-**TE**-res, paroxítona terminada em *-es*, **sem acento**. As demais formas acentuam onde não há regra.",
+   "exp": "No plural, a tônica se desloca: ca-rac-**TE**-res, paroxítona terminada em *-es*, **sem acento** (Aula 5, seção 3). As outras formas acentuam onde não há regra: *carácteres* e *caráteres* mantêm o acento em sílabas que não são a tônica do plural, e *caractéres* acentua a tônica, mas a paroxítona em *-es* não leva acento.",
    "ver": [
     "caracteres"
    ]
@@ -423,7 +423,7 @@
     "vôo, enjoo, lêem"
    ],
    "gab": "A",
-   "exp": "O circunflexo foi suprimido dos hiatos **oo** (*voo, enjoo*) e das formas verbais com **ee** (*leem*).",
+   "exp": "O circunflexo foi suprimido dos hiatos **oo** (*voo, enjoo*) e das formas verbais com **ee** (*leem*) (Aula 8, seção 4; Base IX, 7º e 8º). *Vôo, enjôo* e *lêem* são as grafias anteriores ao Acordo.",
    "ver": [
     "voo",
     "enjoo",
@@ -442,7 +442,7 @@
     "cafezinho"
    ],
    "gab": "D",
-   "exp": "Nos derivados com sufixo iniciado por **z**, o acento da palavra de base desaparece (Base XIII, 2º): *café → cafezinho*. A tônica passou para o sufixo (ca-fe-**ZI**-nho).",
+   "exp": "Nos derivados com sufixo iniciado por **z**, o acento da base desaparece (Aula 10, seção 3; Base XIII, 2º): *café → cafezinho*. A tônica passou para o sufixo (ca-fe-**ZI**-nho). *Cafézinho* e *cafêzinho* conservam o acento da base, que a regra manda suprimir. *Cafezínho* acentua a nova tônica, mas paroxítona terminada em *-o* não leva acento (Aula 5, seção 1).",
    "ver": [
     "cafezinho"
    ]
@@ -459,7 +459,7 @@
     "fácil-mente"
    ],
    "gab": "B",
-   "exp": "Nos advérbios em **-mente**, o acento do adjetivo de base é suprimido (Base XIII, 1º): *fácil → facilmente*.",
+   "exp": "Nos advérbios em **-mente**, o acento do adjetivo de base é suprimido (Aula 10, seção 3; Base XIII, 1º): *fácil → facilmente*. *Fácilmente* mantém o acento da base, que a regra suprime. *Facilmênte* acentua a sílaba final, que é átona (a tônica é *-men-*). *Fácil-mente* mantém o acento e ainda separa as partes com hífen, o que não ocorre nesses advérbios.",
    "ver": [
     "facilmente"
    ]
@@ -476,7 +476,7 @@
     "armazéms"
    ],
    "gab": "A",
-   "exp": "Oxítona polissílaba em **-em** → plural em **-ens**, também oxítona, com acento agudo (Base VIII, 1º, c): *armazéns*.",
+   "exp": "Oxítona polissílaba em **-em** → plural em **-ens**, também oxítona, com acento agudo (Aula 6, seção 2; Base VIII, 1º, c): *armazéns*. O plural das oxítonas em *-m* troca o *-m* por *-ns* (*refém → reféns*). *Armazens* omite o acento que a regra exige (como em *parabéns* e *reféns*). *Armazêns* usa circunflexo, reservado ao plural de *ter* e *vir* e de seus compostos (*têm, contêm*; Aula 9, seção 3). *Armazéms* termina em *-ms*, e não em *-ns*, como pede o plural dessas palavras.",
    "ver": [
     "armazéns"
    ]
@@ -493,7 +493,7 @@
     "pode – pode"
    ],
    "gab": "C",
-   "exp": "O pretérito perfeito é **pôde** (com circunflexo); o presente é **pode** (sem acento). É um dos poucos acentos diferenciais mantidos (Base IX, 6º, a).",
+   "exp": "O pretérito perfeito é **pôde** (com circunflexo); o presente é **pode** (sem acento). É um dos poucos acentos diferenciais mantidos (Aula 9, seção 2; Base IX, 6º, a). As demais combinações trocam as formas: “ontem” pede o pretérito (*pôde*) e “hoje” pede o presente (*pode*).",
    "ver": [
     "pôde",
     "pode"
@@ -505,7 +505,7 @@
    "tipo": "ce",
    "q": "Julgue o item: em *baía* (golfo), o acento justifica-se pelo hiato com *i* tônico; em *baia* (compartimento de estábulo), não há acento.",
    "gab": "C",
-   "exp": "Certo. *Baía* (ba-**Í**-a): *i* tônico sozinho em hiato, com acento. *Baia* (**BAI**-a): ditongo *ai* tônico seguido de *a*, sem acento.",
+   "exp": "Certo. *Baía* (ba-**Í**-a): *i* tônico sozinho em hiato, com acento. *Baia* (**BAI**-a): ditongo *ai* tônico seguido de *a*, sem acento (Aula 8, seção 3).",
    "ver": [
     "baía",
     "baia"
@@ -517,7 +517,7 @@
    "tipo": "ce",
    "q": "Julgue o item: *órfão, órgão, bênção* e *sótão* recebem acento por serem paroxítonas terminadas em *-ão*.",
    "gab": "C",
-   "exp": "Certo. Paroxítonas terminadas em **-ão(s)** são acentuadas. Compare com *coração* e *ladrão*, oxítonas, que só levam o til.",
+   "exp": "Certo. Paroxítonas terminadas em **-ão(s)** são acentuadas. Compare com *coração* e *ladrão*, oxítonas, que só levam o til (Aula 5, seção 2).",
    "ver": [
     "órfão",
     "órgão",
@@ -531,10 +531,21 @@
    "tipo": "ce",
    "q": "Julgue o item: *ruim* não recebe acento porque o *i* tônico forma sílaba com a consoante *m*; já em *ruína* o *i* fica sozinho e recebe acento.",
    "gab": "C",
-   "exp": "Certo. Em *ru-**IM***, o *m* fecha a sílaba do *i*. Em *ru-**Í**-na*, o *i* está sozinho na sílaba tônica, em hiato com o *u* (Base X, 1º e 2º).",
+   "exp": "Certo. Em *ru-**IM***, o *m* fecha a sílaba do *i*. Em *ru-**Í**-na*, o *i* está sozinho na sílaba tônica, em hiato com o *u* (Base X, 1º e 2º) (Aula 8, seção 2).",
    "ver": [
     "ruim",
     "ruína"
+   ]
+  },
+  {
+   "id": "i17",
+   "nivel": "intermediario",
+   "tipo": "ce",
+   "q": "Julgue o item: em *amá-lo*, o acento agudo justifica-se por a palavra ser paroxítona terminada em *-o*.",
+   "gab": "E",
+   "exp": "Errado. Paroxítona terminada em *-o* não leva acento (Aula 5, seção 1). O acento de *amá-lo* vem da forma verbal oxítona: ao receber o pronome *-lo*, *amar* perde o *-r*, e a vogal tônica *a* fica no fim da forma verbal, o que exige o agudo, como em *adorá-lo* e *dá-la* (Aula 6, seção 3; Base VIII, 1º, b).",
+   "ver": [
+    "adorá-lo"
    ]
   },
   {
@@ -549,7 +560,7 @@
     "tem e têm"
    ],
    "gab": "B",
-   "exp": "*Saída* e *baú* têm *i*/*u* tônico sozinho em hiato. Em *herói* o acento é do ditongo aberto (oxítona); em *heroína*, do hiato. *Saiu* não tem acento. *Tem* não tem, e *têm* tem acento por regra especial.",
+   "exp": "*Saída* e *baú* têm *i*/*u* tônico sozinho em hiato. Em *herói* o acento é do ditongo aberto (oxítona); em *heroína*, do hiato. *Saiu* não tem acento. *Tem* não tem, e *têm* tem acento por regra especial (Aula 8, seções 1 e 3; Aula 7, seção 3; Aula 9, seção 3).",
    "ver": [
     "saída",
     "baú",
@@ -570,7 +581,7 @@
     "alegria"
    ],
    "gab": "D",
-   "exp": "Em *alegria* (a-le-**GRI**-a), a tônica é o *i*; trata-se de paroxítona comum terminada em *-a* e **não** é acentuada. *Série, água* e *história* têm a tônica antes da terminação átona.",
+   "exp": "Em *alegria* (a-le-**GRI**-a), a tônica é o *i*; trata-se de paroxítona comum terminada em *-a* e **não** é acentuada. *Série, água* e *história* têm a tônica antes da terminação átona (Aula 4, seção 3).",
    "ver": [
     "alegria",
     "série",
@@ -590,7 +601,7 @@
     "As delegações detém o poder de veto."
    ],
    "gab": "D",
-   "exp": "O sujeito de *detêm* é *as delegações* (plural): o correto é **detêm** (circunflexo). As demais estão corretas: singular com agudo (*contém, mantém, convém*), plural com circunflexo (*contêm, mantêm, intervêm*).",
+   "exp": "O sujeito de *detêm* é *as delegações* (plural): o correto é **detêm** (circunflexo). As demais estão corretas: singular com agudo (*contém, mantém, convém*), plural com circunflexo (*contêm, mantêm, intervêm*) (Aula 9, seção 3).",
    "ver": [
     "detêm",
     "contêm",
@@ -613,7 +624,7 @@
     "Vou por a mesa; ele não pôde ontem."
    ],
    "gab": "B",
-   "exp": "O infinitivo **pôr** leva circunflexo (diferencial, Base VIII, 3º), e o pretérito **pôde** também (Base IX, 6º, a). *Por* é a preposição.",
+   "exp": "O infinitivo **pôr** leva circunflexo (acento diferencial, Base VIII, 3º), e o pretérito **pôde** também (Base IX, 6º, a) (Aula 9, seção 2). *Por* é a preposição, sem acento. Por isso erram *Vou por a mesa* (infinitivo sem circunflexo) e *ele não pode ontem* (pretérito sem circunflexo).",
    "ver": [
     "pôr",
     "pôde"
@@ -631,7 +642,7 @@
     "hifenes"
    ],
    "gab": "A",
-   "exp": "O VOLP registra *hífen* com os plurais **hifens** (paroxítona em -ens, sem acento) e **hífenes** (proparoxítona, com acento). *Hífens* e *hifenes* não são as formas registradas.",
+   "exp": "O VOLP registra *hífen* com os plurais **hifens** (paroxítona em -ens, sem acento) e **hífenes** (proparoxítona, com acento) (Aula 5, seção 3). *Hífens*, com acento, não é a forma registrada, pois a paroxítona em *-ens* não leva acento. *Híffens* não existe (tem um *f* a mais), e *hifenes*, sem acento, também não é registrada: o plural em *-es* é proparoxítono e leva acento (*hífenes*).",
    "ver": [
     "hífen",
     "hifens"
@@ -649,7 +660,7 @@
     "hífen – hifens"
    ],
    "gab": "C",
-   "exp": "*Próton* (terminada em -n) e *prótons* (terminada em -ons) levam acento. *Jovem/jovens* e *item/itens* nunca levam. *Hífen* leva, mas *hifens* (-ens) não.",
+   "exp": "*Próton* (terminada em -n) e *prótons* (terminada em -ons) levam acento. *Jovem/jovens* e *item/itens* nunca levam. *Hífen* leva, mas *hifens* (-ens) não (Aula 5, seção 2).",
    "ver": [
     "próton",
     "prótons",
@@ -662,7 +673,7 @@
    "id": "a07",
    "nivel": "avancado",
    "tipo": "me",
-   "q": "Assinale a frase em que todas as formas dos verbos *sair* e *construir* estão corretamente acentuadas.",
+   "q": "Assinale a frase em que todas as formas do verbo *sair* estão corretamente acentuadas.",
    "alt": [
     "Ele saíu cedo, e eu só saí tarde, porque saia sempre atrasado.",
     "Ele saiu cedo, e eu só saí tarde, porque saía sempre atrasado.",
@@ -670,7 +681,7 @@
     "Ele saiu cedo, e eu só saí tarde, porque saia sempre atrasado."
    ],
    "gab": "B",
-   "exp": "*Saiu* (ditongo *iu* depois de vogal): sem acento. *Saí* (*i* tônico final em hiato): com acento. *Saía* (imperfeito: sa-**Í**-a): com acento. *Saia* seria o presente do subjuntivo (**SAI**-a), outra forma.",
+   "exp": "*Saiu* (sa-**IU**): ditongo *iu* depois de vogal, sem acento. *Saí* (sa-**Í**): *i* tônico final em hiato, com acento. *Saía* (imperfeito: sa-**Í**-a): com acento (Aula 8, seção 3). *Saíu* acentua o ditongo *iu*, que não leva acento; *sai* omite o acento do *i* tônico final; e *saia* seria o presente do subjuntivo (**SAI**-a), outra forma.",
    "ver": [
     "saiu",
     "saí",
@@ -689,7 +700,7 @@
     "arguem"
    ],
    "gab": "D",
-   "exp": "Os verbos *arguir* e *redarguir* prescindem do acento agudo no *u* tônico das formas rizotônicas: *arguo, arguis, argui, arguem*. O trema também foi suprimido.",
+   "exp": "Os verbos *arguir* e *redarguir* prescindem do acento agudo no *u* tônico das formas rizotônicas: *arguo, arguis, argui, arguem* (Aula 8, seção 5; Base X, 7º). *Argúem* e *argúam* trazem o agudo no *u* tônico, que o Acordo suprime nessas formas; *argüem* traz o trema, também suprimido (Base XIV; Aula 10, seção 4).",
    "ver": [
     "arguem"
    ]
@@ -700,7 +711,7 @@
    "tipo": "ce",
    "q": "Julgue o item: no VOLP, o substantivo *hífen* admite os plurais *hifens* e *hífenes*.",
    "gab": "C",
-   "exp": "Certo. O verbete do VOLP traz “pl. hifens e hífenes”.",
+   "exp": "Certo. O verbete do VOLP traz “pl. hifens e hífenes” (Aula 5, seção 3).",
    "ver": [
     "hífen"
    ]
@@ -711,7 +722,7 @@
    "tipo": "ce",
    "q": "Julgue o item: o acento de *jóquei* justifica-se por ser um ditongo aberto em paroxítona.",
    "gab": "E",
-   "exp": "Errado. O acento de *jóquei* decorre de a palavra ser paroxítona terminada em **-ei**. O acento do ditongo aberto foi suprimido nas paroxítonas (como em *ideia*), e é justamente por isso que a justificativa do item está incorreta.",
+   "exp": "Errado. O acento de *jóquei* decorre de a palavra ser paroxítona terminada em **-ei**. O acento do ditongo aberto foi suprimido nas paroxítonas (como em *ideia*), e é justamente por isso que a justificativa do item está incorreta (Aula 5, seção 4; Aula 7, seção 3).",
    "ver": [
     "jóquei"
    ]
@@ -722,7 +733,7 @@
    "tipo": "ce",
    "q": "Julgue o item: os verbos derivados de *pôr*, como *compor* e *repor*, recebem circunflexo no infinitivo, tal como *pôr*.",
    "gab": "E",
-   "exp": "Errado. Só o infinitivo *pôr* leva acento (diferencial da preposição *por*). *Compor, repor, dispor* são oxítonas terminadas em *-r*, sem acento.",
+   "exp": "Errado. Só o infinitivo *pôr* tem acento diferencial (distingue-se da preposição *por*). *Compor, repor, dispor* são oxítonas terminadas em *-r*, sem acento (Aula 9, seção 2).",
    "ver": [
     "pôr"
    ]
@@ -733,7 +744,7 @@
    "tipo": "ce",
    "q": "Julgue o item: em *caráter* e em seu plural *caracteres*, o acento permanece, porque a palavra continua paroxítona.",
    "gab": "E",
-   "exp": "Errado. No plural, a tônica se desloca (ca-rac-**TE**-res), e a palavra passa a terminar em *-es*, terminação que não exige acento.",
+   "exp": "Errado. No plural, a tônica se desloca (ca-rac-**TE**-res), e a palavra passa a terminar em *-es*, terminação que não exige acento (Aula 5, seção 3).",
    "ver": [
     "caráter",
     "caracteres"
@@ -752,7 +763,7 @@
     "heroico, saude, alguem"
    ],
    "gab": "D",
-   "exp": "*Ônibus* (proparoxítona), *saúde* (hiato com *u* tônico sozinho) e *alguém* (oxítona em *-em*) **precisam** de acento. Nas demais, há palavras que **não** levam acento: *ideia* (paroxítona com ditongo tônico), *raiz* (o *z* fecha a sílaba do *i*), *voo* (hiato *oo*) e *heroico* (idem *ideia*).",
+   "exp": "*Ônibus* (proparoxítona; Aula 4, seção 1), *saúde* (hiato com *u* tônico sozinho; Aula 8, seção 1) e *alguém* (oxítona em *-em*; Aula 6, seção 2) **precisam** de acento. Nas demais, há palavras que **não** levam acento: *ideia* e *heroico* (paroxítonas com ditongo tônico; Aula 5, seção 4), *raiz* (o *z* fecha a sílaba do *i*; Aula 8, seção 2) e *voo* (hiato *oo*; Aula 8, seção 4).",
    "ver": [
     "ônibus",
     "saúde",
@@ -767,12 +778,12 @@
    "alt": [
     "A comissão mantém o prazo, mas as delegações mantêm reservas.",
     "Os técnicos contêm a ansiedade, e o texto contém alterações.",
-    "Ele não pôde comparecer, mas hoje pode.",
-    "A proposta tem apoio, e os autores têm convicção.",
-    "Os parlamentares vem de várias regiões e veem o projeto com cautela."
+    "Ele não pôde comparecer à sessão de ontem, mas hoje pode.",
+    "A proposta tem apoio da maioria, e os autores têm convicção.",
+    "Os parlamentares vem do interior e veem o projeto com cautela."
    ],
    "gab": "E",
-   "exp": "O sujeito de *vem* é *os parlamentares* (plural): o correto é **vêm**, com circunflexo. *Veem* (de *ver*) está certo. As demais frases usam corretamente *mantém/mantêm*, *contêm/contém*, *pôde/pode* e *tem/têm*.",
+   "exp": "O sujeito de *vem* é *os parlamentares* (plural): o correto é **vêm**, com circunflexo (Aula 9, seção 3). *Veem* (de *ver*) está certo (Aula 8, seção 4). As demais frases usam corretamente *mantém/mantêm*, *contêm/contém*, *pôde/pode* e *tem/têm* (Aula 9, seções 2 e 3).",
    "ver": [
     "vêm",
     "veem",
@@ -793,13 +804,13 @@
    "q": "Quanto ao uso do acento gráfico, é correto afirmar que:",
    "alt": [
     "*jóquei* e *idéia* recebem acento por serem paroxítonas com ditongo aberto.",
-    "*saída* e *baú* recebem acento por apresentarem *i* e *u* tônicos em hiato, sozinhos na sílaba.",
+    "*saída* e *baú* recebem acento por terem *i* e *u* tônicos sozinhos na sílaba, em hiato.",
     "*raiz* e *juiz* devem ser acentuadas por serem oxítonas terminadas em *z*.",
-    "*chapéu* e *chapeuzinho* recebem acento pela mesma regra.",
-    "*voo* e *enjoo* mantiveram o circunflexo após o Acordo Ortográfico."
+    "*chapéu* e *chapeuzinho* recebem acento pela mesma regra, a do ditongo aberto tônico.",
+    "*voo* e *enjoo* mantiveram o circunflexo no hiato *oo* após o Acordo Ortográfico."
    ],
    "gab": "B",
-   "exp": "Está correta a afirmação sobre *saída* e *baú*: *i* e *u* tônicos, sozinhos na sílaba e em hiato, recebem acento (Base X, 1º). As outras estão erradas: *idéia* nem sequer é a grafia atual (*ideia*), e *jóquei* se acentua por terminar em *-ei*; *raiz* e *juiz* não levam acento, porque o *z* fecha a sílaba do *i*; *chapeuzinho* perde o acento da base (Base XIII, 2º); e o circunflexo foi suprimido dos hiatos *oo* (*voo, enjoo*).",
+   "exp": "Está correta a afirmação sobre *saída* e *baú*: *i* e *u* tônicos, sozinhos na sílaba e em hiato, recebem acento (Aula 8, seção 1; Base X, 1º). As outras estão erradas: *idéia* nem sequer é a grafia atual (*ideia*), e *jóquei* se acentua por terminar em *-ei* (Aula 5, seções 2 e 4); *raiz* e *juiz* não levam acento, porque o *z* fecha a sílaba do *i* (Aula 8, seção 2); *chapeuzinho* perde o acento da base (Aula 10, seção 3; Base XIII, 2º); e o circunflexo foi suprimido dos hiatos *oo* (*voo, enjoo*; Aula 8, seção 4).",
    "ver": [
     "saída",
     "baú",
@@ -824,7 +835,7 @@
     "açúcar → açúcares"
    ],
    "gab": "C",
-   "exp": "*Caráter* (ca-**RÁ**-ter, terminada em -r) → *caracteres* (ca-rac-**TE**-res, terminada em -es): a tônica se desloca e o acento desaparece. *Fáceis, álbuns, órfãos* e *açúcares* mantêm o acento, cada um por sua regra (paroxítona em -eis, -uns, -ãos e proparoxítona).",
+   "exp": "*Caráter* (ca-**RÁ**-ter, terminada em -r) → *caracteres* (ca-rac-**TE**-res, terminada em -es): a tônica se desloca e o acento desaparece. *Fáceis, álbuns, órfãos* e *açúcares* mantêm o acento, cada um por sua regra (paroxítona em -eis, -uns, -ãos e proparoxítona) (Aula 5, seção 3).",
    "ver": [
     "caráter",
     "caracteres",
@@ -845,22 +856,22 @@
     {
      "x": "A forma verbal “têm” recebe circunflexo por ser a terceira pessoa do plural do presente do indicativo de *ter*, o que a distingue de “tem”.",
      "gab": "C",
-     "exp": "Certo. Base IX, 5º, c: *têm* e *vêm* (plural) recebem circunflexo para se distinguirem de *tem* e *vem* (singular)."
+     "exp": "Certo. Base IX, 5º, c: *têm* e *vêm* (plural) recebem circunflexo para se distinguirem de *tem* e *vem* (singular) (Aula 9, seção 3)."
     },
     {
-     "x": "A forma “contém” deveria receber circunflexo, pois o verbo está no plural.",
+     "x": "A forma “contém” recebe circunflexo, pois o verbo está no plural.",
      "gab": "E",
-     "exp": "Errado. O sujeito é “o texto” (singular): *contém*, oxítona em *-ém*, com agudo. O circunflexo caberia ao plural (*contêm*)."
-    },
-    {
-     "x": "“Mantém” leva acento agudo por ser oxítona polissílaba terminada em -em.",
-     "gab": "C",
-     "exp": "Certo. Oxítonas polissílabas em *-em* levam acento (Base VIII, 1º, c). O circunflexo é só do plural (*mantêm*)."
+     "exp": "Errado. O sujeito é “o texto” (singular): *contém*, oxítona em *-ém*, com agudo. O circunflexo caberia ao plural (*contêm*) (Aula 9, seção 3)."
     },
     {
      "x": "“Pôde” é acentuada por ser paroxítona terminada em -e.",
      "gab": "E",
-     "exp": "Errado. Paroxítonas terminadas em *-e* não levam acento. *Pôde* tem circunflexo por ser acento diferencial obrigatório (pretérito perfeito × presente *pode*; Base IX, 6º, a)."
+     "exp": "Errado. Paroxítonas terminadas em *-e* não levam acento. *Pôde* tem circunflexo por ser acento diferencial obrigatório (pretérito perfeito × presente *pode*; Base IX, 6º, a) (Aula 9, seção 2)."
+    },
+    {
+     "x": "“Mantém” leva acento agudo por ser oxítona polissílaba terminada em -em.",
+     "gab": "C",
+     "exp": "Certo. Oxítonas polissílabas em *-em* levam acento (Base VIII, 1º, c). O circunflexo é só do plural (*mantêm*) (Aula 6, seção 2; Aula 9, seção 3)."
     }
    ],
    "ver": [
@@ -877,24 +888,24 @@
    "texto": "A assembleia geral aprovou, por ampla maioria, a ideia de criar um fórum permanente de diálogo. O ato foi considerado histórico, e o presidente da sessão elogiou o esforço heroico dos negociadores.",
    "itens": [
     {
-     "x": "“Assembleia” e “ideia” recebem acento por serem paroxítonas com ditongo aberto.",
-     "gab": "E",
-     "exp": "Errado. Nas paroxítonas, o ditongo tônico *ei* (e também *oi*) **não** é acentuado (Base IX, 3º): *assembleia* e *ideia* são grafadas sem acento."
-    },
-    {
      "x": "“Fórum” é acentuada por ser paroxítona terminada em -um.",
      "gab": "C",
-     "exp": "Certo. Paroxítonas terminadas em *-um, -uns, -us* levam acento (Base IX, 2º, b)."
-    },
-    {
-     "x": "“Histórico” e “heroico” são acentuadas pela mesma regra.",
-     "gab": "E",
-     "exp": "Errado. *Histórico* (his-**TÓ**-ri-co) é proparoxítona e leva acento. *Heroico* (he-**ROI**-co) é paroxítona com ditongo tônico *oi*, e **não** tem acento."
+     "exp": "Certo. Paroxítonas terminadas em *-um, -uns, -us* levam acento (Base IX, 2º, b) (Aula 5, seção 2)."
     },
     {
      "x": "“Ampla” dispensa acento por ser paroxítona terminada em -a.",
      "gab": "C",
-     "exp": "Certo. **AM**-pla: paroxítona terminada em *-a*, que não está na lista de terminações que exigem acento."
+     "exp": "Certo. **AM**-pla: paroxítona terminada em *-a*, que não está na lista de terminações que exigem acento (Aula 5, seção 1)."
+    },
+    {
+     "x": "“Assembleia” e “ideia” recebem acento por serem paroxítonas com ditongo aberto.",
+     "gab": "E",
+     "exp": "Errado. Nas paroxítonas, o ditongo tônico *ei* (e também *oi*) **não** é acentuado (Base IX, 3º): *assembleia* e *ideia* são grafadas sem acento (Aula 5, seção 4)."
+    },
+    {
+     "x": "“Histórico” e “heroico” são acentuadas pela mesma regra.",
+     "gab": "E",
+     "exp": "Errado. *Histórico* (his-**TÓ**-ri-co) é proparoxítona e leva acento. *Heroico* (he-**ROI**-co) é paroxítona com ditongo tônico *oi*, e **não** tem acento (Aula 4, seção 1; Aula 5, seção 4)."
     }
    ],
    "ver": [
@@ -915,22 +926,22 @@
     {
      "x": "A palavra “saída” é acentuada porque o *i* tônico, em hiato com o *a*, fica sozinho na sílaba.",
      "gab": "C",
-     "exp": "Certo. Sa-**Í**-da: *i* tônico, sozinho na sílaba, precedido de vogal com a qual não forma ditongo (Base X, 1º)."
-    },
-    {
-     "x": "“Raiz” recebe acento porque o *i* tônico forma hiato com o *a*.",
-     "gab": "E",
-     "exp": "Errado. Em *ra-**IZ***, o *z* fecha a sílaba do *i* e a regra não manda acentuar (Base X, 2º). O acento aparece no plural, *raízes*, em que o *i* fica sozinho na sílaba."
-    },
-    {
-     "x": "“Juízo” dispensa acento por ser paroxítona terminada em -o.",
-     "gab": "E",
-     "exp": "Errado. Ju-**Í**-zo tem *i* tônico sozinho em hiato com o *u*: a regra do hiato (Base X, 1º) manda acentuar, independentemente da terminação."
+     "exp": "Certo. Sa-**Í**-da: *i* tônico, sozinho na sílaba, precedido de vogal com a qual não forma ditongo (Base X, 1º) (Aula 8, seção 1)."
     },
     {
      "x": "“Saiu” e “construiu” não são acentuadas porque o ditongo tônico *iu* vem depois de vogal.",
      "gab": "C",
-     "exp": "Certo. Base X, 6º: prescinde-se do acento nos ditongos tônicos *iu* e *ui* precedidos de vogal (*distraiu, instruiu*). Já *saí* e *construí* levam acento."
+     "exp": "Certo. Base X, 6º: prescinde-se do acento nos ditongos tônicos *iu* e *ui* precedidos de vogal (*distraiu, instruiu*). Já *saí* e *construí* levam acento (Aula 8, seção 3)."
+    },
+    {
+     "x": "“Raiz” recebe acento porque o *i* tônico forma hiato com o *a*.",
+     "gab": "E",
+     "exp": "Errado. Em *ra-**IZ***, o *z* fecha a sílaba do *i* e a regra não manda acentuar (Base X, 2º). O acento aparece no plural, *raízes*, em que o *i* fica sozinho na sílaba (Aula 8, seção 2)."
+    },
+    {
+     "x": "“Juízo” dispensa acento por ser paroxítona terminada em -o.",
+     "gab": "E",
+     "exp": "Errado. Ju-**Í**-zo tem *i* tônico sozinho em hiato com o *u*: a regra do hiato (Base X, 1º) manda acentuar, independentemente da terminação (Aula 8, seção 1)."
     }
    ],
    "ver": [
@@ -953,22 +964,22 @@
     {
      "x": "“Papéis” é acentuada por ser oxítona terminada em ditongo aberto.",
      "gab": "C",
-     "exp": "Certo. Pa-**PÉIS**: oxítona com o ditongo aberto *éi* seguido de *s* (Base VIII, 1º, d)."
-    },
-    {
-     "x": "“Heroísmo” é acentuada por conter hiato com *i* tônico, e “herói”, por ser oxítona com ditongo aberto.",
-     "gab": "C",
-     "exp": "Certo. *He-ro-**ÍS**-mo*: *i* tônico com *s* depois de vogal. *He-**RÓI***: oxítona com o ditongo aberto *ói*."
+     "exp": "Certo. Pa-**PÉIS**: oxítona com o ditongo aberto *éi* seguido de *s* (Base VIII, 1º, d) (Aula 7, seção 2)."
     },
     {
      "x": "“Reféns” é paroxítona terminada em -ens e, por isso, leva acento.",
      "gab": "E",
-     "exp": "Errado. *Reféns* (re-**FÉNS**) é **oxítona** polissílaba terminada em *-ens*, e é essa a regra do acento agudo (Base VIII, 1º, c). As paroxítonas em *-ens* (*jovens, itens*) não levam acento."
+     "exp": "Errado. *Reféns* (re-**FÉNS**) é **oxítona** polissílaba terminada em *-ens*, e é essa a regra do acento agudo (Base VIII, 1º, c). As paroxítonas em *-ens* (*jovens, itens*) não levam acento (Aula 6, seção 2)."
     },
     {
-     "x": "“Herói” seguiria a regra de “heroico” e, portanto, não deveria ser acentuada.",
+     "x": "“Heroísmo” é acentuada por conter hiato com *i* tônico, e “herói”, por ser oxítona com ditongo aberto.",
+     "gab": "C",
+     "exp": "Certo. *He-ro-**ÍS**-mo*: *i* tônico com *s* depois de vogal. *He-**RÓI***: oxítona com o ditongo aberto *ói* (Aula 8, seção 1; Aula 7, seção 2)."
+    },
+    {
+     "x": "A grafia “herói” segue a regra de “heroico” e, por isso, dispensa o acento.",
      "gab": "E",
-     "exp": "Errado. A supressão do acento nos ditongos *éi/ói* vale só para **paroxítonas** (*heroico*). *Herói* é oxítona e mantém o acento."
+     "exp": "Errado. A supressão do acento nos ditongos *éi/ói* vale só para **paroxítonas** (*heroico*). *Herói* é oxítona e mantém o acento (Aula 7, seção 3)."
     }
    ],
    "ver": [
@@ -986,24 +997,24 @@
    "texto": "“A idéia de que o vôo seria suspenso não agradou aos passageiros que lêem o comunicado; eles vêem o problema com tranqüilidade.”",
    "itens": [
     {
-     "x": "“Idéia” passou a ser grafada “ideia”.",
-     "gab": "C",
-     "exp": "Certo. Paroxítona com ditongo tônico *ei*: sem acento (Base IX, 3º)."
-    },
-    {
      "x": "A grafia “vôo” foi mantida pelo Acordo.",
      "gab": "E",
-     "exp": "Errado. Passou a **voo**: supressão do circunflexo nos hiatos *oo* (Base IX, 8º)."
+     "exp": "Errado. Passou a **voo**: supressão do circunflexo nos hiatos *oo* (Base IX, 8º) (Aula 8, seção 4)."
+    },
+    {
+     "x": "“Idéia” passou a ser grafada “ideia”.",
+     "gab": "C",
+     "exp": "Certo. Paroxítona com ditongo tônico *ei*: sem acento (Base IX, 3º) (Aula 5, seção 4)."
     },
     {
      "x": "“Lêem” e “vêem” passaram a ser grafadas “leem” e “veem”, respectivamente.",
      "gab": "C",
-     "exp": "Certo. Base IX, 7º: prescinde-se do circunflexo nas formas verbais com *e* tônico em hiato com a terminação *-em*."
+     "exp": "Certo. Base IX, 7º: prescinde-se do circunflexo nas formas verbais com *e* tônico em hiato com a terminação *-em* (Aula 8, seção 4)."
     },
     {
      "x": "“Tranqüilidade” manteve o trema, que só foi suprimido em palavras de origem estrangeira.",
      "gab": "E",
-     "exp": "Errado. O trema foi **suprimido** das palavras portuguesas (Base XIV): *tranquilidade*. Ele permanece apenas em derivados de **nomes próprios estrangeiros** (*mülleriano*)."
+     "exp": "Errado. O trema foi **suprimido** das palavras portuguesas (Base XIV): *tranquilidade*. Ele permanece apenas em derivados de **nomes próprios estrangeiros** (*mülleriano*) (Aula 10, seção 4)."
     }
    ],
    "ver": [
@@ -1021,24 +1032,24 @@
    "texto": "O relatório inclui um álbum de gráficos, a análise de um tributo sobre automóveis e uma discussão sobre a vulnerabilidade de sistemas em que um vírus pode paralisar serviços essenciais; os especialistas consideram o texto útil para decisões futuras.",
    "itens": [
     {
-     "x": "“Álbum” e “vírus” recebem acento por serem paroxítonas terminadas em -um e -us, respectivamente.",
-     "gab": "C",
-     "exp": "Certo. Paroxítonas terminadas em *-um, -uns, -us* levam acento (Base IX, 2º, b)."
-    },
-    {
      "x": "“Automóveis” é acentuada por ser proparoxítona.",
      "gab": "E",
-     "exp": "Errado. Au-to-**MÓ**-veis é paroxítona terminada em *-eis* (plural de *automóvel*), e é essa a regra do acento."
+     "exp": "Errado. Au-to-**MÓ**-veis é paroxítona terminada em *-eis* (plural de *automóvel*), e é essa a regra do acento (Aula 5, seção 2)."
+    },
+    {
+     "x": "“Álbum” e “vírus” recebem acento por serem paroxítonas terminadas em -um e -us, respectivamente.",
+     "gab": "C",
+     "exp": "Certo. Paroxítonas terminadas em *-um, -uns, -us* levam acento (Base IX, 2º, b) (Aula 5, seção 2)."
     },
     {
      "x": "“Útil” é oxítona e, por isso, leva acento.",
      "gab": "E",
-     "exp": "Errado. Ú-til é **paroxítona** terminada em *-l*, e é essa terminação que exige o acento (Base IX, 2º, a)."
+     "exp": "Errado. Ú-til é **paroxítona** terminada em *-l*, e é essa terminação que exige o acento (Base IX, 2º, a) (Aula 5, seção 2)."
     },
     {
      "x": "“Análise” é acentuada por ser proparoxítona.",
      "gab": "C",
-     "exp": "Certo. A-**NÁ**-li-se: tônica na antepenúltima sílaba."
+     "exp": "Certo. A-**NÁ**-li-se: tônica na antepenúltima sílaba (Aula 4, seção 1)."
     }
    ],
    "ver": [
@@ -1056,24 +1067,24 @@
    "texto": "Os embaixadores querem pôr fim ao impasse, e o governo anunciou que vai pôr em prática um plano. A comissão pela qual passou o texto não pôde concluir a análise.",
    "itens": [
     {
-     "x": "“Pôr” leva circunflexo para distinguir-se da preposição “por”.",
-     "gab": "C",
-     "exp": "Certo. É um dos acentos diferenciais mantidos pelo Acordo (Base VIII, 3º)."
-    },
-    {
-     "x": "“Pela” deveria ser grafada “péla” para distinguir-se do substantivo.",
+     "x": "“Pela” é grafada “péla” para distinguir-se do substantivo.",
      "gab": "E",
-     "exp": "Errado. Os acentos diferenciais de *pela(s), pelo(s), polo(s)* e *para* foram suprimidos (Base IX, 9º)."
+     "exp": "Errado. Os acentos diferenciais de *pela(s), pelo(s), polo(s)* e *para* foram suprimidos (Base IX, 9º) (Aula 9, seção 1)."
     },
     {
      "x": "O acento de “pôr” estende-se aos derivados “compor” e “repor”.",
      "gab": "E",
-     "exp": "Errado. Os derivados não levam acento: são oxítonas terminadas em *-r*."
+     "exp": "Errado. Os derivados não levam acento: são oxítonas terminadas em *-r* (Aula 9, seção 2)."
     },
     {
-     "x": "“Pôde” é a única forma do verbo poder que recebe acento gráfico.",
+     "x": "“Pôr” leva circunflexo para distinguir-se da preposição “por”.",
      "gab": "C",
-     "exp": "Certo. O circunflexo de *pôde* distingue o pretérito perfeito (3ª pessoa do singular) do presente *pode* (Base IX, 6º, a). As demais formas não são acentuadas."
+     "exp": "Certo. É um dos acentos diferenciais mantidos pelo Acordo (Base VIII, 3º) (Aula 9, seção 2)."
+    },
+    {
+     "x": "“Pôde” é a única forma do verbo *poder* cujo acento é **diferencial**: distingue o pretérito perfeito de “pode”.",
+     "gab": "C",
+     "exp": "Certo. O circunflexo de *pôde* é o acento diferencial que distingue o pretérito perfeito do presente *pode* (Base IX, 6º, a; Aula 9, seção 2). Outras formas de *poder* só levam acento pelas regras gerais (*poderá*, oxítona em *-a*; *podíamos*, proparoxítona), e não por distinção entre palavras."
     }
    ],
    "ver": [
@@ -1089,24 +1100,24 @@
    "texto": "Foi facilmente aprovada a proposta, e somente depois, ao tomarem um cafezinho, os delegados comentaram o discurso do avô de um dos candidatos.",
    "itens": [
     {
-     "x": "“Facilmente” não é acentuada porque, nos advérbios em -mente, perde-se o acento do adjetivo de base.",
-     "gab": "C",
-     "exp": "Certo. Base XIII, 1º: *fácil → facilmente*."
-    },
-    {
      "x": "“Somente” mantém o acento do adjetivo “só”.",
      "gab": "E",
-     "exp": "Errado. Base XIII, 1º: *só → somente* (o acento desaparece)."
+     "exp": "Errado. Base XIII, 1º: *só → somente* (o acento desaparece) (Aula 10, seção 3)."
+    },
+    {
+     "x": "Em “avozinho”, derivado de “avô”, mantém-se o circunflexo da base.",
+     "gab": "E",
+     "exp": "Errado. Nos derivados com sufixo iniciado por *z*, o circunflexo (e o agudo) da base é **suprimido**: *avô → avozinho* (Base XIII, 2º) (Aula 10, seção 3)."
+    },
+    {
+     "x": "“Facilmente” não é acentuada porque, nos advérbios em -mente, perde-se o acento do adjetivo de base.",
+     "gab": "C",
+     "exp": "Certo. Base XIII, 1º: *fácil → facilmente* (Aula 10, seção 3)."
     },
     {
      "x": "“Cafezinho” é grafada sem acento porque o sufixo -zinho inicia-se por *z*.",
      "gab": "C",
-     "exp": "Certo. Base XIII, 2º: nos derivados com sufixo iniciado por *z*, suprimem-se o agudo e o circunflexo da base."
-    },
-    {
-     "x": "Em “avozinho”, derivado de “avô”, o circunflexo da base seria mantido.",
-     "gab": "E",
-     "exp": "Errado. Nos derivados com sufixo iniciado por *z*, o circunflexo (e o agudo) da base é **suprimido**: *avô → avozinho* (Base XIII, 2º)."
+     "exp": "Certo. Base XIII, 2º: nos derivados com sufixo iniciado por *z*, suprimem-se o agudo e o circunflexo da base (Aula 10, seção 3)."
     }
    ],
    "ver": [
