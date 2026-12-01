@@ -55,15 +55,15 @@ Autorização para uma tarefa não vale para a seguinte. Na dúvida, pare e perg
 
 As Skills apontam para os documentos de `docs/`; não repita o conteúdo deles nas Skills nem aqui.
 
-## Coordenação (papéis atuais e futuros agentes)
-- A **sessão principal** é a coordenadora: divide a tarefa, aciona as Skills (e, quando existirem, os agentes), consolida as entregas e é o
+## Coordenação (sessão principal e agentes)
+- A **sessão principal** é a coordenadora: divide a tarefa, aciona as Skills e os agentes, consolida as entregas e é o
   único ponto de contato com o usuário. Não há agente coordenador separado.
-- Futuro agente **`cacd-conteudo`**: produção didática (`cacd-nova-unidade`, `cacd-fontes-oficiais`). Faz **só a revisão inicial** do próprio
+- Agente **`cacd-conteudo`** (`.claude/agents/cacd-conteudo.md`): produção didática (`cacd-nova-unidade`, `cacd-fontes-oficiais`). Faz **só a revisão inicial** do próprio
   trabalho e **pode criar os testes unitários específicos da unidade** (`tests/unit/aula-<unidade>.test.js`).
-- Futuro agente **`chancelaria-engenharia`**: parte técnica e integração (`chancelaria-integracao`). **Revisa, executa e valida** os testes unitários
+- Agente **`chancelaria-engenharia`** (`.claude/agents/chancelaria-engenharia.md`): parte técnica e integração (`chancelaria-integracao`). **Revisa, executa e valida** os testes unitários
   criados pelo `cacd-conteudo`, cria e mantém os testes E2E (inclusive os da unidade) e executa a suíte completa antes da integração.
 - A **revisão pedagógica final** (`cacd-revisao-pedagogica`) é uma etapa independente, nunca feita por quem redigiu a unidade.
-- Enquanto os agentes não existirem, a sessão principal executa os papéis, mantendo as mesmas etapas e a mesma separação entre redação e revisão.
+- Se um agente não puder ser acionado, a sessão principal executa o papel dele, mantendo as mesmas etapas e a mesma separação entre redação e revisão.
 
 ### Responsáveis por diretório
 | Caminho | Responsável |
