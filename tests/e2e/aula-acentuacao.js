@@ -5,6 +5,7 @@ const H = require('./helpers'); const { check } = H;
 const U = 'lp-acentuacao', sel = id => `[id="pg_${id}"]`;
 const prog = p => p.evaluate(() => JSON.parse(localStorage.getItem('programa_progresso')) || []);
 const abrirUnidade = async p => { await H.ir(p, 'programa'); await p.waitForSelector('.pg-disc'); await p.click('.pg-disc:has-text("Língua Portuguesa") .pg-disc-main'); await H.sleep(250); };
+const idxCerta = (pg, id) => pg.evaluate(i => auCache.aulas['lp-acentuacao/a13'].exercicios.find(q => q.id === i).gab.charCodeAt(0) - 65, id);   // o gabarito é embaralhado: nunca fixe a posição
 const pctLP = p => p.evaluate(() => { const d = pgDados.disciplinas.find(x => x.id === 'lp'); return pgContar(pgFolhasDisc(d, 0)).pct + '/' + pgContar(pgFolhasDisc(d, 0)).c.join(','); });
 
 (async () => {
@@ -78,10 +79,11 @@ const pctLP = p => p.evaluate(() => { const d = pgDados.disciplinas.find(x => x.
   const ex = await p.evaluate(() => ({ abas: [...document.querySelectorAll('.au-aba')].map(a => a.querySelector('b').textContent), q: document.querySelectorAll('.au-q').length, origem: document.querySelector('.au-fonte').innerText }));
   check(ex.abas.join() === 'Básico,Intermediário,Avançado,Nível CACD' && ex.q === 14 && /autorais/.test(ex.origem) && /Nenhuma é questão oficial/.test(ex.origem), 'quatro níveis; básico com 14 questões; origem autoral declarada', JSON.stringify([ex.abas, ex.q]));
   check(await p.locator('.au-q .au-autoral').count() === 14, 'cada questão traz a etiqueta "autoral"');
-  await p.click('#auq_b01 .au-op >> nth=1'); await H.sleep(150);
+  const certaB01 = await idxCerta(p, 'b01'), erradaB01 = certaB01 === 1 ? 0 : 1;
+  await p.click(`#auq_b01 .au-op >> nth=${erradaB01}`); await H.sleep(150);
   const fb1 = await p.evaluate(() => ({ cls: document.querySelector('#auq_b01 .au-fb').className, txt: document.querySelector('#auq_b01 .au-fb').innerText, certa: document.querySelector('#auq_b01 .au-op.certa .au-op-l').textContent, errada: document.querySelectorAll('#auq_b01 .au-op.errada').length, travado: document.querySelectorAll('#auq_b01 .au-op:disabled').length }));
-  check(/no/.test(fb1.cls) && /Você errou/.test(fb1.txt) && fb1.certa === 'A' && fb1.errada === 1 && fb1.travado === 4 && /oxítonas/.test(fb1.txt), 'resposta errada: feedback claro, gabarito marcado, alternativas travadas e explicação', fb1.txt.slice(0, 120));
-  await p.click('#auq_b02 .au-op >> nth=2'); await H.sleep(150);
+  check(/no/.test(fb1.cls) && /Você errou/.test(fb1.txt) && fb1.certa === String.fromCharCode(65 + certaB01) && fb1.errada === 1 && fb1.travado === 4 && /oxítonas/.test(fb1.txt), 'resposta errada: feedback claro, gabarito marcado, alternativas travadas e explicação', fb1.txt.slice(0, 120));
+  await p.click(`#auq_b02 .au-op >> nth=${await idxCerta(p, 'b02')}`); await H.sleep(150);
   check(await p.locator('#auq_b02 .au-fb.ok').innerText().then(t => /Você acertou/.test(t)), 'resposta certa: feedback "Você acertou"');
   const placar = async () => (await p.locator('.au-placar').textContent()).replace(/\s+/g, ' ');
   check(/2 de 14 respondidas/.test(await placar()) && /1 certas/.test(await placar()), 'placar do nível: 2 de 14 respondidas, 1 certa', await placar());
@@ -123,7 +125,7 @@ const pctLP = p => p.evaluate(() => { const d = pgDados.disciplinas.find(x => x.
     r = await w();
     const ops = await q.evaluate(() => [...document.querySelectorAll('#auq_b01 .au-op')].map(e => e.getBoundingClientRect().height));
     check(r.sw <= r.w && ops.every(h => h >= 44), 'exercícios sem rolagem horizontal; alternativas ≥ 44 px', JSON.stringify([r, ops]));
-    await q.click('#auq_b01 .au-op >> nth=0'); await H.sleep(150);
+    await q.click(`#auq_b01 .au-op >> nth=${await idxCerta(q, 'b01')}`); await H.sleep(150);
     check(await q.locator('#auq_b01 .au-fb.ok').isVisible() && (await w()).sw <= (await w()).w, 'feedback de acerto visível no celular, sem estourar a largura');
     await q.click('.au-aba:has-text("Nível CACD")'); await H.sleep(200);
     check((await w()).sw <= (await w()).w && await q.locator('.au-texto').first().isVisible(), 'nível CACD (texto + itens C/E) legível no celular');
