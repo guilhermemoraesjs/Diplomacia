@@ -62,7 +62,7 @@ const status = (p, k) => p.evaluate(k => (JSON.parse(localStorage.getItem('progr
   await p.click('.chip:text-is("Estudados")'); await H.sleep(150);
   const nEst = await p.locator('.pg-st.st2').count(); const nVis = await p.locator('.pg-st').count();
   check(nEst === 9 && nVis === 9, 'filtro "Estudados" mostra só os 9 itens marcados', nEst + '/' + nVis);
-  await p.click('.chip:text-is("Todos")');
+  await p.click('.chip:text-is("Tudo")');
 
   console.log('\n[Persistência e sincronização]');
   await H.recarregar(p); await H.ir(p, 'programa'); await p.waitForSelector('.pg-disc');
@@ -83,7 +83,7 @@ const status = (p, k) => p.evaluate(k => (JSON.parse(localStorage.getItem('progr
   await p.click('.pg-chips .chip:has-text("1ª fase")'); await H.sleep(150);
   const f1 = await p.evaluate(() => [...document.querySelectorAll('.pg-disc .pg-disc-nome')].map(e => e.textContent.trim()));
   check(f1.includes('História Mundial') && !f1.includes('Língua Espanhola ou Francesa') && f1.length === 8, 'filtro 1ª fase: História Mundial aparece; idioma adicional some', f1.join('|'));
-  await p.click('.pg-chips .chip:has-text("Todas as fases")'); await H.sleep(100);
+  await p.click('.pg-chips .chip:text-is("Qualquer fase")'); await H.sleep(100);
   await abrirDisc(p, 'Língua Inglesa');
   const ing = await p.evaluate(() => ({ segs: [...document.querySelectorAll('.pg-seg')].map(e => e.textContent.trim().slice(0, 7)), n: document.querySelectorAll('.pg-no.n1').length }));
   check(ing.n === 4 && ing.segs.join() === '1ª fase,2ª fase', 'Língua Inglesa mostra os itens da 1ª fase e os da 2ª fase separadamente', JSON.stringify(ing));

@@ -109,7 +109,7 @@ function pgHtmlInicio() {
     <div class="pg-resumo-topo"><div><div class="pg-pct" id="pgPctGeral">${geral.pct}<small>%</small></div><div class="pg-sub">${fase ? 'da ' + fase + 'ª fase' : 'do programa'} estudado ou revisado</div></div>
     <div class="pg-resumo-det"><div class="pg-leg">${PG_ST.slice().reverse().map(s => `<span class="pg-leg-i"><i class="pg-dot ${s.cls}"></i><b>${geral.c[s.k]}</b> ${s.nome.toLowerCase()}${s.k === 0 ? 's' : ''}</span>`).join('')}</div>
     <div class="pg-sub">${geral.t} unidades de estudo nas disciplinas consideradas${pgIdioma() ? '' : ' (escolha seu idioma adicional para incluí-lo)'}</div></div></div>${pgBarra(geral)}</section>`;
-  const filtros = `<div class="pg-filtros"><div class="pg-chips" role="group" aria-label="Filtrar por fase">${chipF(0, 'Todas as fases')}${chipF(1, '1ª fase')}${chipF(2, '2ª fase')}</div>
+  const filtros = `<div class="pg-filtros"><div class="pg-chips" role="group" aria-label="Filtrar por fase">${chipF(0, 'Qualquer fase')}${chipF(1, '1ª fase')}${chipF(2, '2ª fase')}</div>
     <div class="pg-busca"><input type="search" id="pgBusca" value="${escHtml(pgUI.busca)}" placeholder="Buscar assunto ou número" aria-label="Buscar no programa" oninput="programaBuscar(this.value)" autocomplete="off"></div></div>`;
   let corpo;
   if (busca) corpo = pgHtmlResultados(busca);
@@ -158,8 +158,8 @@ function pgHtmlDisciplina(d) {
   return `<div class="pg-voltar"><button class="btn ghost small" onclick="programaVoltar()">${icon('chevron-left', 14)} Programa</button><span class="pg-sub">Programa › ${escHtml(d.nome)}</span></div>
     <header class="pg-disc-topo" style="--dc:${d.cor}"><div><h2><i class="pg-cdot"></i>${escHtml(d.nome)}</h2><p class="pg-sub">${escHtml(d.cabecalho)} · ${d.segmentos.reduce((a, s) => a + s.eixos.length, 0)} eixos · ${d.id === 'li' ? '' : ''}Anexo III</p></div>
       <div class="pg-disc-prog"><div class="pg-pct sm">${r.pct}<small>%</small></div>${pgBarra(r)}<div class="pg-leg sm">${PG_ST.slice().reverse().map(s => `<span class="pg-leg-i"><i class="pg-dot ${s.cls}"></i>${r.c[s.k]}</span>`).join('')}<span class="pg-sub">de ${r.t} itens</span></div></div></header>
-    <div class="pg-filtros"><div class="pg-chips" role="group" aria-label="Filtrar por situação">${chipS('todos', 'Todos')}${chipS('pendente', 'Ainda não estudados')}${chipS('1', 'Estudando')}${chipS('2', 'Estudados')}${chipS('3', 'Revisados')}</div>
-      <div class="pg-chips" role="group" aria-label="Filtrar por fase">${chipF(0, 'Todas as fases')}${chipF(1, '1ª fase')}${chipF(2, '2ª fase')}</div></div>
+    <div class="pg-filtros"><div class="pg-chips" role="group" aria-label="Filtrar por situação">${chipS('todos', 'Tudo')}${chipS('pendente', 'Ainda não estudados')}${chipS('1', 'Estudando')}${chipS('2', 'Estudados')}${chipS('3', 'Revisados')}</div>
+      <div class="pg-chips" role="group" aria-label="Filtrar por fase">${chipF(0, 'Qualquer fase')}${chipF(1, '1ª fase')}${chipF(2, '2ª fase')}</div></div>
     <div class="pg-filtros"><div class="pg-busca"><input type="search" id="pgBusca" value="${escHtml(pgUI.busca)}" placeholder="Buscar nesta disciplina" aria-label="Buscar nesta disciplina" oninput="programaBuscar(this.value)" autocomplete="off"></div>
       <div class="pg-acoes"><button class="btn ghost small" onclick="programaExpandirTudo()">Expandir tudo</button><button class="btn ghost small" onclick="programaRecolherTudo()">Recolher tudo</button></div></div>
     ${corpo}${vazio}`;
