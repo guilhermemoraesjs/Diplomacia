@@ -15,7 +15,7 @@
       "blocos": [
         { "t": "p", "x": "As oxítonas têm a tônica na **última** sílaba. O Acordo trata junto as oxítonas (de duas ou mais sílabas) e os monossílabos tônicos, porque a lógica é a mesma. A regra principal:" },
         { "t": "regra", "titulo": "Oxítonas e monossílabos tônicos em -a, -e, -o", "cond": "Levam acento as oxítonas e os monossílabos tônicos terminados em **a, e, o**, seguidos ou não de **s**. O acento é **agudo** se a vogal é aberta e **circunflexo** se é fechada.", "ex": ["está|es-TÁ", "estás|es-TÁS", "já|JÁ", "olá|o-LÁ", "até|a-TÉ", "é|É", "és|ÉS", "olé|o-LÉ", "pontapé|pon-ta-PÉ", "avó|a-VÓ", "avós|a-VÓS", "dominó|do-mi-NÓ", "paletó|pa-le-TÓ", "só|SÓ", "sofá|so-FÁ", "café|ca-FÉ", "jacaré|ja-ca-RÉ", "cipó|ci-PÓ", "maracujá|ma-ra-cu-JÁ", "cortês|cor-TÊS", "dê|DÊ", "dês|DÊS", "lê|LÊ", "lês|LÊS", "português|por-tu-GUÊS", "você|vo-CÊ", "avô|a-VÔ", "avôs|a-VÔS", "pôs|PÔS", "robô|ro-BÔ", "bebê|be-BÊ", "purê|pu-RÊ", "crê|CRÊ", "vê|VÊ", "metrô|me-TRÔ", "judô|ju-DÔ"], "obs": "Base VIII, 1º, a e 2º, a. Agudo: está, estás, já, olá; até, é, és, olé, pontapé; avó, dominó, paletó, só. Circunflexo: cortês, dê, dês, lê, lês, português, você; avô, pôs, robô." },
-        { "t": "divergencia", "x": "Em **poucas oxítonas em -e tônico**, em geral vindas do francês, a vogal ora é aberta, ora fechada nas pronúncias cultas, e o Acordo admite **agudo ou circunflexo** (Base VIII, 1º, a, obs.): *bebê/bebé, bidê/bidé, purê/puré, crochê/croché, guichê/guiché*. Em prova brasileira, adote a forma do VOLP: **bebê, purê, guichê**. Também são admitidas *judô* a par de *judo* e *metrô* a par de *metro*." },
+        { "t": "divergencia", "x": "Em **poucas oxítonas em -e tônico**, em geral vindas do francês, a vogal ora é aberta, ora fechada nas pronúncias cultas, e o Acordo admite **agudo ou circunflexo** (Base VIII, 1º, a, obs.): *bebê/bebé, bidê/bidé, purê/puré, crochê/croché, guichê/guiché*. O VOLP registra as **duas** grafias de cada par; neste curso adotamos as formas com circunflexo: **bebê, purê, guichê**. Também são admitidas *judô* a par de *judo* e *metrô* a par de *metro*." },
         { "t": "p", "x": "**Escolher o sinal:** pergunte-se como você pronuncia a vogal final. *Café, olá, avó* têm vogal aberta (agudo). *Você, avô, robô, cortês* têm vogal fechada (circunflexo). Na prática: o **a** tônico final é sempre agudo (*já, olá, sofá*), e só o **e** e o **o** alternam entre agudo e circunflexo (*avó/avô*, *é/ê*)." }
       ]
     },
@@ -24,6 +24,7 @@
       "titulo": "Oxítonas terminadas em -em e -ens",
       "blocos": [
         { "t": "regra", "titulo": "Oxítonas de duas ou mais sílabas em -em e -ens", "cond": "Levam acento agudo as oxítonas **polissílabas** terminadas em **-em** ou **-ens**.", "ex": ["também|tam-BÉM", "armazém|ar-ma-ZÉM", "ninguém|nin-GUÉM", "porém|po-RÉM", "alguém|al-GUÉM", "vintém|vin-TÉM", "refém|re-FÉM", "parabéns|pa-ra-BÉNS", "armazéns|ar-ma-ZÉNS", "haréns|ha-RÉNS", "reféns|re-FÉNS", "convém|con-VÉM", "detém|de-TÉM", "mantém|man-TÉM", "contém|con-TÉM", "advém|ad-VÉM", "provém|pro-VÉM", "intervém|in-ter-VÉM", "obtém|ob-TÉM", "entretém|en-tre-TÉM", "retém|re-TÉM"], "obs": "Base VIII, 1º, c: acém, detém, deténs, entretém, entreténs, harém, haréns, porém, provém, provéns, também. Os compostos de **ter** e **vir** no singular (contém, convém, mantém) levam agudo; no **plural**, levam circunflexo (**contêm, convêm, mantêm**), caso especial da Aula 9." },
+        { "t": "p", "x": "**Plural das oxítonas em -em.** O plural de uma oxítona polissílaba terminada em **-em** é feito em **-ens**: *refém → reféns*, *armazém → armazéns*, *harém → haréns*. A palavra continua oxítona polissílaba, agora em *-ens*, e o acento agudo **permanece** (Base VIII, 1º, c). Não generalize para outras terminações em *-m*: *ruim → ruins*, por exemplo, não leva acento (Aula 8, seção 2)." },
         { "t": "regra", "titulo": "Monossílabos em -em e -ens: sem acento", "cond": "Os **monossílabos** terminados em -em ou -ens **não** levam acento.", "ex": [], "nao": ["bem|BEM", "tem|TEM", "sem|SEM", "quem|QUEM", "cem|CEM", "bens|BENS", "tens|TENS", "vens|VENS"], "obs": "A regra do -em/-ens vale só para as **polissílabas**. Compare: *tem* (sem acento) × *também* (com acento); *bem* × *ninguém*." }
       ]
     },
@@ -67,13 +68,7 @@
         ] },
         { "t": "palavras", "rotulo": "Monossílabos tônicos acentuados", "itens": ["lá|LÁ", "cá|CÁ", "pá|PÁ", "má|MÁ", "mês|MÊS", "três|TRÊS", "pé|PÉ", "fé|FÉ", "pó|PÓ", "nó|NÓ", "dó|DÓ", "nós|NÓS", "ré|RÉ", "sós|SÓS"] },
         { "t": "h", "x": "O caso de *quê* e dos “porquês”" },
-        { "t": "p", "x": "**Quê** é monossílabo tônico terminado em *e*: leva **circunflexo**. Em outras funções, **que** é átono (conjunção ou pronome relativo) e não leva acento. Isso explica o acento nos “porquês”:" },
-        { "t": "tabela", "cab": ["Forma", "Quando usar", "Exemplo"], "linhas": [
-          ["**por que**", "em perguntas (diretas ou indiretas) e com o sentido de *por qual motivo* ou *pelo qual*, sem estar no fim da frase", "**Por que** você saiu? / Não sei **por que** saiu."],
-          ["**por quê**", "no fim da frase (o *quê* fica tônico)", "Você saiu **por quê**?"],
-          ["**porque**", "conjunção causal ou explicativa", "Saiu **porque** quis."],
-          ["**porquê**", "substantivo (= *o motivo*), com determinante", "Ninguém sabe o **porquê**."]
-        ], "leg": "O que importa para a acentuação: **quê** (final de frase ou em *porquê*, substantivo) é tônico e leva circunflexo; **que** (conjunção/pronome) é átono e não leva." },
+        { "t": "p", "x": "**Quê** é monossílabo tônico terminado em *e*: leva **circunflexo** (*Você saiu por quê?*). Em outras funções, **que** é átono (conjunção ou pronome relativo) e não leva acento. Para a acentuação, é só isso: o emprego de *por que*, *por quê*, *porque* e *porquê* será aprofundado na unidade de Ortografia." },
         { "t": "resolvido", "titulo": "Justifique: *também*, *armazéns*, *vovó*, *vocês*, *tem*, *caju*", "enunciado": "Para cada palavra, diga se leva acento e por quê.", "passos": [
           "***também*** (tam-**BÉM**): oxítona **polissílaba** em **-em**: agudo.",
           "***armazéns*** (ar-ma-**ZÉNS**): oxítona em **-ens**: agudo.",

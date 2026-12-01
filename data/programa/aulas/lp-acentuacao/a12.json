@@ -35,7 +35,7 @@
           ["", "Termina em **ei(s), i(s)**", "**Sim**", "jóquei, amáveis, lápis, júri"],
           ["", "Termina em **um, uns, us, on(s)**", "**Sim**", "álbum, vírus, próton"],
           ["", "Termina em **a, e, o, as, es, os, am, em, ens**", "**Não**", "casa, jovem, jovens, imagem"],
-          ["", "Ditongo tônico **ei, oi** (terminadas em vogal)", "**Não**", "ideia, heroico, jiboia"],
+          ["", "Ditongo tônico **ei, oi** (paroxítonas terminadas em vogal, com ou sem **s**)", "**Não**", "ideia, heroico, jiboia"],
           ["**Oxítona** / **monossílabo tônico**", "Termina em **a, e, o** (com ou sem **s**)", "**Sim**", "café, vovó, você, já, mês, pôs"],
           ["", "Polissílaba em **-em, -ens**", "**Sim**", "também, armazéns, parabéns"],
           ["", "Ditongo aberto **éi, éu, ói**", "**Sim**", "papéis, chapéu, herói, céu"],
@@ -51,7 +51,7 @@
       "blocos": [
         { "t": "tabela", "cab": ["Situação", "Acento", "Exemplos"], "linhas": [
           ["i/u **tônico**, depois de outra vogal, **sozinho** na sílaba (ou só com **s**)", "**Agudo**", "saída, saúde, baú, país, juízes, raízes"],
-          ["i/u tônico que forma sílaba com **l, m, n, r, z, nh**", "Não", "ruim, juiz, raiz, paul, sair, rainha, moinho"],
+          ["i/u tônico seguido de **l, m, n, r, z** ou **nh** (a consoante “segura” o i/u, por convenção do Acordo)", "Não", "ruim, juiz, raiz, paul, sair, rainha, moinho"],
           ["i/u tônico depois de **ditongo**, em **paroxítona**", "Não", "feiura, baiuca"],
           ["i/u tônico depois de ditongo, **oxítona** em final de palavra ou com **s**", "**Agudo**", "Piauí, teiú, teiús"],
           ["Ditongo tônico **iu/ui** depois de vogal", "Não", "caiu, saiu, construiu, distraiu"],
@@ -66,7 +66,7 @@
         { "t": "tabela", "cab": ["Tema", "Regra", "Exemplos"], "linhas": [
           ["Trema", "Suprimido (exceto derivados de nomes estrangeiros)", "tranquilo, frequente; mülleriano"],
           ["Diferenciais suprimidos", "Sem acento", "para, pela, pelo, polo, pera"],
-          ["Diferenciais mantidos", "Obrigatórios: **pôr** (×por), **pôde** (×pode). Facultativos: **fôrma**, **dêmos**", "Vou pôr o livro por você. / Ontem ele pôde."],
+          ["Diferenciais mantidos", "Obrigatórios: **pôr** (×por), **pôde** (×pode). Facultativos: **fôrma**, **dêmos**. Além deles, o circunflexo de **têm/vêm** (veja a linha seguinte)", "Vou pôr o livro por você. / Ontem ele pôde."],
           ["têm / vêm", "3ª pessoa do plural, com circunflexo; singular sem acento", "ele tem, eles têm; ele vem, eles vêm"],
           ["Compostos de ter/vir", "Singular: agudo; plural: circunflexo", "contém / contêm, mantém / mantêm"],
           ["veem × vêm", "*Ver*: sem acento; *vir*: com circunflexo", "eles veem; eles vêm"],

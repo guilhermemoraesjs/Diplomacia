@@ -13,7 +13,7 @@
   "desdobramento": "lp.1.1.d1",
   "desdobramentoTexto": "ortografia, acentuação e pontuação",
   "recorte": "acentuação gráfica",
-  "aviso": "Esta unidade cobre somente a acentuação gráfica. Ortografia, pontuação e legibilidade (também parte do item 1.1) terão unidades próprias, por isso a situação do item oficial no Programa não é alterada automaticamente."
+  "aviso": "Esta unidade cobre somente a acentuação gráfica. Ortografia, pontuação e legibilidade (também parte do item 1.1) terão unidades próprias, por isso a situação do item oficial no Programa não é alterada automaticamente. A crase (Base XII, acento grave) também não é ensinada aqui: planejamos tratá-la na futura unidade de Morfossintaxe (item lp.1.2 do edital, que não a cita expressamente), junto com a regência."
  },
  "aulas": [
   {
@@ -123,7 +123,8 @@
     "onde": "PDF publicado pela Academia Brasileira de Letras",
     "url": "https://www.academia.org.br/sites/default/files/conteudo/o_acordo_ortogr_fico_da_lngua_portuguesa_anexoi_e_ii.pdf",
     "sha256": "db6c0e9331cafc5b05dcc992df8a4f3ac1357c30c2268669068abebc11479f95",
-    "uso": "Fonte principal das regras: Bases VII (ditongos), VIII (oxítonas), IX (paroxítonas), X (i e u tônicos), XI (proparoxítonas), XII (acento grave), XIII (supressão de acentos em derivados) e XIV (trema)."
+    "uso": "Fonte principal das regras: Bases VII (ditongos), VIII (oxítonas), IX (paroxítonas), X (i e u tônicos), XI (proparoxítonas), XIII (supressão de acentos em derivados) e XIV (trema). A Base XII (acento grave, crase) foi lida, mas está fora do recorte: planejamos tratá-la na futura unidade de Morfossintaxe (lp.1.2); o edital não a cita expressamente. O Anexo II é a Nota explicativa do próprio Acordo, que não deve ser confundida com a Nota explicativa da Comissão da ABL sobre o VOLP (fonte abaixo).",
+    "acesso": "01/12/2026"
    },
    {
     "id": "decreto",
@@ -131,22 +132,25 @@
     "onde": "cópia publicada pela Academia Brasileira de Letras",
     "url": "https://www.academia.org.br/sites/default/files/conteudo/decreto_nss6583.pdf",
     "sha256": "00148e9f11ea36bc63c85c6b8a79cef1423c58b79077297210c5bfd6b2bc9228",
-    "uso": "Texto original do decreto e do Acordo (considerandos, Art. 1º e Art. 2º, que previa transição até 31/12/2012)."
+    "uso": "Texto original do decreto e do Acordo (considerandos, Art. 1º e Art. 2º, que previa transição até 31/12/2012).",
+    "acesso": "01/12/2026"
    },
    {
     "id": "nota-volp",
-    "titulo": "Nota explicativa da Comissão de Lexicologia e Lexicografia da ABL sobre os procedimentos da 5ª edição do VOLP",
+    "titulo": "Nota explicativa da Comissão de Lexicologia e Lexicografia da ABL sobre os procedimentos da 5ª edição do VOLP (não é o Anexo II do Acordo)",
     "onde": "PDF publicado pela Academia Brasileira de Letras",
     "url": "https://www.academia.org.br/sites/default/files/conteudo/nota_explicativa.pdf",
     "sha256": "d2ebed9e04d0ff04e368ac10dd8cdc4cdf0a2b9ae358c249ecff2968198d7268",
-    "uso": "Interpretações do VOLP além do texto do Acordo (Méier e destróier, herôon, paroxítonas em -om, arguí) e contexto histórico dos acentos diferenciais."
+    "uso": "Interpretações do VOLP além do texto do Acordo (Méier e destróier, herôon, paroxítonas em -om, arguí) e contexto histórico dos acentos diferenciais.",
+    "acesso": "01/12/2026"
    },
    {
     "id": "volp",
-    "titulo": "Vocabulário Ortográfico da Língua Portuguesa (VOLP), consulta online",
+    "titulo": "Vocabulário Ortográfico da Língua Portuguesa (VOLP), 6ª edição (online)",
     "onde": "Academia Brasileira de Letras, https://www.academia.org.br/nossa-lingua/busca-no-vocabulario",
     "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario",
-    "uso": "Conferência palavra por palavra de toda a grafia usada nas aulas (arquivo verificacao-volp.json, gerado por scripts/aulas/verificar-volp.js). Consulta feita em 01/12/2026."
+    "uso": "Conferência palavra por palavra de toda a grafia usada nas aulas (arquivo verificacao-volp.json, gerado por scripts/aulas/verificar-volp.js). Consulta feita em 01/12/2026. Atenção: nos estados “lema” e “flexão”, o snapshot confirma o verbete-base (ex.: o verbo, o singular), e não a forma flexionada em si. Consulta pontual, também em 01/12/2026 (VOLP online, busca de palavras), fora do arquivo verificacao-volp.json, que não foi regenerado: registram-se as duas grafias de bebé/bebê, puré/purê, guiché/guichê, bidé/bidê e croché/crochê; harém, armazém, refém, feiura e baiuca constam como verbetes; não retornaram entrada própria os plurais armazéns, reféns e haréns nem amámos; hifens também não retorna como entrada própria (consta como plural na entrada de hífen); académico e económico não aparecem (o VOLP registra acadêmico e econômico).",
+    "acesso": "01/12/2026"
    },
    {
     "id": "volp-nota-6",
@@ -154,14 +158,16 @@
     "onde": "PDF publicado pela Academia Brasileira de Letras",
     "url": "https://www.academia.org.br/sites/default/files/publicacoes/arquivos/nota_editorial_da_6.a_edicao_ok.pdf",
     "sha256": "6f2914d06adef9ea8c212a4305111d209bb9f7e0aea6a9a5f635d94a4fef2195",
-    "uso": "Descrição da 6ª edição (382 mil entradas) e reafirmação dos princípios da 5ª edição."
+    "uso": "Descrição da 6ª edição (382 mil entradas) e reafirmação dos princípios da 5ª edição.",
+    "acesso": "01/12/2026"
    },
    {
     "id": "decreto-7875",
     "titulo": "Decreto nº 7.875, de 27 de dezembro de 2012, que altera o Decreto nº 6.583/2008",
     "onde": "Câmara dos Deputados, Legislação Informatizada (publicação original; DOU Seção 1, 28/12/2012, p. 9)",
     "url": "https://www2.camara.leg.br/legin/fed/decret/2012/decreto-7875-27-dezembro-2012-774846-publicacaooriginal-138478-pe.html",
-    "uso": "Ato que prorrogou o período de transição: nova redação do parágrafo único do Art. 2º do Decreto nº 6.583/2008 (1º/01/2009 a 31/12/2015, com coexistência das normas). Entra em vigor na data da publicação."
+    "uso": "Ato que prorrogou o período de transição: nova redação do parágrafo único do Art. 2º do Decreto nº 6.583/2008 (1º/01/2009 a 31/12/2015, com coexistência das normas). Entra em vigor na data da publicação.",
+    "acesso": "01/12/2026"
    },
    {
     "id": "decreto-6583-atual",
@@ -169,42 +175,47 @@
     "onde": "Câmara dos Deputados, Legislação Informatizada (PDF); a página de dados da norma registra, em “Vide Norma(s)”, a alteração pelo Decreto nº 7.875/2012",
     "url": "https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6583-29-setembro-2008-581372-normaatualizada-pe.pdf",
     "sha256": "455506a8923796e257f261a02f1f14ad304e0bbb8f6b90d2ac72072ef008e3aa",
-    "uso": "Confirma que a única alteração listada é a do parágrafo único do Art. 2º (“redação dada pelo Decreto nº 7.875, de 27/12/2012”)."
+    "uso": "Confirma que a única alteração listada é a do parágrafo único do Art. 2º (“redação dada pelo Decreto nº 7.875, de 27/12/2012”).",
+    "acesso": "01/12/2026"
    },
    {
     "id": "decreto-6586",
     "titulo": "Decreto nº 6.586, de 29 de setembro de 2008, que dispõe sobre a implementação do Acordo Ortográfico",
     "onde": "Câmara dos Deputados, Legislação Informatizada (publicação original; DOU Seção 1, 30/09/2008, p. 9)",
     "url": "https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6586-29-setembro-2008-581389-publicacaooriginal-104158-pe.html",
-    "uso": "Ato complementar: providências do MEC, MinC e MRE para o vocabulário ortográfico comum e regra para os livros escolares distribuídos pelo MEC (Art. 1º e 2º). Não trata dos demais usos da ortografia."
+    "uso": "Ato complementar: providências do MEC, MinC e MRE para o vocabulário ortográfico comum e regra para os livros escolares distribuídos pelo MEC (Art. 1º e 2º). Não trata dos demais usos da ortografia.",
+    "acesso": "01/12/2026"
    }
   ],
   "indicadas": [
    {
     "titulo": "BECHARA, Evanildo. Moderna gramática portuguesa.",
-    "nota": "Indicada para aprofundamento. Não foi consultada diretamente nesta produção."
+    "nota": "Indicada para aprofundamento. Não foi consultada diretamente nesta produção. Referência incompleta (edição, editora e ano não conferidos)."
    },
    {
     "titulo": "CUNHA, Celso; CINTRA, Lindley. Nova gramática do português contemporâneo.",
-    "nota": "Indicada para aprofundamento. Não foi consultada diretamente nesta produção."
+    "nota": "Indicada para aprofundamento. Não foi consultada diretamente nesta produção. Referência incompleta (edição, editora e ano não conferidos)."
    },
    {
     "titulo": "CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa.",
-    "nota": "Indicada para aprofundamento. Não foi consultada diretamente nesta produção."
+    "nota": "Indicada para aprofundamento. Não foi consultada diretamente nesta produção. Referência incompleta (edição, editora e ano não conferidos)."
    }
   ],
   "divergencias": [
    "Terminações átonas como -ia e -ue (história, tênue): o Acordo as chama de ditongos crescentes; algumas gramáticas as tratam como hiato. Para acentuar, o resultado é o mesmo (Aula 2).",
    "Timbre de e e o antes de m/n: o Acordo admite agudo ou circunflexo conforme a pronúncia culta (Base XI, 3º); o curso adota a forma brasileira do VOLP (econômico, gênero, tênis).",
-   "Acentos facultativos: fôrma/forma, dêmos/demos, amámos (variantes que não se usam no Brasil) e bebê/bebé, purê/puré (o curso adota a forma do VOLP).",
+   "Acentos facultativos e grafias duplas: o Acordo admite fôrma/forma e dêmos/demos (Base IX, 6º, b), amámos/amamos (Base IX, 4º, facultativo) e, em poucas oxítonas em -e, bebê/bebé, purê/puré, guichê/guiché. O VOLP registra as duas grafias de cada par em -e (bebê/bebé, purê/puré, guichê/guiché, bidê/bidé, crochê/croché); o curso adota as formas bebê, purê e guichê e usa amamos nos dois tempos.",
    "O VOLP adota interpretações que vão além do texto do Acordo (Nota explicativa da 5ª ed.): Méier e destróier, herôon, paroxítonas em -om e arguí (Aulas 5 e 8).",
-   "Plural de hífen: o VOLP registra hifens e hífenes; hífens, de uso corrente, não consta como plural registrado (Aulas 5 e 11)."
+   "Plural de hífen: o VOLP registra hifens e hífenes; hífens, de uso corrente, não consta como plural registrado (Aulas 5 e 11).",
+   "Data do Acordo: a Nota editorial da 6ª edição do VOLP informa que o Acordo foi aprovado em Lisboa em 12/10/1990 pelas Academias e delegações; o Decreto nº 6.583/2008 registra a assinatura em Lisboa em 16/12/1990. A unidade usa 16/12/1990 (ato governamental citado no decreto) e não afirma a data de 12/10/1990 como assinatura.",
+   "Erro de impressão no texto do Acordo (Base VIII, 1º, a, obs.): aparece “guichê ou guichê”, repetido; pelo contexto e pelo VOLP, o par é guiché/guichê. A unidade usa o par guichê/guiché."
   ],
   "limitacoes": "Não foram consultados manuais de redação oficiais nem as gramáticas indicadas. A explicação, os exemplos e as questões são originais e se apoiam no texto do Acordo e no VOLP. Nenhuma questão é oficial do Cebraspe (Aula 13). Há pendências de conferência registradas abaixo.",
   "verificacao": "verificacao-volp.json",
   "pendencias": [
    "O texto dos decretos foi lido na Legislação Informatizada da Câmara dos Deputados, que informa a data e a página do Diário Oficial da União. O cotejo com o Diário Oficial (in.gov.br) e com o Portal do Planalto não foi possível: esses sites não respondem a partir do ambiente em que o curso foi produzido.",
-   "Os decretos consultados fixam o período de transição (até 31/12/2015) e a coexistência das normas nesse período. Não usam a palavra “obrigatório” nem detalham as consequências do fim da transição para situações específicas (documentos oficiais, concursos, bancas). Esse alcance não foi verificado: a aula afirma apenas o que os atos dizem."
+   "Os decretos consultados fixam o período de transição (até 31/12/2015) e a coexistência das normas nesse período. Não usam a palavra “obrigatório” nem detalham as consequências do fim da transição para situações específicas (documentos oficiais, concursos, bancas). Esse alcance não foi verificado: a aula afirma apenas o que os atos dizem.",
+   "O formato real das provas de Língua Portuguesa do CACD e o comportamento da banca (o que costuma ser cobrado) não foram confirmados: nenhuma afirmação sobre a banca consta das aulas, e o nível “CACD” dos exercícios é prática autoral, sem equivalência declarada. Como indício, o arquivo do repositório data/simulados/provas/2025-manha.json (prova de 2025, 1ª fase, manhã) traz 120 questões do tipo certo/errado, 40 delas de Língua Portuguesa; isso não confirma o formato de 2026. Por isso as questões de cinco alternativas (c09 a c12) são prática complementar."
   ]
  },
  "producao": {

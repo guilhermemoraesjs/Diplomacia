@@ -16,8 +16,8 @@
         { "t": "lista", "ord": true, "itens": [
           "Leia a pergunta e **responda em voz alta ou por escrito**.",
           "Clique para ver a resposta e **compare**.",
-          "Anote no **caderno de erros** (seção 4) o que errou, com a regra.",
-          "Volte aos mesmos cartões nos dias sugeridos na seção 3."
+          "Anote no **caderno de erros** (seção 5) o que errou, com a regra.",
+          "Volte aos mesmos cartões nos dias sugeridos na seção 4."
         ] }
       ]
     },
@@ -47,7 +47,7 @@
           { "q": "Diferencie *veem* de *vêm* e *contém* de *contêm*.", "a": "*Veem*: verbo **ver**, sem acento. *Vêm*: verbo **vir**, com circunflexo. *Contém*: singular (agudo). *Contêm*: plural (circunflexo)." },
           { "q": "Por que *café* tem acento e *cafezinho* não?", "a": "Nos derivados com sufixo iniciado por **z** (e nos advérbios em **-mente**), o acento da base é suprimido (Base XIII). O til permanece." },
           { "q": "O que o Acordo fez com o trema? Há exceção?", "a": "Suprimiu-o das palavras portuguesas (*tranquilo, frequente*). Permanece em **derivados de nomes próprios estrangeiros** (*mülleriano*)." },
-          { "q": "Qual é a base legal do Acordo Ortográfico no Brasil?", "a": "O **Decreto nº 6.583, de 29/09/2008**, que promulgou o Acordo assinado em Lisboa em 16/12/1990." }
+          { "q": "Contexto (não é exigência do edital): qual é a base legal do Acordo Ortográfico no Brasil?", "a": "O **Decreto nº 6.583, de 29/09/2008**, que promulgou o Acordo assinado em Lisboa em 16/12/1990. O **Decreto nº 7.875/2012** deu nova redação ao prazo de transição (1º/01/2009 a 31/12/2015)." }
         ] }
       ]
     },
@@ -82,7 +82,7 @@
       "id": "s5",
       "titulo": "O caderno de erros",
       "blocos": [
-        { "t": "p", "x": "Quase todo mundo erra sempre as **mesmas** dez ou quinze palavras. Em vez de refazer tudo, **registre os seus erros** e foque neles. Use um quadro como este (em papel ou em um documento) e reveja a coluna “regra” nas datas do calendário:" },
+        { "t": "p", "x": "Em geral, os erros se concentram em **poucas palavras e regras**. Em vez de refazer tudo, **registre os seus erros** e foque neles. Use um quadro como este (em papel ou em um documento) e reveja a coluna “regra” nas datas do calendário:" },
         { "t": "tabela", "cab": ["Palavra errada", "Forma correta", "Regra (classe + condição)", "Aula", "Acertei na 2ª vez?"], "linhas": [
           ["tem (eles)", "têm", "plural de ter: circunflexo", "9", ""],
           ["idéia", "ideia", "paroxítona com ditongo tônico ei: sem acento", "5 e 7", ""],

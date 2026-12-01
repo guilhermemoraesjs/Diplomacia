@@ -14,15 +14,15 @@
       "titulo": "O que é acento diferencial e o que o Acordo suprimiu",
       "blocos": [
         { "t": "def", "termo": "Acento diferencial", "x": "Acento gráfico usado não porque a regra geral o exija, mas para **distinguir duas palavras escritas com as mesmas letras** (homógrafas): *pára* (verbo) × *para* (preposição); *pêlo* × *pelo*; *pólo* × *polo*." },
-        { "t": "p", "x": "Antes do Acordo, havia vários acentos diferenciais. O Acordo (Base IX, 9º e 10º) **suprimiu a maioria**, com o argumento de que o **contexto** basta para o leitor distinguir as palavras. A Nota explicativa do VOLP lembra que isso já tinha ocorrido em Portugal em 1945 (*sede* ê e *sede* é) e no Brasil em 1971, e que o Acordo **estendeu** a lógica." },
+        { "t": "p", "x": "Antes do Acordo, havia vários acentos diferenciais. O Acordo (Base IX, 9º e 10º) **suprimiu a maioria**, com o argumento de que o **contexto** basta para o leitor distinguir as palavras. A Nota explicativa do VOLP lembra que isso já tinha ocorrido em Portugal em 1945 (*sede* ê e *sede* é) e no Brasil em 1971, que deixou de fora os pares em que o acento distinguia uma palavra tônica de uma átona (*pára* verbo × *para* preposição), e que o Acordo **estendeu** a lógica." },
         { "t": "tabela", "cab": ["Antes (diferencial)", "Agora", "Distinção pelo contexto"], "linhas": [
           ["pára (verbo)", "**para**", "*Ele para o carro.* / *Ele foi para casa.*"],
           ["péla(s) (verbo *pelar*)", "**pela(s)**", "*Ele pela a fruta.* / *Passou pela rua.*"],
           ["pêlo(s) (substantivo)", "**pelo(s)**", "*O pelo do gato.* / *Passou pelo caminho.*"],
           ["pólo(s)", "**polo(s)**", "*O polo norte.*"],
           ["pêra", "**pera**", "*A pera está madura.*"]
-        ], "leg": "Base IX, 9º (para, pela(s), pelo(s), polo(s)) e VOLP (pera)." },
-        { "t": "palavras", "rotulo": "Sem acento diferencial desde 2009", "itens": ["para|PA-ra", "pela|PE-la", "pelo|PE-lo", "polo|PO-lo", "pera|PE-ra"] },
+        ], "leg": "Base IX, 9º (para, pela(s), pelo(s), polo(s)). *Pera* não consta da Base IX: a grafia é a registrada no VOLP." },
+        { "t": "palavras", "rotulo": "Sem acento diferencial (pelo Acordo)", "itens": ["para|PA-ra", "pela|PE-la", "pelo|PE-lo", "polo|PO-lo", "pera|PE-ra"] },
         { "t": "p", "x": "Também **não** têm acento as palavras **homógrafas** (escritas igual) que se pronunciam com timbre diferente, as **heterofônicas**, como em *acerto* (substantivo, ê) × *acerto* (verbo, é); *acordo* (ô) × *acordo* (ó); *cerca*, *coro*, *deste*, *fora*, *piloto*; e as oxítonas *cor* (ô) × *de cor* (ó), *colher* (ê, verbo) × *colher* (é, substantivo) (Base IX, 10º; Base VIII, 3º)." },
         { "t": "palavras", "rotulo": "Homógrafas heterofônicas (sem acento)", "itens": ["acordo|a-COR-do", "cerca|CER-ca", "coro|CO-ro", "deste|DES-te", "fora|FO-ra", "piloto|pi-LO-to", "cor|COR", "colher|co-LHER"] }
       ]
@@ -31,7 +31,7 @@
       "id": "s2",
       "titulo": "Os que permanecem: pôr × por e pôde × pode",
       "blocos": [
-        { "t": "p", "x": "Sobreviveram **dois** acentos diferenciais obrigatórios, e dois facultativos." },
+        { "t": "p", "x": "Sobreviveram os diferenciais obrigatórios **pôr × por** e **pôde × pode** (além do circunflexo de *têm/vêm* e dos compostos, na seção 3) e dois facultativos." },
         { "t": "tabela", "cab": ["Par", "Qual leva acento", "Em frase", "Base"], "linhas": [
           ["**pôr** × **por**", "o **verbo** *pôr* (infinitivo)", "*Vou **pôr** a mesa **por** você.*", "VIII, 3º (obrigatório)"],
           ["**pôde** × **pode**", "o **pretérito perfeito** (3ª pessoa do singular)", "*Ontem não **pôde**; hoje **pode**.*", "IX, 6º, a (obrigatório)"],
@@ -39,10 +39,10 @@
           ["**dêmos** × **demos**", "o presente do subjuntivo (1ª pessoa do plural) – **facultativo**", "*Que nós **dêmos** (ou **demos**) apoio.*", "IX, 6º, b (facultativo)"]
         ] },
         { "t": "palavras", "rotulo": "Pares com acento diferencial", "itens": ["pôr|PÔR|dif", "por|POR", "pôde|PÔ-de|dif", "pode|PO-de", "fôrma|FÔR-ma|dif", "forma|FOR-ma", "dêmos|DÊ-mos|dif", "demos|DE-mos"] },
-        { "t": "alerta", "x": "**Só o infinitivo *pôr* leva acento.** Os verbos derivados de *pôr* (*compor, repor, dispor, supor, expor, opor*) **não** o levam, porque terminam em *-r* e são oxítonas comuns. O acento volta, por regra geral, nas formas terminadas em vogal: *pôs, compôs, repôs, dispôs* (monossílabos e oxítonas em -os)." },
-        { "t": "pegadinha", "x": "A palavra **pôde** é a única forma verbal de poder que leva acento: a do pretérito perfeito (*ele **pôde***). Nas demais, não há acento (*ele pode, eles podem, eu pude*). Sem o acento, *pode* é o presente: *Hoje ele pode; ontem ele **pôde***." },
-        { "t": "p", "x": "Quanto ao **facultativo**, a banca pode considerar corretas as duas grafias de *fôrma/forma* e *dêmos/demos*. O mais seguro, na prova, é reconhecer que são **facultativas** e **não** tratar a ausência do acento como erro. Na redação, escolha **forma** e **demos** (sem acento), que são as formas mais usadas." },
-        { "t": "divergencia", "x": "O Acordo admite também **amámos** (com agudo) para distinguir do presente *amamos* (Base IX, 4º), mas a ressalva é de variantes em que o timbre da vogal difere. **No Brasil, o uso é *amamos* para os dois tempos**, e o VOLP brasileiro não registra a forma com acento." }
+        { "t": "alerta", "x": "**Só o infinitivo *pôr* tem acento diferencial.** Os verbos derivados de *pôr* (*compor, repor, dispor, supor, expor, opor*) **não** o levam, porque terminam em *-r* e são oxítonas comuns. O acento volta, por regra geral, nas formas terminadas em *-o(s)*: *pôs, compôs, repôs, dispôs* (um monossílabo e oxítonas em -os)." },
+        { "t": "pegadinha", "x": "A palavra **pôde** é a única forma de *poder* com acento **diferencial**: a do pretérito perfeito (*ele **pôde***). Em *pode, podem, pude* não há acento. Outras formas só levam acento pelas regras gerais (*poderá*, oxítona em -a; *podíamos*, proparoxítona). Sem o acento diferencial, *pode* é o presente: *Hoje ele pode; ontem ele **pôde***." },
+        { "t": "p", "x": "Quanto ao **facultativo**, o Acordo admite as duas grafias de *fôrma/forma* e *dêmos/demos* (Base IX, 6º, b); por isso, a ausência do acento **não é erro**. Em texto próprio, escolha uma das grafias e mantenha-a; neste curso, usamos *forma* e *demos* (sem acento)." },
+        { "t": "divergencia", "x": "O Acordo admite também **amámos** (com agudo), de forma **facultativa**, para distinguir do presente *amamos* (Base IX, 4º), por causa de variantes em que o timbre da vogal difere. **Neste curso, usamos *amamos* para os dois tempos.**" }
       ]
     },
     {
