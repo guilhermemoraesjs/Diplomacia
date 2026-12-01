@@ -95,8 +95,9 @@ function pgFonteHtml() {
   const f = pgDados.fonte;
   return `<details class="pg-fonte"><summary>Fonte e versão do edital</summary><div class="pg-fonte-corpo">
     <p><b>${escHtml(f.documento)}</b><br>${escHtml(f.anexo)} · ${escHtml(f.orgao)}</p>
-    <p>Texto dos itens: <b>transcrição literal</b> do Anexo III (arquivo de ${f.pdfPaginas} páginas, obtido em ${escHtml(f.pdfObtidoEm.split('-').reverse().join('/'))}). A numeração e a redação dos itens oficiais não foram alteradas.</p>
+    <p>Texto dos itens: <b>transcrição literal</b> do Anexo III do edital original (arquivo de ${f.pdfPaginas} páginas, obtido em ${escHtml(f.pdfObtidoEm.split('-').reverse().join('/'))}). A numeração e a redação dos itens oficiais não foram alteradas.</p>
     <p><span class="pg-tag of">Oficial</span> item numerado do edital &nbsp; <span class="pg-tag de">Desdobramento</span> organização pedagógica: trecho do item oficial separado só para você estudar assunto por assunto (não é texto do edital).</p>
+    ${(f.retificacoes || []).map(r => `<p class="pg-retif"><b>Retificação conferida:</b> ${escHtml(r.documento)} (conferido em ${escHtml(r.conferidoEm.split('-').reverse().join('/'))}) — ${escHtml(r.alteracoes.join('; '))}. <b>${r.afetaAnexoIII ? 'Altera' : 'Não altera'} o Anexo III</b>: ${escHtml(r.declaracao)}. <a href="${escHtml(r.url)}" target="_blank" rel="noopener noreferrer">abrir</a></p>`).join('')}
     <p class="muted">${escHtml(f.observacao)}</p>
     <p class="muted">SHA-256 do PDF: <code>${escHtml(f.pdfSha256.slice(0, 16))}…</code> · <a href="${escHtml(f.url)}" target="_blank" rel="noopener noreferrer">abrir o edital</a></p></div></details>`;
 }

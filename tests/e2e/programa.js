@@ -16,6 +16,8 @@ const status = (p, k) => p.evaluate(k => (JSON.parse(localStorage.getItem('progr
   const cartoes = await p.evaluate(() => [...document.querySelectorAll('.pg-disc .pg-disc-nome')].map(e => e.textContent.trim()));
   check(JSON.stringify(cartoes) === JSON.stringify(['Língua Portuguesa', 'Língua Inglesa', 'História do Brasil', 'História Mundial', 'Geografia', 'Política Internacional', 'Economia', 'Direito', 'Língua Espanhola ou Francesa']), 'as nove opções curriculares aparecem, com Espanhol/Francês como alternativas', cartoes.join('|'));
   check(await p.locator('.pg-idioma-op').count() === 2 && /Espanhol/.test(await p.locator('.pg-idioma-op').nth(0).innerText()) && /Francês/.test(await p.locator('.pg-idioma-op').nth(1).innerText()), 'cartão de idioma tem as opções Espanhol e Francês');
+  const fonteTxt = await p.evaluate(() => document.querySelector('.pg-fonte').textContent);
+  check(/Edital nº 2, de 10 de fevereiro de 2026/.test(fonteTxt) && /Não altera o Anexo III/.test(fonteTxt) && /não alterou o Anexo III/.test(fonteTxt), 'a tela registra a retificação (Edital nº 2) e que ela não alterou o Anexo III', fonteTxt.slice(0, 160));
   check(/Edital nº 1, de 28 de janeiro de 2026/.test(await p.locator('.pg-fonte').innerText() + await p.evaluate(() => document.querySelector('.pg-fonte').textContent)) && await p.locator('.pg-fonte a').getAttribute('href').then(h => /cebraspe/.test(h)), 'a fonte e a versão do edital estão registradas na tela');
   check(await p.locator('.pg-pct').innerText().then(t => t.trim().startsWith('0')), 'progresso geral começa em 0%');
   check(await p.locator('.pg-disc-pend').first().innerText().then(t => /ainda não estudados/.test(t)), 'cada disciplina mostra quantos itens ainda não foram estudados');

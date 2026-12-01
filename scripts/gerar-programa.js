@@ -141,7 +141,15 @@ function gerar() {
       url: 'https://cdn.cebraspe.org.br/concursos/irbr_26_diplomacia/arquivos/0F832BA5F314E5ECB89C951F0212CD330DE6CC71ED33D3434909FE4A48653D3F.pdf',
       pdfSha256: '99817861f5d954c6187411a079bddd78b99e890cf9d134d17b4da45254c1dc6f', pdfPaginas: 64, pdfObtidoEm: '2026-12-01',
       transcricao: 'data/programa/fonte/anexo-iii-cacd-2026.txt', transcricaoSha256: crypto.createHash('sha256').update(bruto).digest('hex'),
-      observacao: 'Transcrição literal do Anexo III; versão original do edital (retificações posteriores não foram verificadas). A incidência por fase é a do cabeçalho de cada disciplina no edital (a Língua Inglesa traz itens próprios para cada fase).'
+      observacao: 'Transcrição literal do Anexo III extraída do Edital nº 1 original (28/01/2026). O Edital nº 2, de 10/02/2026, foi conferido: não alterou o Anexo III; o programa cadastrado permanece válido conforme a versão atualizada até essa retificação. Retificações posteriores ao Edital nº 2 não foram verificadas. A incidência por fase é a do cabeçalho de cada disciplina no edital (a Língua Inglesa traz itens próprios para cada fase).',
+      retificacoes: [{
+        documento: 'Edital nº 2, de 10 de fevereiro de 2026 — retificação do Edital nº 1',
+        url: 'https://cdn.cebraspe.org.br/concursos/IRBR_26_DIPLOMACIA/arquivos/E446A80B75446EF806F1811398ACD7DD63343ADEEA56207EC7E253BA3C4A8F04.pdf',
+        pdfSha256: 'b93497bd5a38702050bc6e42e297c34d74a852ee82ec0358b1e848c8888aac5c', pdfPaginas: 7, conferidoEm: '2026-12-01',
+        alteracoes: ['retificação do subitem 6.2', 'inclusão do subitem 6.2.1', 'republicação do Anexo IV (critérios de avaliação e aplicação das provas da Segunda Fase)'],
+        afetaAnexoIII: false,
+        declaracao: 'permanecendo inalterados os demais itens e subitens do Edital nº 1'
+      }]
     },
     niveis: ['Eixo temático', 'Assunto', 'Subassunto', 'Tópico específico'],
     habilidades,

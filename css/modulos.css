@@ -394,3 +394,4 @@ input[type=range] { accent-color:var(--gold); }
 @media (max-width:699px) { .pg-st, .pg-agr { min-height:44px; } .pg-chips .chip { min-height:40px; } }
 @media (max-width:420px) { .pg-linha { padding-right:2px; } .pg-st { padding:0 10px; } .pg-txt { font-size:14px; } .pg-no.n1 > .pg-linha .pg-titulo { font-size:14.5px; } }
 @media (prefers-reduced-motion:reduce) { .pg-flash > .pg-linha, .pg-tog .ic { animation:none; transition:none; } }
+.pg-retif { border-left:3px solid var(--ok-line); background:var(--ok-soft); border-radius:0 10px 10px 0; padding:8px 12px; }

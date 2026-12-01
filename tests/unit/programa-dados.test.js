@@ -24,6 +24,9 @@ test('registra a fonte e a versão do edital utilizada', () => {
   const f = programa.fonte;
   assert.match(f.documento, /Edital nº 1, de 28 de janeiro de 2026/); assert.match(f.anexo, /Anexo III/); assert.match(f.url, /^https:\/\/cdn\.cebraspe\.org\.br\/.+\.pdf$/);
   assert.match(f.pdfSha256, /^[0-9a-f]{64}$/); assert.equal(f.pdfPaginas, 64);
+  const r = f.retificacoes; assert.equal(r.length, 1); assert.match(r[0].documento, /Edital nº 2, de 10 de fevereiro de 2026/); assert.match(r[0].pdfSha256, /^[0-9a-f]{64}$/); assert.equal(r[0].pdfPaginas, 7);
+  assert.deepEqual(r[0].alteracoes.map(a => a.split(' (')[0]), ['retificação do subitem 6.2', 'inclusão do subitem 6.2.1', 'republicação do Anexo IV']); assert.equal(r[0].afetaAnexoIII, false);
+  assert.match(f.observacao, /Edital nº 1 original/); assert.match(f.observacao, /Edital nº 2, de 10\/02\/2026, foi conferido: não alterou o Anexo III/);
   assert.deepEqual(programa.niveis, ['Eixo temático', 'Assunto', 'Subassunto', 'Tópico específico']);
 });
 

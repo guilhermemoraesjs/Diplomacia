@@ -2,8 +2,10 @@
 
 ## Fonte e versão
 - **Documento:** Edital nº 1, de 28 de janeiro de 2026 — Concurso Público de Admissão à Carreira de Diplomata (Instituto Rio Branco/MRE; execução Cebraspe), **Anexo III — Dos objetos de avaliação**.
-- **PDF consultado:** 64 páginas, obtido em 01/12/2026; SHA-256 `99817861f5d954c6187411a079bddd78b99e890cf9d134d17b4da45254c1dc6f` (registrado em `data/programa/cacd-2026.json`).
-- Versão original do edital; **retificações posteriores não foram verificadas**. Quando houver retificação, atualize a transcrição (abaixo) e rode os testes.
+- **PDF do Edital nº 1 consultado:** 64 páginas, obtido em 01/12/2026; SHA-256 `99817861f5d954c6187411a079bddd78b99e890cf9d134d17b4da45254c1dc6f` (registrado em `data/programa/cacd-2026.json`).
+- **Transcrição extraída do Edital nº 1 original.**
+- **Retificação conferida — Edital nº 2, de 10/02/2026** (PDF de 7 páginas; SHA-256 `b93497bd5a38702050bc6e42e297c34d74a852ee82ec0358b1e848c8888aac5c`, registrado no JSON): retifica o subitem 6.2, inclui o subitem 6.2.1 e republica o **Anexo IV** (critérios de avaliação e aplicação das provas da Segunda Fase), "permanecendo inalterados os demais itens e subitens" do Edital nº 1. O documento **não contém o Anexo III** e **não o altera**: o programa cadastrado permanece válido conforme a versão atualizada até essa retificação. Nenhum dos 364 itens oficiais nem dos 209 desdobramentos foi modificado por causa dela.
+- **Não verificado:** retificações posteriores ao Edital nº 2 (se houver). Ao surgir uma, repita a conferência (`scripts/conferir-edital.js <edital-1.pdf> <retificação.pdf>` cobre o Edital nº 2) e, se o Anexo III mudar, siga "Atualizar a partir de uma retificação".
 
 ## Arquivos
 | Arquivo | Papel |
@@ -11,7 +13,7 @@
 | `data/programa/fonte/anexo-iii-cacd-2026.txt` | **Transcrição literal** do Anexo III (habilidades e uma linha por disciplina) |
 | `scripts/gerar-programa.js` | Gera `data/programa/cacd-2026.json` **só** a partir da transcrição (`--check` falha se o JSON divergir) |
 | `data/programa/cacd-2026.json` | Árvore curricular (somente leitura no app) |
-| `scripts/conferir-edital.js <pdf>` | Compara a transcrição com o PDF por uma extração independente (`pdftotext -raw`) |
+| `scripts/conferir-edital.js <edital-1.pdf> [<edital-2.pdf>]` | Compara a transcrição com o PDF por uma extração independente (`pdftotext -raw`) e, com o 2º PDF, confere a retificação nº 2 (SHA-256, itens alterados, ausência do Anexo III) |
 | `js/programa.js`, `css/modulos.css` | Interface (Diplomacia → Programa CACD; menu "Programa do CACD") |
 | `tests/unit/programa-dados.test.js`, `tests/e2e/programa.js` | Fidelidade ao edital e uso (desktop e iPhone) |
 
