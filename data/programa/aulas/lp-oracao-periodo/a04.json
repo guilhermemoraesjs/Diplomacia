@@ -103,7 +103,7 @@
         },
         {
           "t": "p",
-          "x": "A independência é **sintática**, não de sentido. Em *Os delegados chegaram; podemos, pois, começar*, a segunda oração só se entende por causa da primeira, e continua coordenada: nenhuma delas é termo da outra (Cegalla, p. 370-373, observa essa interdependência de sentido). Como orientação de estudo (interpretação da Chancelaria a partir dessa definição), pergunte sempre: dá para trocar a oração por um substantivo, adjetivo ou advérbio da outra? Se der, é subordinada.",
+          "x": "A independência é **sintática**, não de sentido. Em *Os delegados chegaram; podemos, pois, começar*, a segunda oração só se entende por causa da primeira, e continua coordenada: nenhuma delas é termo da outra (Cegalla, p. 376, observa que as coordenadas são autônomas quanto à estrutura, mas interdependentes quanto ao sentido). Como orientação de estudo (interpretação da Chancelaria a partir dessa definição), pergunte sempre: dá para trocar a oração por um substantivo, adjetivo ou advérbio da outra? Se der, é subordinada.",
           "regras": [
             "A.a04.02",
             "A.a04.09"
@@ -176,7 +176,7 @@
         },
         {
           "t": "p",
-          "x": "**Posição.** Só *mas* ocupa obrigatoriamente o início da oração; *porém, contudo, todavia, portanto* podem vir deslocados (*A plenária, porém, rejeitou o anexo*). **Valores além do básico.** *E* e *mas* assumem outros valores, e quem os fixa é o texto, não a conjunção: *O governo anunciou a abertura e manteve as barreiras* (o *e* soa adversativo); *Não foi uma recusa, mas um pedido de tempo* (retificação). Cunha descreve esses valores; Bechara observa que o valor adversativo do *e* é do texto, e não da gramática.",
+          "x": "**Posição.** Entre as adversativas, só *mas* ocupa obrigatoriamente o início da oração; *porém, contudo, todavia* e as conclusivas *logo, portanto* podem vir deslocados (*A plenária, porém, rejeitou o anexo*; Cunha, p. 595-596 e 612). **Valores além do básico.** *E* e *mas* assumem outros valores, e quem os fixa é o texto, não a conjunção: *O governo anunciou a abertura e manteve as barreiras* (o *e* soa adversativo); *Não foi uma recusa, mas um pedido de tempo* (retificação). Cunha descreve esses valores; Bechara observa que o valor adversativo do *e* é do texto, e não da gramática.",
           "regras": [
             "A.a04.04",
             "A.a04.08"
@@ -184,7 +184,7 @@
         },
         {
           "t": "resolvido",
-          "titulo": "Classifique cada coordenada em destaque",
+          "titulo": "Classifique a segunda oração de cada período",
           "enunciado": "1) Os negociadores cederam em tarifas, porém não abriram mão das salvaguardas. 2) A cúpula terminou; o comunicado, portanto, será divulgado hoje. 3) Não insista, pois o prazo já expirou. 4) Ora o texto avançava, ora o impasse voltava.",
           "passos": [
             "**(1) *porém não abriram mão...*:** a segunda oração opõe-se à primeira (cedeu... mas não cedeu em tudo) e o conectivo é da lista das adversativas. Adversativa.",
@@ -208,7 +208,7 @@
         },
         {
           "t": "atencao",
-          "x": "**Explicativa × causal (critério prático de Cegalla, p. 375).** A explicativa justifica a *declaração* anterior, vem com pausa e muitas vezes depois de imperativo (*Não insista, que o prazo expirou*); a causal subordinada dá a *causa do fato* (*O pedido foi arquivado porque o prazo expirou*). É um critério auxiliar, não regra única; Garcia trata o *pois* explicativo-causal como caso-limite e, como leitura de estilo, fala em \"coordenação gramatical, subordinação psicológica\" para explicativas e conclusivas: a forma é de coordenação, mas o pensamento as torna dependentes. As obras lidas não classificam *ou seja*: não o trate como conectivo de classe fixa.",
+          "x": "**Explicativa × causal (critério prático de Cegalla, p. 375).** A explicativa justifica a *declaração* anterior, vem com pausa e muitas vezes depois de imperativo (*Não insista, que o prazo expirou*); a causal subordinada dá a *causa do fato* (*O pedido foi arquivado porque o prazo expirou*). É um critério auxiliar, não regra única; Garcia trata o *pois* explicativo-causal como caso-limite e, como leitura de estilo (1.4.2), fala em \"coordenação gramatical mas subordinação psicológica\", fórmula que estende também às justapostas: a forma é de coordenação, mas o pensamento torna a oração dependente. As obras lidas não classificam *ou seja*: não o trate como conectivo de classe fixa.",
           "regras": [
             "A.a04.05",
             "A.a04.07"
@@ -306,7 +306,7 @@
         },
         {
           "t": "divergencia",
-          "x": "**Completiva nominal e agente da passiva.** Cunha e Cegalla incluem a completiva nominal (*esperança de que houvesse acordo*) e a oração em função de agente da passiva entre as substantivas. Bechara classifica a completiva nominal como adjetiva e o agente oracional como adverbial; seu quadro das substantivas tem quatro tipos sem preposição e, com preposição, *completiva relativa* e *objetiva indireta* (equivalente aproximado na nomenclatura tradicional: objetiva indireta, por dedução). O teste de substituição é o mesmo; responda pela tradição, salvo declaração em contrário.",
+          "x": "**Completiva nominal e agente da passiva.** Cunha e Cegalla incluem a completiva nominal (*esperança de que houvesse acordo*) e a oração em função de agente da passiva entre as substantivas. Bechara classifica a completiva nominal como adjetiva e o agente oracional como adverbial; seu quadro das substantivas tem quatro tipos sem preposição e, com preposição, *completiva relativa* e *objetiva indireta* (as duas correspondem, grosso modo, à objetiva indireta da tradição: equivalência por dedução nossa). O teste de substituição é o mesmo; responda pela tradição, salvo declaração em contrário.",
           "regras": [
             "A.a04.10",
             "A.a04.11"
@@ -379,7 +379,7 @@
             ],
             [
               "*quem*",
-              "pessoa; em geral depois de preposição",
+              "pessoa; com antecedente, depois de preposição",
               "o embaixador a quem a nota foi dirigida",
               "objeto indireto de *foi dirigida*"
             ],
@@ -414,7 +414,7 @@
         },
         {
           "t": "p",
-          "x": "**Preposição + relativo.** A preposição antes do relativo é a que o verbo (ou o nome) da adjetiva exige: *a convenção a que o Brasil aderiu*, *o texto de que o relator falou*. Com *a, com, de, em, por* prefere-se *que*; com preposições maiores ou locuções, *o qual*: *a questão sobre a qual divergimos*, *as negociações durante as quais o impasse se agravou*. *Quem* só aparece com preposição.",
+          "x": "**Preposição + relativo.** A preposição antes do relativo é a que o verbo (ou o nome) da adjetiva exige: *a convenção a que o Brasil aderiu*, *o texto de que o relator falou*. Com *a, com, de, em, por* prefere-se *que*; com preposições maiores ou locuções, *o qual*: *a questão sobre a qual divergimos*, *as negociações durante as quais o impasse se agravou*. *Quem*, com antecedente expresso, só aparece depois de preposição (Cunha, p. 364; Bechara, a30c›#435); sem antecedente, ver adiante.",
           "regras": [
             "A.a04.14",
             "A.a04.15"
@@ -456,14 +456,14 @@
         },
         {
           "t": "p",
-          "x": "**Relativas sem antecedente.** Em *Quem assinar o termo ficará vinculado*, *quem* não retoma nenhum termo anterior. Há duas análises: (i) *quem assinar o termo* é uma oração **substantiva** (subjetiva de *ficará vinculado*); (ii) a frase se desdobra em *Aquele que assinar o termo ficará vinculado*, com adjetiva restritiva ligada a *aquele*. Em ambas, o relativo é sujeito de *assinar*; muda a classificação da oração inteira. O mesmo vale para *o que*, *quanto* e *onde* (*Faremos o que a assembleia decidir*).",
+          "x": "**Relativas sem antecedente.** Em *Quem assinar o termo ficará vinculado*, *quem* não retoma nenhum termo anterior. Há duas análises: (i) *quem assinar o termo* é uma oração **substantiva** (subjetiva de *ficará vinculado*); (ii) a frase se desdobra em *Aquele que assinar o termo ficará vinculado*, com adjetiva restritiva ligada a *aquele*. Em ambas, o relativo é sujeito de *assinar*; muda a classificação da oração inteira. O mesmo se discute com *o que* (*Faremos o que a assembleia decidir*), *quanto* e *onde* (*Onde houver consenso, avançaremos*, desdobrável em *no lugar em que*); com *onde*, outros autores rotulam a oração de adverbial locativa (Aula 5, seção 2).",
           "regras": [
             "A.a04.17"
           ]
         },
         {
           "t": "divergencia",
-          "x": "**Relativa sem antecedente.** Cunha chama esses relativos de *indefinidos* e registra que muitos gramáticos desdobram a oração em *aquele que* + adjetiva; Bechara trata-as como substantivadas e diz serem possíveis as duas maneiras; Cegalla desaconselha desdobrar *quem* em *aquele que*. Duas análises admitidas: ao comparar, apresente ambas e diga que a função do relativo é a mesma. Responda por uma só apenas quando o enunciado declarar qual.",
+          "x": "**Relativa sem antecedente.** Cunha (p. 360) chama esses relativos de *indefinidos* e registra que muitos gramáticos desdobram a oração em *aquele que* + adjetiva; Bechara (a30c›#414) trata-as como substantivadas e diz serem possíveis as duas maneiras; Cegalla (p. 391 e 402) desaconselha desdobrar *quem* em *aquele que*. Como as obras não coincidem, a Chancelaria apresenta as duas análises; a função do relativo é a mesma nas duas. Responda por uma só apenas quando o enunciado declarar qual.",
           "regras": [
             "A.a04.17"
           ]
@@ -505,7 +505,7 @@
         },
         {
           "t": "divergencia",
-          "x": "**Oração principal.** Cunha e Cegalla definem a principal como a que não exerce função em outra e tem dependente; Cunha recusa a oração subordinada e principal ao mesmo tempo, e Cegalla admite que a coordenada também seja principal (pode haver mais de uma no período). Bechara aceita principais de várias categorias. As relações de dependência são as mesmas; muda quantas se contam como principais. Responda pela posição que o enunciado declarar; sem declaração, use uma só principal por período e reconheça as outras.",
+          "x": "**Oração principal.** Cegalla (p. 378) define a principal como a que não exerce função sintática e vem acompanhada de oração dependente, e admite que a coordenada também seja principal quando tem subordinada que dela dependa (pode haver mais de uma no período). Cunha (p. 609) toma como traço essencial apenas não exercer função em outra oração, reserva o nome a uma só principal e recusa a oração subordinada e principal ao mesmo tempo. Bechara (a30d›#438-439) aceita principais de várias categorias. As relações de dependência são as mesmas; muda quantas se contam. Responda pela posição que o enunciado declarar; sem declaração, use uma só principal por período e reconheça as outras.",
           "regras": [
             "A.a04.18"
           ]
@@ -526,12 +526,12 @@
         {
           "t": "resolvido",
           "titulo": "Analise um período longo (jornalístico)",
-          "enunciado": "Embora o prazo tenha sido prorrogado, a delegação, que representa o bloco, avisou que não assinará o texto e pediu novas consultas. Colchetado: [O1 Embora o prazo tenha sido prorrogado], [O2 a delegação, [O3 que representa o bloco], avisou [O4 que não assinará o texto] [O5 e pediu novas consultas]].",
+          "enunciado": "Embora o prazo tenha sido prorrogado, a delegação, que representa o bloco, avisou que não assinará o texto e pediu novas consultas. Colchetado (a oração encaixada vai dentro; a coordenada fica fora): [O1 Embora o prazo tenha sido prorrogado], [O2 a delegação, [O3 que representa o bloco], avisou [O4 que não assinará o texto]] [O5 e pediu novas consultas].",
           "passos": [
             "Contam-se cinco verbos (*tenha sido prorrogado*, uma locução, vale uma oração): *tenha sido prorrogado*, *representa*, *avisou*, *assinará*, *pediu*. Cinco orações.",
             "**O2** (*a delegação avisou*) não depende de ninguém e tem dependentes: principal. **O1 → O2:** *embora* é conjunção adverbial concessiva (Aula 5); equivale a um adjunto adverbial de concessão.",
             "**O3 → *a delegação*:** adjetiva explicativa (entre vírgulas; retirá-la não muda a referência). **O4 → O2:** *avisou isso*; substantiva objetiva direta.",
-            "**O5:** *e pediu novas consultas* tem o mesmo sujeito (*a delegação*) e é coordenada aditiva a O2. Pela posição de Cegalla (ver a divergência da seção 6), O5 é também principal; pela de Cunha, só O2."
+            "**O5:** *e pediu novas consultas* tem o mesmo sujeito (*a delegação*) e é coordenada aditiva a O2; fica fora dos colchetes de O2 por não ser encaixada, e O1 vem fora por ser adverbial anteposta, ligada a O2. Nas duas posições da divergência da seção 6 (Cunha, p. 609; Cegalla, p. 378) só O2 é principal: uma coordenada só é também principal, para Cegalla, se alguma subordinada depender dela, e de O5 nenhuma depende. A contagem divergiria se, por exemplo, O5 tivesse uma subordinada."
           ],
           "resposta": "O1 adverbial concessiva (→ O2); O2 principal; O3 adjetiva explicativa; O4 substantiva objetiva direta; O5 coordenada aditiva a O2.",
           "regras": [
@@ -558,7 +558,7 @@
         },
         {
           "t": "fonte",
-          "x": "O que as obras dizem, conforme relidas em 03/12/2026: Cunha & Cintra, p. 358-366, 593-599, 607-619; Cegalla, p. 370-375, 378-392, 421-422, 427, 567-568; Bechara, a29b›#178, #211; a30a›#298-302; a30c›#407-437; a30d›#438-440; Garcia (orientação de estilo, não norma): 1.4.1-1.4.5, pdf p. 28-32; 1.5.1-1.5.2, pdf p. 39 e 41-43; 1.6.3, pdf p. 49; 2.8, pdf p. 84-87. Interpretação da Chancelaria: os testes de substituição, o uso de *isso* como prova e o roteiro de análise (síntese autoral). Os exemplos são originais.",
+          "x": "O que as obras dizem, conforme relidas em 03/12/2026: Cunha & Cintra, p. 358-366, 593-599, 607-619; Cegalla, p. 370-376, 378-380, 383-386, 388-392, 402, 421-422, 427, 567-568; Bechara, a29b›#178, #211; a30a›#298-302; a30c›#407-436 (o #436 continua no topo de a30d); a30d›#437-440; Garcia (orientação de estilo, não norma): 1.4.1-1.4.5, pdf p. 28-32; 1.5.1-1.5.2, pdf p. 39 e 41-43; 1.6.3, pdf p. 49; 2.8, pdf p. 84-87. Interpretação da Chancelaria: os testes de substituição, o uso de *isso* como prova e o roteiro de análise (síntese autoral). Os exemplos são originais.",
           "regras": [
             "A.a04.01",
             "A.a04.21"

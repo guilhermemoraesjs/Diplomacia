@@ -29,7 +29,7 @@
         {
           "t": "pense",
           "q": "O valor de *desde que* é o mesmo em *Desde que o regimento foi alterado, as sessões duram menos* e em *Desde que haja quórum, a sessão pode começar*?",
-          "a": "Não. No primeiro, temporal (*desde o momento em que*; indicativo). No segundo, condicional (*contanto que*; subjuntivo). O contexto e a paráfrase decidem (Aula 5, seção 3).",
+          "a": "Não. No primeiro, com indicativo, a leitura é temporal (*desde o momento em que*), embora o indicativo admita também sentido causal (*já que*). No segundo, é condicional (*contanto que*), com subjuntivo. O contexto e a paráfrase decidem (Aula 5, seção 3).",
           "regras": [
             "A.a05.05"
           ]
@@ -141,7 +141,7 @@
         },
         {
           "t": "divergencia",
-          "x": "**Nove × onze tipos.** Cunha e Cintra tratam nove tipos de adverbiais. Bechara e Cegalla admitem onze, com as modais (*sem que, como*) e as locativas (*onde* sem antecedente: *Onde houver consenso, avançaremos*); ambos notam que a nomenclatura tradicional não as contempla. Bechara traz ainda uma lista de dez, sem as locativas, noutro ponto. A oração é a mesma; muda o rótulo. Sem declaração, use os nove e reconheça os outros dois.",
+          "x": "**Nove × onze tipos.** Cunha e Cintra tratam nove tipos de adverbiais. Bechara e Cegalla admitem onze, com as modais (em Cegalla, *sem que*; em Bechara, *sem que* e, na lista de dez, também *como*) e as locativas (*onde* sem antecedente: *Onde houver consenso, avançaremos*). Cegalla nota que a nomenclatura tradicional omite as duas; Bechara, as modais. Bechara traz ainda uma lista de dez, sem as locativas. Para Cunha, esse *onde* é relativo indefinido (Aula 4, seção 5), não adverbial: muda o rótulo, não a leitura. Sem declaração, use os nove e reconheça os outros dois.",
           "regras": [
             "A.a05.02"
           ]
@@ -170,9 +170,9 @@
           "linhas": [
             [
               "*desde que*",
-              "temporal (indicativo)",
+              "temporal ou causal (indicativo)",
               "Desde que o regimento foi alterado, as sessões duram menos.",
-              "= *desde o momento em que*"
+              "temporal: *desde o momento em que*; causal: *já que*. O contexto decide."
             ],
             [
               "*desde que*",
@@ -200,15 +200,9 @@
             ],
             [
               "*enquanto*",
-              "tempo concomitante",
+              "concomitância (temporal em Cegalla e Bechara; Cunha o lista entre as proporcionais)",
               "Enquanto as delegações discutiam, o secretariado redigia a ata.",
               "= *ao mesmo tempo que*"
-            ],
-            [
-              "*enquanto*",
-              "oposição",
-              "Enquanto o norte pedia abertura, o sul defendia a proteção.",
-              "= *ao passo que*"
             ]
           ],
           "regras": [
@@ -217,10 +211,16 @@
         },
         {
           "t": "p",
-          "x": "Cegalla e Garcia registram ainda o valor causal de *desde que*, e as obras divergem sobre quantos valores tem *sem que* (Cegalla, quatro; Bechara, seis); por isso a aula não fixa número. **Técnica da paráfrase (síntese autoral da Chancelaria):** reescreva o período com uma conjunção explícita de cada tipo candidato e veja qual preserva o sentido do contexto. Cunha fala em \"circunstâncias fronteiriças\" e Garcia usa a equivalência estrutural como método de estilo; a técnica, em si, é nossa. Sobre *Padre que seja*, Cunha (p. 619-620) admite a análise tradicional (concessiva) e registra quem veja relativo predicativo; análise não pacífica, que não deve ser tomada como resposta única.",
+          "x": "Cegalla (p. 395), Garcia (1.6.6) e Bechara registram o valor causal de *desde que* com indicativo; por isso o modo, sozinho, não decide o valor. As obras divergem sobre quantos valores tem *sem que* (Cegalla, quatro; Bechara, seis); por isso a aula não fixa número. **Técnica da paráfrase (síntese autoral da Chancelaria):** reescreva o período com uma conjunção explícita de cada tipo candidato e veja qual preserva o sentido do contexto. Cunha fala em \"circunstâncias fronteiriças\" e Garcia usa a equivalência estrutural como método de estilo; a técnica, em si, é nossa.",
           "regras": [
             "A.a05.05",
-            "A.a05.06",
+            "A.a05.06"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**Caso-limite de fonte única (sem uso em item):** em *Ministro que seja, deve cumprir a lei*, Cunha (p. 619-620) admite a análise tradicional como concessiva e registra que há quem veja relativo em função de predicativo; a própria obra diz que a análise não é pacífica.",
+          "regras": [
             "A.a05.11"
           ]
         },
@@ -249,7 +249,7 @@
               "Proporcional",
               "*à medida que, à proporção que, quanto mais... mais*",
               "Quanto mais as partes cediam, mais o texto se aproximava do consenso.",
-              "Nas correlatas, a segunda é *principal* (Cunha); Bechara anota também tempo concomitante."
+              "Nas correlatas, a segunda é *principal* (Cunha); Bechara anota também tempo concomitante; Cunha lista *enquanto* e *ao passo que* entre as proporcionais."
             ]
           ],
           "regras": [
@@ -271,11 +271,11 @@
           "enunciado": "1) Desde que o comitê aprove o plano, os recursos serão liberados. 2) Desde que o comitê foi instalado, as reuniões são mensais. 3) O delegado falava como se o texto já estivesse aprovado. 4) Tão intensa foi a pressão que o texto foi retirado.",
           "passos": [
             "**(1)** Paráfrase *contanto que*; verbo no subjuntivo (*aprove*). Condicional.",
-            "**(2)** Paráfrase *desde o momento em que*; indicativo, fato passado e ainda vigente. Temporal.",
+            "**(2)** Com indicativo, *desde que* pode ser temporal ou causal. Aqui a paráfrase *desde o momento em que* preserva o sentido (a instalação marca o início do calendário mensal), enquanto *já que* não explicaria a periodicidade: o contexto fixa a leitura temporal.",
             "**(3)** *Como se* introduz uma comparação hipotética: o delegado agia de um modo que só caberia se o texto estivesse aprovado; verbo no subjuntivo (*estivesse*). Comparativa hipotética.",
             "**(4)** *Tão... que*: intensidade (*tão intensa*) e consequência (*o texto foi retirado*). Consecutiva."
           ],
-          "resposta": "(1) condicional; (2) temporal; (3) comparativa hipotética; (4) consecutiva.",
+          "resposta": "(1) condicional; (2) temporal (neste contexto); (3) comparativa hipotética; (4) consecutiva.",
           "regras": [
             "A.a05.05",
             "A.a05.09",
@@ -297,7 +297,7 @@
       "blocos": [
         {
           "t": "p",
-          "x": "A **reduzida** é uma oração dependente sem conjunção subordinativa e sem pronome relativo, com o verbo numa forma nominal (infinitivo, gerúndio ou particípio). Equivale a uma **desenvolvida**: verbo em forma finita, com conectivo. A conversão é um artifício de equivalência para reconhecer o valor, e não uma troca neutra: o valor sai do contexto.",
+          "x": "A **reduzida** é uma oração dependente (quase sempre subordinada, segundo Cegalla, p. 409; certos gerúndios são analisados por ele como coordenadas, p. 413) sem conjunção subordinativa e sem pronome relativo, com o verbo numa forma nominal (infinitivo, gerúndio ou particípio). Equivale a uma **desenvolvida**: verbo em forma finita, com conectivo. A conversão é um artifício de equivalência para reconhecer o valor, e não uma troca neutra: o valor sai do contexto.",
           "regras": [
             "A.a05.13"
           ]
@@ -328,7 +328,7 @@
             [
               "A missão viajou para negociar o acordo. (infinitivo)",
               "A missão viajou para que negociasse o acordo.",
-              "adverbial final"
+              "adverbial final (o sujeito de *negociasse* continua sendo *a missão*, recuperado pelo contexto)"
             ],
             [
               "É necessário revisar o texto. (infinitivo)",
@@ -343,7 +343,7 @@
         },
         {
           "t": "p",
-          "x": "O infinitivo forma reduzidas substantivas, adjetivas e adverbiais; o gerúndio, adjetivas e adverbiais; o particípio, adjetivas e adverbiais (temporais, causais, concessivas e condicionais). Muitas reduzidas admitem **mais de uma interpretação**: em *Tendo assinado o acordo, o país perdeu apoio*, a causa (*porque assinou*) e o tempo (*depois que assinou*) cabem na mesma forma; Cegalla (p. 414-415) lembra que elas se prestam a mais de uma interpretação, e a saída é desenvolver para eliminar a dúvida.",
+          "x": "O infinitivo forma reduzidas substantivas, adjetivas e adverbiais; o gerúndio, adjetivas e adverbiais; o particípio, adjetivas e adverbiais (temporais, causais, concessivas e condicionais). Muitas reduzidas admitem **mais de uma interpretação**: em *Tendo assinado o acordo, o país perdeu apoio*, a causa (*porque assinou*) e o tempo (*depois que assinou*) cabem na mesma forma; Cegalla (p. 414-415) lembra que elas se prestam a mais de uma interpretação; desenvolver a oração é um recurso de estudo para desfazer a dúvida (orientação desta aula, não de Cegalla).",
           "regras": [
             "A.a05.15",
             "A.a05.16"
@@ -351,7 +351,14 @@
         },
         {
           "t": "p",
-          "x": "**Não formam reduzida:** o infinitivo ou gerúndio de locução verbal (*A missão vai analisar o texto*: uma oração só); o infinitivo substantivado, de valor nominal (*O ir e vir dos negociadores cansou a plateia*); o particípio meramente adjetivo (*um país endividado*). As reduzidas fixas não se desdobram.",
+          "x": "**Não formam reduzida:** o infinitivo ou gerúndio de locução verbal (*A missão vai analisar o texto*: uma oração só); o infinitivo substantivado, de valor nominal (*O ir e vir dos negociadores cansou a plateia*); o particípio meramente adjetivo (*um país endividado*).",
+          "regras": [
+            "A.a05.14"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**Reduzidas fixas** (Cegalla, p. 409): algumas reduzidas resistem ao desdobramento (*Agrada-me ouvir os debates*); nelas a conversão exigiria mudar a construção.",
           "regras": [
             "A.a05.14"
           ]
@@ -396,7 +403,7 @@
           "t": "tabela",
           "cab": [
             "Sentido da principal ou tipo de oração",
-            "Modo da subordinada",
+            "Modo da subordinada (em regra)",
             "Exemplo"
           ],
           "linhas": [
@@ -431,13 +438,14 @@
               "Se o prazo fosse prorrogado, a comissão concluiria o texto."
             ]
           ],
+          "leg": "Em regra: *se* admite indicativo quando a hipótese é tida como real ou há ênfase (Garcia, Bechara e Cegalla registram esse uso); *embora* e *ainda que* pedem subjuntivo.",
           "regras": [
             "A.a05.18"
           ]
         },
         {
           "t": "p",
-          "x": "**Condicionais.** Cegalla (p. 586, 590-591) e Garcia (1.6.6, pdf p. 58-59, referência de estilo) descrevem os pares abaixo; Bechara (a30d›#436, item 4) trata de esquemas de tempos nas condicionais.",
+          "x": "**Condicionais.** Cegalla (p. 586, 590-591) e Garcia (1.6.6, pdf p. 58-59, referência de estilo) descrevem os pares abaixo; Bechara (a30c›#436, que continua em a30d, item 4) trata de esquemas de tempos nas condicionais. A forma é a mesma, mas as obras divergem na leitura do par imperfeito + futuro do pretérito: Bechara o liga a fato não realizado ou que certamente não se realizará; Garcia, a fato possível, provável ou desejável.",
           "regras": [
             "A.a05.19"
           ]
@@ -485,7 +493,7 @@
         },
         {
           "t": "p",
-          "x": "**Futuro do subjuntivo.** Aparece em condicionais, temporais e conformativas e em adjetivas, quando a principal está no presente ou no futuro: *Quando o texto chegar, decidiremos*; *Conforme o regimento dispuser, a votação será nominal*; *O delegado que discordar poderá registrar reserva*. Se o fato é passado, usa-se o indicativo: *Quando o texto chegou, decidimos*.",
+          "x": "**Futuro do subjuntivo.** Cunha (p. 488) o registra em adverbiais condicionais, conformativas e temporais e em adjetivas cuja principal vem no futuro ou no presente; Cegalla (p. 590-591) e Bechara (a29d›#258) trazem contextos semelhantes, com exemplos: *Quando o texto chegar, decidiremos*; *Conforme o regimento dispuser, a votação será nominal*; *O delegado que discordar poderá registrar reserva*. Se o fato é passado, usa-se o indicativo: *Quando o texto chegou, decidimos*.",
           "regras": [
             "A.a05.20"
           ]
@@ -493,14 +501,14 @@
         {
           "t": "pense",
           "q": "Por que *Quando o texto chegar, decidiremos* pede futuro do subjuntivo, e *Quando o texto chegou, decidimos*, pretérito do indicativo?",
-          "a": "Na primeira, a temporal refere fato futuro ou eventual, com principal no futuro: futuro do subjuntivo. Na segunda, o fato já ocorreu: indicativo (Cunha, Cegalla e Bechara registram o futuro do subjuntivo com principal no presente ou no futuro).",
+          "a": "Na primeira, a temporal refere fato futuro ou eventual, com principal no futuro: futuro do subjuntivo. Na segunda, o fato já ocorreu: indicativo (Cunha, p. 488, enuncia a condição sobre a principal; Cegalla e Bechara trazem os mesmos contextos com exemplos).",
           "regras": [
             "A.a05.20"
           ]
         },
         {
           "t": "atencao",
-          "x": "**Síntese autoral da Chancelaria:** como roteiro de estudo, a tendência é: principal no presente ou no futuro, subordinada no presente do subjuntivo (*A comissão quer que o texto seja revisto*); principal no pretérito, subordinada no imperfeito (*A comissão queria que o texto fosse revisto*). É organização didática desta unidade; as quatro obras relidas não trazem quadro de correlação nem regra geral. Cunha (p. 487, nota 11) fala de hábitos de concordância dos tempos, sem automatismo rígido; Bechara (a29d›#260) remete o assunto à Estilística. Por isso o sentido manda, e este quadro só vale como ponto de partida; só os três pontos anteriores são confirmados.",
+          "x": "**Síntese autoral da Chancelaria:** como roteiro de estudo, a tendência é: principal no presente ou no futuro, subordinada no presente do subjuntivo (*A comissão quer que o texto seja revisto*); principal no pretérito, subordinada no imperfeito (*A comissão queria que o texto fosse revisto*). É organização didática desta unidade; as quatro obras relidas não trazem quadro de correlação nem regra geral. Cunha (p. 487, nota 11) transcreve G. Moignet, que fala de certos hábitos de concordância dos tempos, sem automatismo rígido; Bechara (a29d›#260) remete o assunto à Estilística. Por isso o sentido manda, e este quadro só vale como ponto de partida; só os três pontos anteriores são confirmados.",
           "regras": [
             "A.a05.21"
           ]
@@ -527,7 +535,7 @@
           "passos": [
             "**Concluída a revisão:** particípio, sujeito *a revisão*, valor temporal (primeiro fato). Desenvolvida: *Depois que a revisão foi concluída*.",
             "**Sendo o texto consensual:** gerúndio, sujeito *o texto*, valor causal (razão da convocação). Desenvolvida: *como o texto era consensual*.",
-            "As desenvolvidas ficam no indicativo, porque os fatos são reais e passados, em consonância com a principal no pretérito."
+            "As desenvolvidas ficam no indicativo, porque os fatos são reais e passados."
           ],
           "resposta": "Depois que a revisão foi concluída e como o texto era consensual, a presidência convocou a assinatura.",
           "regras": [
@@ -579,7 +587,7 @@
         },
         {
           "t": "fonte",
-          "x": "O que as obras dizem, conforme relidas em 03/12/2026: Cunha & Cintra, p. 479-490, 600-604, 618-627; Cegalla, p. 396-403, 408-415, 586, 589-591; Bechara, a29d›#257-260; a30a›#304; a30c›#416-423; a30d›#436, #444-445, #448-451; Garcia (orientação de estilo, não norma): 1.6.3.3, pdf p. 48; 1.6.4, pdf p. 50-51; 1.6.6, pdf p. 58-59; 1.6.7.2, pdf p. 62; 4.4.5.1, pdf p. 175. Interpretação da Chancelaria: a técnica da paráfrase e o quadro de tendência da correlação de tempos e modos (síntese autoral; as obras lidas não trazem quadro de correlação). Os exemplos são originais.",
+          "x": "O que as obras dizem, conforme relidas em 03/12/2026: Cunha & Cintra, p. 479-490, 600-604, 618-627; Cegalla, p. 396-403, 408-415, 586, 589-591; Bechara, a29d›#257-260; a30a›#304; a30c›#416-423; a30c›#436 (continua no topo de a30d); a30d›#444-445, #448-451; Garcia (orientação de estilo, não norma): 1.6.3.3, pdf p. 48; 1.6.4, pdf p. 50-51; 1.6.6, pdf p. 58-59; 1.6.7.2, pdf p. 62; 4.4.5.1, pdf p. 175. Interpretação da Chancelaria: a técnica da paráfrase e o quadro de tendência da correlação de tempos e modos (síntese autoral; as obras lidas não trazem quadro de correlação). Os exemplos são originais.",
           "regras": [
             "A.a05.01",
             "A.a05.21"
