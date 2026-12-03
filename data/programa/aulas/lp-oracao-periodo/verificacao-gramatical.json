@@ -45,7 +45,7 @@
    "titulo": "Nova gramática do português contemporâneo",
    "edicao": "7.ª edição. O arquivo traz quatro formas, não harmonizadas: '7a edição' (rosto), '2a impressão', '7ª edição – 2016' e '7. ed., reimpr. 2017'",
    "editora": "Lexikon",
-   "cidade": null,
+   "cidade": "Rio de Janeiro (ficha catalográfica: \"Rio de Janeiro : Lexikon, 2017\"; pdf p. 5 do arquivo)",
    "ano": "2017 (©; uma das formas indica edição de 2016)",
    "isbn": "978-85-8300-031-0 (recurso eletrônico)",
    "formato": "PDF (795 páginas no arquivo; a ficha informa 800)",
@@ -75,7 +75,7 @@
    "titulo": "Comunicação em prosa moderna",
    "edicao": "27.ª edição",
    "editora": "FGV (Fundação Getulio Vargas)",
-   "cidade": null,
+   "cidade": "Rio de Janeiro (ficha: \"Rio de Janeiro : Editora FGV, 2010\"; pdf p. 3 do arquivo)",
    "ano": 2010,
    "isbn": "978-85-225-0831-0",
    "formato": "PDF (333 páginas no arquivo; 548 impressas; sem paginação impressa)",
@@ -103,13 +103,13 @@
    "data": "2026-12-03",
    "quem": "agente de releitura da Fase 1 (relatório releituras/cunha-garcia.md), leitura de texto extraído com conferência em imagem de p. 566, 603, 609, 487",
    "relido": "p. 117-119, 133-152, 154-175, 225, 231, 259-260, 276-279, 319-322, 355-368, 398-400, 422, 462-463, 479-490 (inclui nota 11 da p. 487), 522, 555-567, 593-604, 607-631 (PDF = impressa + 33 até p. 574 e + 32 depois).",
-   "naoRelido": "p. 160 (apesar de p. 160-161 citadas, a p. 160 não consta da lista de páginas relidas), 313, 336, 464-478, 491-510, 138 (esquema, só vista), 662-663 (pontuação), p. 632 (PDF 664), 'só' adjetivo; 'mesmo' como reforço de pronome."
+   "naoRelido": "p. 153 e 160-161 (relidos depois: ver entrada de 2026-12-03 abaixo), 313, 336, 464-478, 491-510, 138 (esquema, só vista), 662-663 (pontuação), p. 632 (PDF 664), 'só' adjetivo; 'mesmo' como reforço de pronome."
   },
   {
    "obra": "bechara",
    "data": "2026-12-03",
    "quem": "agente de releitura da Fase 1 (relatório releituras/bechara.md), texto do HTML do EPUB, com conferência de uma imagem (a30c›#431, img_67)",
-   "relido": "a26›#28-#31; a29›#151; a29b›#177-#178, #186, #188 obs. 3.ª, #206-#207, #211-#213, #229-#230; a29d›#257-#260, #263; a30›#264-#265, #269-#273; a30a›#297-#306; a30b›#350, #375-#391; a30c›#392-#437; a30d›#436-#455, #469, #485, #490; a31›#553.",
+   "relido": "a26›#28-#31; a29›#151; a29b›#177-#178, #186, #188 obs. 3.ª, #206-#207, #211-#213, #229-#230; a29d›#257-#260, #263; a30›#264-#265, #269-#273; a30a›#297-#306; a30b›#350, #375-#391; a30c›#392-#436 (o texto de #436 continua no topo de a30d); a30d›#437-#455, #469, #485, #490; a31›#553.",
    "naoRelido": "a30d›#457-#460; a30e›#505 e #507; a31›#563; a29b›#187; a29c, a27-a28, a32-a36; a30d›#463-#484 e #491-#522 (Unidade B), exceto #469, #485-#486, #490; quadros em imagem exceto a26 img_41, a30b img_60-62, a30c img_67; paginação impressa inexistente."
   },
   {
@@ -125,6 +125,34 @@
    "quem": "agente de releitura da Fase 1 (relatório releituras/cunha-garcia.md), texto nativo",
    "relido": "1.1 (pdf p. 23); 1.2 (pdf p. 26); 1.4.1-1.4.5 (pdf p. 28-32); 1.5.1 (pdf p. 39); 1.5.2 (pdf p. 41-43); 1.6.3.3 (pdf p. 48); 1.6.4 (pdf p. 49-51); 1.6.6 (pdf p. 58-59); 1.6.7.2 (pdf p. 61-62); 1.6.8 (só abertura, pdf p. 63); 2.8 (pdf p. 84-87); 4.3.1 (pdf p. 163-166); 4.4.5.1 (pdf p. 175).",
    "naoRelido": "1.6.5 (pdf p. 53-57), 1.6.8 completa, 3.4 (pdf p. 91-93), 4.4.5.6 (pdf p. 176-177), 1.5.3, 1.4.5 (paralelismo), 10 Ex.; exemplo de revisão de 4.2.3 (pdf p. 161) deliberadamente NÃO usado."
+  },
+  {
+   "obra": "cunha-cintra",
+   "data": "2026-12-03",
+   "quem": "revisores independentes das aulas (revisor-a01-a03, revisor-a04-a05-a07, revisor-a06-a08), conferência de fontes (fontes-unidade-A.md) e conferência do agente do registro no texto extraído",
+   "relido": "p. 153 (complemento nominal); p. 160-161 (predicativo do objeto; conteúdo confere); p. 356 (*mesmo* e *próprio* demonstrativos); p. 370 (emprego exclamativo dos interrogativos; cabeçalho impresso 370 = PDF 403); p. 564 (*mais bem/mais mal*, obs. 2); p. 567 (denotativas, itens 2 e 3); p. 144-145, 320-321, 358-364, 595-596, 609, 612, 619-620, 488 (conferidos).",
+   "naoRelido": "p. 225, 231, 259-260, 276-278, 313, 336, 355-357, 365-368, 479-485 (só 484-485 vistas), 522, 555-559, 593-594, 597-599, 604, 610-618, 623-631 não relidas na conferência independente; a dispensa do artigo com *cujo* em Cunha (p. 358-359) não relida."
+  },
+  {
+   "obra": "bechara",
+   "data": "2026-12-03",
+   "quem": "revisores independentes das aulas (revisor-a01-a03, revisor-a04-a05-a07, revisor-a06-a08), conferência de fontes (fontes-unidade-A.md) e conferência do agente do registro no texto extraído",
+   "relido": "a31›#546; a31›#553 (*é que*, realce); a30_notas.xhtml, nota 153 (*ter* por *haver*, ligada a a30b›#376; leitura integral da nota pela conferência de fontes); a30b›#376, #378, #384-390; a30c›#396, #414, #428, #435; a30d (item 4 das condicionais); a29b›#186; a30›#269 obs. 2.ª.",
+   "naoRelido": "Notas de fim (a29_notas, a30_notas) só lidas em parte: a nota 153 foi lida; as notas 160 (Said Ali, *quem* sem antecedente), 161 e 173 só por varredura de palavras-chave; a31_notas está vazia (100 caracteres). a29›#151, a29b›#177-178, #211, #229-230, a30›#264, #272-273, a30b›#350, a30c›#397-403, #409-412, #420-423, #431-434, a30d›#444-455, #469, #485, #490 não relidos pela conferência independente."
+  },
+  {
+   "obra": "cegalla",
+   "data": "2026-12-03",
+   "quem": "revisores independentes das aulas (revisor-a01-a03, revisor-a04-a05-a07, revisor-a06-a08), conferência de fontes (fontes-unidade-A.md) e conferência do agente do registro no texto extraído (leitura visual de imagens do PDF)",
+   "relido": "p. 262-264, 294, 319-322, 325-329, 339-340, 352-355, 362-366, 374-376, 377-382 (exceto p. 382), 385-386, 391-392, 395-403, 462-463, 562-563, 585-586, 589-591 (conferidos por imagem).",
+   "naoRelido": "p. 382 NÃO foi relida (é página de exercícios, citada por engano em bloco 'fonte' antes da correção); p. 219-225, 335-340 (parte), 343-351, 383-384, 387-390, 408-415, 421-427, 444-445, 538-546, 562 (parte), 567-568, 584-588 não relidas pela conferência independente."
+  },
+  {
+   "obra": "garcia",
+   "data": "2026-12-03",
+   "quem": "revisores independentes das aulas (revisor-a01-a03, revisor-a04-a05-a07, revisor-a06-a08), conferência de fontes (fontes-unidade-A.md) e conferência do agente do registro no texto extraído",
+   "relido": "1.1, 1.4.2 (trechos), 1.6.4 (início), 1.6.6, 4.4.5.1, 2.8 (início) conferidos.",
+   "naoRelido": "1.2-1.3 ('frase sem verbo') não confirmadas na conferência; 1.4.1, 1.4.3-1.4.5, 1.5.1-1.5.2, 1.6.3, 1.6.7.2, 4.3.1 não relidas pela conferência independente."
   }
  ],
  "regras": [
@@ -342,29 +370,40 @@
    "aula": "a01",
    "secao": "s3",
    "tema": "T01",
-   "enunciado": "O *que* exclamativo/intensivo ('Que calor!') é tratado como valor próprio do pronome indefinido.",
-   "status": "pendente",
-   "confianca": "baixa",
+   "enunciado": "O *que* exclamativo/intensivo ('Que calor!'): Cunha (p. 370) o trata como emprego exclamativo dos pronomes interrogativos; Bechara (a29b›#177; a30c›#410) o inclui no pronome indefinido, de sentido intensivo; Bechara trata *é que* à parte, como expressão de realce (a31›#553).",
+   "status": "confirmada",
+   "confianca": "media",
    "nomenclatura": {
     "adotada": null,
-    "alternativas": []
+    "alternativas": [
+     "emprego exclamativo do interrogativo (Cunha)",
+     "indefinido intensivo (Bechara)"
+    ]
    },
    "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 370 (seção \"Emprego exclamativo dos interrogativos\")",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Trata *que* exclamativo como emprego exclamativo dos pronomes interrogativos (*Que inocência! Que aurora!*). Rótulo difere de Bechara (interrogativo × indefinido). Relido pelo revisor independente das aulas a01-a03 e conferido no texto extraído (cabeçalho impresso 370) na atualização deste registro."
+    },
     {
      "obra": "bechara",
      "loc": "a29b›#177; a30c›#410",
      "trata": "sim",
-     "concorda": "sim",
+     "concorda": "com-ressalva",
      "relido": true,
-     "nota": "Sentido francamente intensivo na exclamação."
+     "nota": "Inclui o *que* exclamativo no indefinido, de sentido francamente intensivo. Rótulo difere de Cunha."
     },
     {
-     "obra": "cunha-cintra",
-     "loc": "p. 356-368",
-     "trata": "nao-trata",
-     "concorda": "n/a",
+     "obra": "bechara",
+     "loc": "a31›#553",
+     "trata": "parcial",
+     "concorda": "sim",
      "relido": true,
-     "nota": "Busca textual não achou seção sobre *que* exclamativo."
+     "nota": "Trata *é que* (*Nós é que sabemos viver*) como expressão expletiva ou de realce; ponto vizinho, não é o *que* exclamativo (ver A.a01.07). Leitura da Fase 1 (leituras.bechara)."
     },
     {
      "obra": "cegalla",
@@ -376,7 +415,7 @@
     }
    ],
    "usoEmExercicio": "nao-usar",
-   "pendencia": "Só Bechara trata; a aula pode mencionar em uma linha atribuída a ele, mas nenhum item objetivo depende disso."
+   "pendencia": "Os rótulos diferem (interrogativo em Cunha; indefinido em Bechara) e Cegalla não trata nas páginas relidas; a aula informa as duas atribuições e nenhum item objetivo depende do ponto."
   },
   {
    "id": "A.a01.07",
@@ -494,7 +533,7 @@
     },
     {
      "obra": "bechara",
-     "loc": "a30a›#304; a30d›#436",
+     "loc": "a30a›#304; a30c›#436 (continua em a30d)",
      "trata": "sim",
      "concorda": "com-ressalva",
      "relido": true,
@@ -554,7 +593,7 @@
    "aula": "a01",
    "secao": "s5",
    "tema": "T03/T06",
-   "enunciado": "*Só* e *mesmo* alternam entre adjetivo (varia) e advérbio/palavra denotativa (invariável): *só* de limitação ou realce; *mesmo* de inclusão ou realce, ou demonstrativo de identidade.",
+   "enunciado": "*Só* e *mesmo* alternam entre palavra variável e palavra denotativa/advérbio (invariável): *só* de limitação (ou exclusão) ou de realce; *mesmo* de inclusão ou de realce. *Mesmo* e *próprio* com o sentido de 'exato, idêntico, em pessoa' são demonstrativos (Cunha, p. 356), não 'adjetivo de identidade'.",
    "status": "confirmada",
    "confianca": "media",
    "nomenclatura": {
@@ -584,12 +623,12 @@
      "trata": "parcial",
      "concorda": "sim",
      "relido": true,
-     "nota": "*Mesmo* demonstrativo de identidade (p. 356) e denotativo de inclusão (p. 566). *Só* adjetivo não relido."
+     "nota": "*Mesmo* e *próprio* são demonstrativos quando significam 'exato', 'idêntico', 'em pessoa' (p. 356, item 2; conferido pelo revisor das aulas a01-a03); *mesmo* denotativo de inclusão (p. 566). *Só* adjetivo e *mesmo* como reforço de pronome não relidos."
     }
    ],
    "divergencia": {
     "bloco": false,
-    "descricao": "Rótulos diferem (limitação × exclusão); nenhum item usa o rótulo como resposta."
+    "descricao": "Rótulos diferem (limitação × exclusão); nenhum item usa o rótulo como resposta. Na análise adotada, *mesmo* de identidade é demonstrativo (Cunha p. 356)."
    },
    "usoEmExercicio": "enunciado-delimitador",
    "pendencia": null
@@ -599,7 +638,7 @@
    "aula": "a01",
    "secao": "s5",
    "tema": "T03",
-   "enunciado": "*Bem* e *mal* são advérbios (modo; *bem* também intensificador); antes de particípio usa-se *mais bem/mais mal*, e não *melhor/pior*.",
+   "enunciado": "*Bem* e *mal* são advérbios (modo; *bem* também intensificador). Antes de particípio, Cunha (p. 564, obs. 2) dá como preferíveis os comparativos regulares *mais bem/mais mal*; posposto ao particípio, só as formas sintéticas (*melhor/pior*). É preferência, não exclusão.",
    "status": "confirmada",
    "confianca": "media",
    "nomenclatura": {
@@ -613,7 +652,7 @@
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "Advérbio de modo; intensidade; comparativo regular antes de particípio."
+     "nota": "Advérbio de modo; intensidade; p. 564, obs. 2: *mais bem* e *mais mal* 'usados, de preferência, antes de adjetivos-particípios'; na posposição só as formas sintéticas (conferido pelo revisor das aulas a01-a03)."
     },
     {
      "obra": "bechara",
@@ -621,7 +660,7 @@
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "*Mais bem/mais mal* (só esse ponto; o resto do enunciado não é tratado por ele)."
+     "nota": "*Mais bem/mais mal* (só esse ponto; o resto do enunciado não é tratado por ele). Não afirma exclusão de *melhor/pior*."
     },
     {
      "obra": "cegalla",
@@ -658,19 +697,19 @@
     },
     {
      "obra": "cegalla",
-     "loc": "p. 401",
+     "loc": "p. 401-402",
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "*Mal* entre as temporais."
+     "nota": "*Mal* entre as temporais; o exemplo *Mal chegamos ao local* está na p. 402."
     },
     {
      "obra": "bechara",
-     "loc": "a30d›#436",
+     "loc": "a30c›#436 (continua em a30d)",
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "*Mal... quando*."
+     "nota": "*Mal... quando* (a lista das adverbiais começa no fim de a30c e continua no topo de a30d)."
     }
    ],
    "usoEmExercicio": "resposta-unica",
@@ -688,7 +727,7 @@
     "adotada": "palavras denotativas",
     "alternativas": [
      "denotadores (Bechara)",
-     "advérbios de exclusão/inclusão (conforme Cunha p. 567, item 3)"
+     "a NGP admite advérbios de exclusão e de inclusão e advérbios de oração (denotativas de situação) (Cunha p. 567, item 3)"
     ]
    },
    "fontes": [
@@ -698,7 +737,7 @@
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "Rótulo de Oiticica adotado 'provisoriamente'; critério de não modificar verbo, adjetivo ou advérbio; a NGP as trata como advérbios (p. 567, item 3)."
+     "nota": "Rótulo de Oiticica adotado 'provisoriamente'; critério de não modificar verbo, adjetivo ou advérbio; p. 567, item 2, recomenda dizer na análise 'palavra ou locução denotadora de...'; p. 567, item 3: a NGP admite advérbios de exclusão e de inclusão e considera advérbios de oração o que Cunha chama denotativas de situação (trata só algumas como advérbios, não todas)."
     },
     {
      "obra": "cegalla",
@@ -714,7 +753,7 @@
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "Chama 'denotadores'; 'palavras denotativas' = Oiticica."
+     "nota": "Chama 'denotadores' (oito grupos) e coincide em parte com as 'palavras denotativas' de Oiticica; a30›#269 obs. 2.ª."
     }
    ],
    "divergencia": {
@@ -759,11 +798,11 @@
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "Oito grupos, com expletivo e explicação."
+     "nota": "Oito grupos, com expletivo e explicação; *isto é* aparece em retificação (n.º 4) e em explicação (n.º 8); *só* em exclusão e em expletivo."
     }
    ],
    "usoEmExercicio": "enunciado-delimitador",
-   "pendencia": "Itens como *isto é* (retificação em Cunha; retificação e explanação em Cegalla; explicação em Bechara) e *só* não podem ser usados como resposta única."
+   "pendencia": "*Isto é* e *só* não podem ser usados como resposta única: *isto é* = retificação em Cunha (p. 567); retificação e explanação em Cegalla (p. 263); retificação e explicação em Bechara (a30›#269 obs. 2.ª). *Só* = exclusão e realce (Cunha p. 566), exclusão e expletivo (Bechara), limitação e realce (Cegalla p. 263). Cegalla separa exclusão de limitação; a aula as agrupa (simplificação didática)."
   },
   {
    "id": "A.a01.16",
@@ -982,7 +1021,7 @@
    "aula": "a02",
    "secao": "s2",
    "tema": "T07",
-   "enunciado": "'Frase' é o enunciado de sentido completo, com ou sem verbo (Cunha, Cegalla, Garcia); Bechara reserva 'frase' ao enunciado sem relação predicativa e chama de 'oração' o enunciado com ela.",
+   "enunciado": "'Frase' é o enunciado de sentido completo, com ou sem verbo (Cunha, Cegalla); Garcia (1.1; estilo, só atestação de uso) a define como enunciado suficiente, nem sempre com sujeito e predicado; Bechara reserva 'frase' ao enunciado sem relação predicativa e chama de 'oração' o enunciado com ela.",
    "status": "divergente",
    "confianca": "media",
    "nomenclatura": {
@@ -1012,9 +1051,9 @@
      "obra": "garcia",
      "loc": "1.1, pdf p. 23",
      "trata": "sim",
-     "concorda": "sim",
+     "concorda": "com-ressalva",
      "relido": true,
-     "nota": "Frase = enunciado suficiente; uma frase pode ter duas orações."
+     "nota": "1.1: frase = enunciado suficiente por si, 'normalmente', mas 'não obrigatoriamente', com sujeito e predicado; uma frase pode ter duas orações. 'Sem verbo' é matéria de 1.2-1.3, não afirmada em 1.1. Garcia é referência de estilo, não de norma."
     },
     {
      "obra": "bechara",
@@ -1027,7 +1066,7 @@
    ],
    "divergencia": {
     "bloco": true,
-    "descricao": "Cunha, Cegalla e Garcia usam 'frase' em sentido amplo; Bechara restringe. Efeito prático: o aluno deve reconhecer os dois usos."
+    "descricao": "Cunha e Cegalla usam 'frase' em sentido amplo (com ou sem verbo); Garcia só como atestação de uso (estilo); Bechara restringe. Efeito prático: o aluno deve reconhecer os dois usos."
    },
    "usoEmExercicio": "enunciado-delimitador",
    "pendencia": null
@@ -1217,7 +1256,7 @@
    "aula": "a02",
    "secao": "s3",
    "tema": "T08",
-   "enunciado": "Critério: sujeito oculto é identificável (desinência, contexto, outra oração); no indeterminado, o agente não é identificado. Pronome indefinido (*alguém, ninguém*) é sujeito expresso, não indeterminado (atribuído a Cegalla).",
+   "enunciado": "Critério: sujeito oculto é identificável (desinência, contexto, outra oração); no indeterminado, o agente não é identificado. Pronome indefinido (*alguém, ninguém*) é sujeito expresso, não indeterminado (Cegalla, p. 325; Bechara, a30b›#376, distingue as duas construções).",
    "status": "confirmada",
    "confianca": "alta",
    "nomenclatura": {
@@ -1247,11 +1286,11 @@
      "trata": "parcial",
      "concorda": "sim",
      "relido": true,
-     "nota": "Sujeito na desinência; indeterminado sem referente."
+     "nota": "Sujeito na desinência; indeterminado sem referente; distingue as orações de sujeito explícito constituído por pronome indefinido (*Alguém veio*) das de sujeito indeterminado."
     }
    ],
    "usoEmExercicio": "resposta-unica",
-   "pendencia": "A afirmação sobre pronome indefinido consta só de Cegalla (p. 325); atribuí-la a ele."
+   "pendencia": "Atribuir a Cegalla (p. 325) e, quanto à distinção entre sujeito explícito por indefinido e sujeito indeterminado, também a Bechara (a30b›#376); Cunha não trata o ponto nas passagens relidas."
   },
   {
    "id": "A.a02.08",
@@ -1381,8 +1420,8 @@
    "aula": "a02",
    "secao": "s4",
    "tema": "T09",
-   "enunciado": "Cunha e Cegalla registram *ter* = haver (impessoal) como corrente no português do Brasil, sem censura; Bechara não o trata nas passagens consultadas. A unidade só informa o fato e não o classifica como norma-padrão nem como erro.",
-   "status": "confirmada",
+   "enunciado": "Cunha (p. 144-145) e Cegalla (p. 463) registram *ter* = *haver* (impessoal) como corrente no português do Brasil, sem censura; Bechara (nota 153, ligada a a30b›#376) o classifica como incorreção na língua culta, embora dominante na fala e com aceitação crescente nos escritores modernos. A unidade só informa as posições e não o cobra em exercício.",
+   "status": "divergente",
    "confianca": "media",
    "nomenclatura": {
     "adotada": null,
@@ -1393,33 +1432,33 @@
      "obra": "cunha-cintra",
      "loc": "p. 144-145",
      "trata": "sim",
-     "concorda": "sim",
+     "concorda": "diverge",
      "relido": true,
-     "nota": "Obs. 3: corrente no Brasil; na língua literária, com abonações."
+     "nota": "Obs. 3: *ter* = *haver* 'corrente na linguagem coloquial do Brasil'; também em escritores; sem censura."
     },
     {
      "obra": "cegalla",
      "loc": "p. 463",
      "trata": "sim",
-     "concorda": "sim",
+     "concorda": "diverge",
      "relido": true,
-     "nota": "Generalizado na língua popular brasileira; sem censura."
+     "nota": "Generalizado na língua popular brasileira; 'não é estranho ao português europeu'; sem censura."
     },
     {
      "obra": "bechara",
-     "loc": "a30b; a30d; a30e; a31",
-     "trata": "nao-trata",
-     "concorda": "n/a",
+     "loc": "a30b›#376; a30_notas.xhtml, nota 153",
+     "trata": "sim",
+     "concorda": "diverge",
      "relido": true,
-     "nota": "Busca textual sem ocorrência: não localizado."
+     "nota": "Nota de fim 153 (ligada ao exemplo de *haver* de a30b›#376): 'Constitui incorreção, na língua culta' o emprego de *ter* por *haver*; corre vitorioso na conversação e 'já vai ganhando aceitação' nos escritores modernos brasileiros. Leitura feita pela conferência de fontes em 2026-12-03."
     }
    ],
    "divergencia": {
-    "bloco": false,
-    "descricao": "Registro descritivo de Cunha e Cegalla; omissão em Bechara."
+    "bloco": true,
+    "descricao": "Cunha e Cegalla registram o uso sem censura; Bechara (nota de fim 153) o chama 'incorreção na língua culta', ainda que dominante na fala. A aula apresenta as posições em bloco divergencia, sem decidir."
    },
    "usoEmExercicio": "nao-usar",
-   "pendencia": "Não usar em item objetivo; a aula apresenta em bloco atencao, com atribuição."
+   "pendencia": "Não usar em item objetivo; a aula apresenta as posições em bloco divergencia (regras: A.a02.11). Bloco a ser conferido na a02."
   },
   {
    "id": "A.a02.12",
@@ -1459,7 +1498,7 @@
    "aula": "a02",
    "secao": "s5",
    "tema": "T10",
-   "enunciado": "Tradição: três tipos de predicado (nominal, verbal, verbo-nominal). Bechara recusa a distinção entre verbal e nominal (e dispensa o verbo-nominal) e fala em predicado simples × complexo.",
+   "enunciado": "Tradição: três tipos de predicado (nominal, verbal, verbo-nominal). Bechara recusa a distinção entre verbal e nominal (e dispensa o verbo-nominal) e fala em predicado simples (verbo sem argumentos) × complexo (verbo com argumentos: complemento, predicativo); o 'complexo' abrange o que a tradição divide em nominal, verbal com complemento e verbo-nominal e não equivale ao verbo-nominal.",
    "status": "divergente",
    "confianca": "media",
    "nomenclatura": {
@@ -1491,7 +1530,7 @@
      "trata": "sim",
      "concorda": "diverge",
      "relido": true,
-     "nota": "Predicado simples/complexo; 'não distinção'."
+     "nota": "Predicado simples/complexo conforme o conteúdo léxico do verbo; a tradição passou a chamar 'nominal' esse tipo complexo; recusa a distinção verbal × nominal e o verbo-nominal (#386). Não há correspondente exato do verbo-nominal."
     }
    ],
    "divergencia": {
@@ -1506,7 +1545,7 @@
    "aula": "a02",
    "secao": "s5",
    "tema": "T10",
-   "enunciado": "Verbo de ligação (copulativo): une sujeito e predicativo e indica estado, mudança, continuidade ou aparência; o mesmo verbo (estar, andar, ficar, continuar) pode ser significativo. Bechara não adota a classe: *ser/estar* são verbos plenos.",
+   "enunciado": "Verbo de ligação (copulativo): une sujeito e predicativo e indica estado, mudança, continuidade ou aparência; o mesmo verbo (estar, andar, ficar, continuar) pode ser significativo. Bechara não adota a classe: *ser* e *estar* são verbos como os demais, núcleo do predicado (não meros ligadores).",
    "status": "divergente",
    "confianca": "media",
    "nomenclatura": {
@@ -1539,7 +1578,7 @@
      "trata": "sim",
      "concorda": "diverge",
      "relido": true,
-     "nota": "'Ligação' é rótulo da tradição; rejeita classe especial."
+     "nota": "*Ser, estar* etc. 'apresentam todas as condições necessárias à classe dos verbos'; 'toda relação predicativa tem por núcleo um verbo'; 'copulativos, de ligação ou relacionais' são nomes da tradição. Não usa o termo 'verbos plenos'."
     }
    ],
    "divergencia": {
@@ -1595,7 +1634,7 @@
    "aula": "a02",
    "secao": "s5",
    "tema": "T10/T11",
-   "enunciado": "Predicativo do objeto qualifica o objeto de verbos como *chamar, julgar, considerar, eleger, achar*; só ocorre em verbo-nominal, na tradição. Bechara o chama 'anexo predicativo' (Said Ali).",
+   "enunciado": "Predicativo do objeto qualifica o objeto de verbos como *chamar, julgar, considerar, eleger, achar*; só ocorre em verbo-nominal, na tradição. Bechara agrupa, sob 'anexo predicativo' (Said Ali), os predicativos de verbos de ação referidos ao sujeito ou ao objeto; para o objeto fala em 'predicativo do complemento direto'.",
    "status": "confirmada",
    "confianca": "alta",
    "nomenclatura": {
@@ -1617,17 +1656,17 @@
      "obra": "bechara",
      "loc": "a30b›#388",
      "trata": "sim",
-     "concorda": "sim",
+     "concorda": "com-ressalva",
      "relido": true,
-     "nota": "'Anexo predicativo'; comutável por *assim*; verbos que o pedem."
+     "nota": "'Anexo predicativo' (Said Ali) é mais amplo: determinante predicativo de verbo de ação referido ao sujeito (*Ele estudou atento*) ou ao complemento; para o objeto diz 'predicativo do complemento direto'; comutável por *assim*."
     },
     {
      "obra": "cunha-cintra",
      "loc": "p. 160-161",
      "trata": "sim",
      "concorda": "sim",
-     "relido": false,
-     "nota": "Só no verbo-nominal; com *chamar*, discute-se a análise. p. 160 não consta da lista de páginas relidas."
+     "relido": true,
+     "nota": "p. 160: 'O predicativo do objeto só aparece no predicado verbo-nominal'; p. 160-161: *chamar* + OI e lista de verbos (chamar, eleger, julgar, achar, considerar). Lido pela conferência de fontes em 2026-12-03 (conteúdo confere)."
     }
    ],
    "divergencia": {
@@ -1635,7 +1674,7 @@
     "descricao": "Nomenclatura; o fato coincide."
    },
    "usoEmExercicio": "enunciado-delimitador",
-   "pendencia": "Reler Cunha p. 160-161 antes de usar em item objetivo. O apoio vigente é Cegalla + Bechara (relidos)."
+   "pendencia": null
   },
   {
    "id": "A.a02.17",
@@ -2036,11 +2075,11 @@
    "fontes": [
     {
      "obra": "cunha-cintra",
-     "loc": "p. 158",
+     "loc": "p. 158; p. 319-320",
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "*Lhe(s)* 'essencialmente' OI."
+     "nota": "p. 158: *lhe(s)* 'essencialmente' OI; p. 319-320 (valores do *se*): *me, te, se, nos, vos* podem ser OD ou OI conforme o verbo. Relidos na conferência de fontes em 2026-12-03."
     },
     {
      "obra": "cegalla",
@@ -2052,11 +2091,11 @@
     },
     {
      "obra": "bechara",
-     "loc": "a30b›#385 e",
+     "loc": "a30b›#385 e; a29b›#186",
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "OI comutável por *lhe(s)*."
+     "nota": "OI comutável por *lhe(s)*; a29b›#186: *se* como OD, OI ou complemento relativo (interpretação contextual)."
     }
    ],
    "usoEmExercicio": "resposta-unica",
@@ -2353,7 +2392,7 @@
     }
    ],
    "usoEmExercicio": "nao-usar",
-   "pendencia": "Fonte única; aula pode mencionar na divergência do OI; nenhum item depende."
+   "pendencia": "Nas passagens relidas, só Bechara (a30b›#385 d) trata o caso, e diz que 'não há unanimidade'; a aula pode mencionar na divergência do OI, atribuído a ele, sem afirmar ausência nos demais; nenhum item depende."
   },
   {
    "id": "A.a03.13",
@@ -2489,7 +2528,7 @@
    "aula": "a03",
    "secao": "s5",
    "tema": "T15",
-   "enunciado": "Vozes verbais: ativa (sujeito agente), passiva (sujeito paciente: analítica com *ser* + particípio, ou pronominal) e reflexiva (sujeito agente e paciente). Só o verbo transitivo passa por conversão ativa ↔ passiva.",
+   "enunciado": "Vozes verbais: ativa (sujeito agente), passiva (sujeito paciente: analítica com *ser* + particípio, ou pronominal) e reflexiva (sujeito agente e paciente). Em regra só o verbo transitivo direto passa por conversão ativa ↔ passiva; há exceções registradas (*pagar, perdoar, obedecer* em Cegalla p. 339; *assistir, responder* em Bechara a30b›#385 b).",
    "status": "confirmada",
    "confianca": "alta",
    "nomenclatura": {
@@ -2574,7 +2613,7 @@
    "aula": "a03",
    "secao": "s5",
    "tema": "T02/T15",
-   "enunciado": "*Se* apassivador: verbo transitivo direto na 3.ª pessoa + *se*, com sujeito paciente e verbo concordando com ele; agente em geral não expresso. A regra completa de concordância é da Unidade B.",
+   "enunciado": "*Se* apassivador: verbo transitivo direto na 3.ª pessoa + *se*, com sujeito paciente e verbo concordando com ele; agente em geral não expresso. Na linguagem culta formal o singular (*Vende-se casas*) é desaconselhado (Cunha, p. 321, obs. 2: 'se evita'); não é erro absoluto. A regra completa de concordância é da Unidade B.",
    "status": "confirmada",
    "confianca": "alta",
    "nomenclatura": {
@@ -2588,7 +2627,7 @@
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "Apassivador; concordância; evita-se o singular na linguagem cuidada (p. 321, obs. 2)."
+     "nota": "Apassivador (p. 320, 399); p. 321, obs. 2: 'na linguagem cuidada se evita deixar o verbo no singular'."
     },
     {
      "obra": "cegalla",
@@ -2600,15 +2639,15 @@
     },
     {
      "obra": "bechara",
-     "loc": "a29b›#186, #230",
+     "loc": "a29b›#186, #230; a30b›#389",
      "trata": "sim",
-     "concorda": "sim",
+     "concorda": "com-ressalva",
      "relido": true,
-     "nota": "Passiva pronominal/reflexa; 'Vende-se casas' é antiliterário."
+     "nota": "Passiva pronominal/reflexa. a29b›#186: 'antiliterário' é citação de M. Aguiar, que considera 'ambas as sintaxes' corretas (estádios da língua); voz própria de Bechara, a30b›#389: *Aluga-se casas, Vende-se apartamentos* são formas 'irregulares à luz da língua exemplar'."
     }
    ],
    "usoEmExercicio": "resposta-unica",
-   "pendencia": null
+   "pendencia": "Não atribuir 'antiliterário' a Bechara: o termo é de citação de outro autor (M. Aguiar) em a29b›#186, que ali registra as 'duas sintaxes' como corretas (estádios da evolução da língua). A voz própria de Bechara está em a30b›#389: formas 'irregulares à luz da língua exemplar'."
   },
   {
    "id": "A.a03.19",
@@ -2629,7 +2668,7 @@
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "Verbos intransitivos ou transitivos usados como intransitivos."
+     "nota": "Verbos intransitivos ou transitivos usados como intransitivos; chama o *se* de símbolo de indeterminação sem lhe atribuir função sintática; só Bechara (a29b›#186) o lista entre as funções sintáticas do *se*."
     },
     {
      "obra": "cegalla",
@@ -2682,11 +2721,11 @@
     },
     {
      "obra": "bechara",
-     "loc": "a29b›#186",
+     "loc": "a29b›#186; a30b›#389",
      "trata": "parcial",
      "concorda": "com-ressalva",
      "relido": true,
-     "nota": "Evolução apassivador → indeterminador; explica 'Vende-se casas'."
+     "nota": "Evolução apassivador → indeterminador; contexto de *Vende-se casas* (citação de outro autor em #186; voz própria em a30b›#389)."
     }
    ],
    "usoEmExercicio": "resposta-unica",
@@ -2828,7 +2867,7 @@
    "aula": "a03",
    "secao": "s6",
    "tema": "T02",
-   "enunciado": "*Se* 'sujeito de infinitivo' (deixar-se levar): Cunha e Cegalla o classificam assim; Bechara recusa a noção de 'sujeito do infinitivo' (o termo é OD + predicativo).",
+   "enunciado": "*Se* 'sujeito de infinitivo' (*deixar-se levar*): Cunha e Cegalla o classificam assim; Bechara (a30b›#389) recusa a noção de 'sujeito do infinitivo' só nos verbos de percepção (*Ouço soprar o vento*: o termo seria OD, com o infinitivo como predicativo). A aplicação a *deixar-se convencer* é inferência da Chancelaria: Bechara não analisa o pronome *se* nesse caso.",
    "status": "divergente",
    "confianca": "media",
    "nomenclatura": {
@@ -2860,12 +2899,12 @@
      "trata": "sim",
      "concorda": "diverge",
      "relido": true,
-     "nota": "Recusa 'sujeito do infinitivo'."
+     "nota": "Recusa 'sujeito do infinitivo' com verbos de percepção (*Ouço soprar o vento, Vejo as árvores crescer*); não discute o *se* de *deixar-se* + infinitivo (extensão é inferência da Chancelaria); causativos (*deixar, mandar, fazer*) aparecem na parte seguinte, só mencionados."
     }
    ],
    "divergencia": {
     "bloco": true,
-    "descricao": "Nenhum item objetivo usa o ponto; apresentado só na divergência."
+    "descricao": "Nenhum item objetivo usa o ponto; apresentado só na divergência, com a extensão ao *se* declarada como inferência da Chancelaria."
    },
    "usoEmExercicio": "nao-usar",
    "pendencia": null
@@ -3076,7 +3115,7 @@
    "aula": "a04",
    "secao": "s3",
    "tema": "T16",
-   "enunciado": "*Pois* conclusivo vem posposto a um termo; *pois* explicativo, anteposto. Só *mas* ocupa obrigatoriamente o início da oração; as demais adversativas e conclusivas variam de posição.",
+   "enunciado": "*Pois* conclusivo vem posposto a um termo; *pois* explicativo, anteposto. Entre as adversativas (e as conclusivas deslocáveis), só *mas* ocupa obrigatoriamente o início da oração; *porém, contudo, todavia, entretanto* e as conclusivas *logo, portanto* podem ser deslocadas. A afirmação não vale em geral: *e, ou, nem, que* também iniciam a oração.",
    "status": "confirmada",
    "confianca": "media",
    "nomenclatura": {
@@ -3090,7 +3129,7 @@
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "*Pois* posposto = conclusivo; só *mas* obrigatoriamente no início."
+     "nota": "*Pois* posposto = conclusivo; p. 595: 'das conjunções coordenativas, apenas *mas*' obrigatoriamente no começo, no contexto das que podem ser deslocadas; p. 612 inclui as conclusivas deslocáveis."
     },
     {
      "obra": "cegalla",
@@ -3198,7 +3237,7 @@
      "trata": "sim",
      "concorda": "diverge",
      "relido": true,
-     "nota": "Justaposição, não conectores."
+     "nota": "a30c›#428: 'Podem-se incluir nas justapostas' as que a gramática tradicional arrola como distributivas; não são conectores. a30a›#300 só diz que 'alguns autores' assim entendem."
     }
    ],
    "divergencia": {
@@ -3516,7 +3555,7 @@
    "aula": "a04",
    "secao": "s5",
    "tema": "T18",
-   "enunciado": "Relativos: *que* (qualquer antecedente), *quem* (pessoa, em geral após preposição), *o qual* (clareza; depois de preposição), *cujo* (posse), *onde* (lugar), *quanto* (depois de *tudo/todos*); a função do relativo independe da do antecedente.",
+   "enunciado": "Relativos: *que* (qualquer antecedente), *quem* (pessoa; com antecedente expresso, só depois de preposição, Cunha p. 364 e Bechara a30c›#435 c; sem antecedente não exige preposição: *Quem assinar...*, ver A.a04.17), *o qual* (clareza; depois de preposição), *cujo* (posse), *onde* (lugar), *quanto* (depois de *tudo/todos*); a função do relativo independe da do antecedente.",
    "status": "confirmada",
    "confianca": "alta",
    "nomenclatura": {
@@ -3546,7 +3585,7 @@
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "Funções do relativo; *quem* só com preposição; *o qual* para clareza."
+     "nota": "Funções do relativo; *quem* com antecedente expresso vem com preposição (#435 c); *o qual* para clareza."
     }
    ],
    "usoEmExercicio": "resposta-unica",
@@ -3609,10 +3648,10 @@
     {
      "obra": "cunha-cintra",
      "loc": "p. 358-359, 364-365",
-     "trata": "sim",
+     "trata": "parcial",
      "concorda": "sim",
      "relido": true,
-     "nota": "Adjunto adnominal só *cujo*; concorda com a coisa possuída."
+     "nota": "*Cujo* é sempre adjunto adnominal; concorda com a coisa possuída (p. 358-359). A dispensa do artigo, nesta conferência, só consta em Cegalla (p. 567) e Bechara (#435 d); em Cunha não foi relida."
     },
     {
      "obra": "cegalla",
@@ -3639,7 +3678,7 @@
    "aula": "a04",
    "secao": "s5",
    "tema": "T18",
-   "enunciado": "Relativas sem antecedente (*quem, o que, quanto, onde*): duas análises: substantivada (Bechara, relativos 'indefinidos' em Cunha) ou desdobrável em 'aquele que' + adjetiva. Cegalla desaconselha o desdobramento.",
+   "enunciado": "Relativas sem antecedente (*quem, o que, quanto, onde*): Cunha (p. 360) descreve duas análises (relativos 'indefinidos', substantivada; e, segundo 'muitos gramáticos', antecedente interno *aquele que*); Bechara (a30c›#414) diz serem possíveis as duas maneiras; Cegalla (p. 391, 402) desaconselha o desdobramento de *quem* em *aquele que*. A Chancelaria apresenta as duas análises; não é posição única da tradição.",
    "status": "divergente",
    "confianca": "media",
    "nomenclatura": {
@@ -3653,9 +3692,9 @@
      "obra": "cunha-cintra",
      "loc": "p. 360",
      "trata": "sim",
-     "concorda": "sim",
+     "concorda": "com-ressalva",
      "relido": true,
-     "nota": "'Relativos indefinidos'; 'muitos gramáticos' desdobram."
+     "nota": "'Relativos indefinidos'; registra que 'muitos gramáticos' admitem antecedente interno (*aquele que*); descreve as duas análises, sem decidir."
     },
     {
      "obra": "cegalla",
@@ -3671,12 +3710,12 @@
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "Substantivação; 'são possíveis as duas maneiras'."
+     "nota": "Substantivação; 'são possíveis as duas maneiras' (#414 obs.). a30_notas, n. 160 (Said Ali, *quem* sem antecedente), vista só por varredura de palavras-chave."
     }
    ],
    "divergencia": {
     "bloco": true,
-    "descricao": "Bechara aceita as duas; item só de comparar."
+    "descricao": "Bechara aceita as duas análises; Cunha as descreve; Cegalla desaconselha o desdobramento. Item só de comparar; sem declaração, apresentar ambas."
    },
    "usoEmExercicio": "justificar-comparar",
    "pendencia": null
@@ -3686,7 +3725,7 @@
    "aula": "a04",
    "secao": "s6",
    "tema": "T22",
-   "enunciado": "Oração principal: Cunha e Cegalla a definem como a que não exerce função sintática em outra e tem dependente; Cegalla admite a coordenada que também é principal; Bechara aceita principais de várias 'categorias'.",
+   "enunciado": "Oração principal: Cegalla (p. 378) a define como a que não exerce função sintática e vem acompanhada de oração dependente, e só chama de principal a coordenada que tenha subordinada dependente dela; Cunha (p. 609) toma como traço essencial não exercer função em outra oração, reserva o nome a uma só principal no período por subordinação e rejeita 'subordinada e principal ao mesmo tempo'; Bechara (a30d›#438-440) aceita principais de várias 'categorias' e mais de uma.",
    "status": "divergente",
    "confianca": "media",
    "nomenclatura": {
@@ -3700,7 +3739,7 @@
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "Recusa 'subordinada e principal ao mesmo tempo'."
+     "nota": "p. 609: 'só há uma' principal, nome reservado 'com exclusividade'; traço essencial é não exercer função sintática em outra oração; rejeita 'subordinada e principal ao mesmo tempo'."
     },
     {
      "obra": "cegalla",
@@ -3708,7 +3747,7 @@
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "Coordenada pode ser principal; mais de uma principal no misto."
+     "nota": "p. 378: principal = sem função sintática, 'acompanhada de oração dependente'; coordenadas são também principais 'sempre que houver outras que delas dependem'. Sem dependente própria, só a primeira é principal (igual a Cunha)."
     },
     {
      "obra": "bechara",
@@ -3721,7 +3760,7 @@
    ],
    "divergencia": {
     "bloco": true,
-    "descricao": "Itens só com a posição declarada (uma só principal por período, por Cunha)."
+    "descricao": "Itens só com a posição declarada. A contagem só difere se alguma subordinada depender de uma coordenada; num período em que a coordenada não tem dependente, Cunha e Cegalla coincidem."
    },
    "usoEmExercicio": "enunciado-delimitador",
    "pendencia": null
@@ -3878,7 +3917,7 @@
     },
     {
      "obra": "bechara",
-     "loc": "a30d›#436; a30a›#304",
+     "loc": "a30c›#436 (continua em a30d); a30a›#304",
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
@@ -3893,7 +3932,7 @@
    "aula": "a05",
    "secao": "s2",
    "tema": "T19",
-   "enunciado": "Modais e locativas: Bechara e Cegalla as admitem (onze tipos), observando que a NGB as omite; Cunha trata nove tipos e não as reconhece. Bechara traz duas listas: dez (sem locativas) e onze.",
+   "enunciado": "Modais e locativas: Cegalla (p. 402) admite onze tipos e nota que a NGB não as consigna (modais) e não as menciona (locativas); Bechara admite onze (locativas n.º 8, modais n.º 9) e dez (modais *sem que, como*, sem locativas) e nota a omissão da NGB só quanto às modais; Cunha trata nove tipos e não as reconhece. *Como* modal consta só da lista de dez de Bechara; Cegalla dá *sem que*.",
    "status": "divergente",
    "confianca": "media",
    "nomenclatura": {
@@ -3917,15 +3956,15 @@
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "Onze tipos; 'omissão' quanto às modais."
+     "nota": "Onze tipos; 'omissão' quanto às modais; locativas 'não mencionadas na NGB' (p. 402)."
     },
     {
      "obra": "bechara",
-     "loc": "a30d›#436; a30a›#304",
+     "loc": "a30c›#436 (continua em a30d); a30a›#304",
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "Onze (a30d) e dez (a30a) tipos."
+     "nota": "Onze (lista que começa no fim de a30c e segue no topo de a30d) e dez (a30a›#304) tipos; 'A NGB não agasalhou as conjunções modais' (só modais)."
     }
    ],
    "divergencia": {
@@ -4007,7 +4046,7 @@
     },
     {
      "obra": "bechara",
-     "loc": "a30d›#436",
+     "loc": "a30c›#436 (continua em a30d)",
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
@@ -4022,7 +4061,7 @@
    "aula": "a05",
    "secao": "s3",
    "tema": "T19",
-   "enunciado": "Mesma conjunção, mais de um valor: *desde que* (temporal, condicional, causal); *como* (causal, comparativa, conformativa); *sem que*; *enquanto*; *ao passo que*. O contexto e a paráfrase decidem.",
+   "enunciado": "Mesma conjunção, mais de um valor: *desde que* (com indicativo, temporal ou causal; com subjuntivo, condicional); *como* (causal, comparativa, conformativa); *sem que*; *enquanto*; *ao passo que*. O contexto e a paráfrase decidem; *desde que* não tem resposta única sem contexto que fixe a leitura.",
    "status": "confirmada",
    "confianca": "alta",
    "nomenclatura": {
@@ -4044,15 +4083,15 @@
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "*Desde que* causal, condicional, temporal; *sem que* com vários valores."
+     "nota": "*Desde que* entre as causais (com indicativo), condicionais e temporais (p. 395, 402); *sem que* com vários valores."
     },
     {
      "obra": "bechara",
-     "loc": "a30d›#436",
+     "loc": "a30c›#436 (continua em a30d)",
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "*Sem que, enquanto, ao passo que, desde que*."
+     "nota": "*Sem que, enquanto, ao passo que, desde que* (item 1: causal com indicativo)."
     },
     {
      "obra": "garcia",
@@ -4060,11 +4099,11 @@
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "*Desde que/uma vez que*; *ao passo que/enquanto*."
+     "nota": "*Desde que/uma vez que* (com indicativo, sentido causal); *ao passo que/enquanto*."
     }
    ],
    "usoEmExercicio": "resposta-unica",
-   "pendencia": "As obras divergem sobre quantos valores tem *sem que* (Cegalla: quatro; Bechara: seis); a aula não afirma número."
+   "pendencia": "As obras divergem sobre quantos valores tem *sem que* (Cegalla: quatro; Bechara: seis); a aula não afirma número. *Desde que* + indicativo é temporal ou causal (Cegalla p. 395; Garcia 1.6.6; Bechara, item 1): item só com contexto que fixe a leitura. *Enquanto* e *ao passo que*: Cunha (p. 604, 623, segundo o revisor das aulas a04-a05-a07) os lista entre as proporcionais; Cegalla trata *enquanto* como temporal; Bechara dá a *enquanto* valor de contraposição."
   },
   {
    "id": "A.a05.06",
@@ -4265,7 +4304,7 @@
     },
     {
      "obra": "bechara",
-     "loc": "a30d›#436 e obs. 1.ª",
+     "loc": "a30c›#436 (continua em a30d) e obs. 1.ª",
      "trata": "sim",
      "concorda": "com-ressalva",
      "relido": true,
@@ -4335,11 +4374,11 @@
     },
     {
      "obra": "bechara",
-     "loc": "a30d›#436",
+     "loc": "a30c›#436 (continua em a30d)",
      "trata": "sim",
      "concorda": "com-ressalva",
      "relido": true,
-     "nota": "Proporcionais, também tempo concomitante."
+     "nota": "Proporcionais, também tempo concomitante; *enquanto* com valor de contraposição e *ao passo que* 'sem ideia proporcional' (observações)."
     }
    ],
    "usoEmExercicio": "enunciado-delimitador",
@@ -4391,7 +4430,7 @@
    "aula": "a05",
    "secao": "s4",
    "tema": "T20",
-   "enunciado": "Não formam reduzida: infinitivo ou gerúndio de locução verbal, infinitivo substantivado (valor nominal) e particípio meramente adjetivo; 'reduzidas fixas' não se desdobram.",
+   "enunciado": "Não formam reduzida: infinitivo ou gerúndio de locução verbal, infinitivo substantivado (valor nominal) e particípio meramente adjetivo. 'Reduzidas fixas' (Cegalla, p. 409) são reduzidas que resistem ao desdobramento, não exclusão da classe.",
    "status": "confirmada",
    "confianca": "media",
    "nomenclatura": {
@@ -4473,9 +4512,9 @@
    "aula": "a05",
    "secao": "s4",
    "tema": "T20",
-   "enunciado": "Muitas reduzidas admitem mais de uma interpretação (causa/tempo, sobretudo as de gerúndio e particípio); 'o fundamental não é classificar, mas usar com acerto'.",
+   "enunciado": "Muitas reduzidas admitem mais de uma interpretação (causa/tempo, sobretudo as de gerúndio e particípio); Cegalla (p. 414-415) observa que 'o fundamental não é classificar, mas usar com acerto'. Desenvolver a oração para desfazer a dúvida é recurso de estudo da aula, não proposta de Cegalla.",
    "status": "confirmada",
-   "confianca": "media",
+   "confianca": "baixa",
    "nomenclatura": {
     "adotada": null,
     "alternativas": []
@@ -4499,7 +4538,7 @@
     }
    ],
    "usoEmExercicio": "justificar-comparar",
-   "pendencia": "Garcia é referência de estilo; a ambiguidade é descritiva, e o apoio normativo é Cegalla."
+   "pendencia": "Garcia é referência de estilo e não conta como segunda obra normativa; o apoio normativo é Cegalla. Por isso a confiança é baixa; uso só em item de comparar."
   },
   {
    "id": "A.a05.17",
@@ -4539,7 +4578,7 @@
    "aula": "a05",
    "secao": "s5",
    "tema": "T21",
-   "enunciado": "O modo do verbo da subordinada depende do sentido da principal e do tipo de oração: indicativo com verbos de afirmar e dizer; subjuntivo com ordem, desejo, dúvida, finalidade, hipótese e concessão.",
+   "enunciado": "O modo do verbo da subordinada depende, em regra, do sentido da principal e do tipo de oração: indicativo com verbos de afirmar e dizer; subjuntivo com ordem, desejo, dúvida, finalidade, concessão e, em regra, hipótese. *Se* admite indicativo (hipótese tida como real; ênfase); *embora* e *ainda que* pedem subjuntivo.",
    "status": "confirmada",
    "confianca": "media",
    "nomenclatura": {
@@ -4573,7 +4612,7 @@
     }
    ],
    "usoEmExercicio": "enunciado-delimitador",
-   "pendencia": null
+   "pendencia": "Exceções registradas nas obras: Garcia 1.6.6 (*se* quase sempre com subjuntivo; indicativo por ênfase); Bechara (obs. das condicionais: uso coloquial com indicativo); Cegalla p. 398-399 (*se* causal e *se* = embora com indicativo); Cunha formula com 'geralmente' (p. 480). Em item, delimitar 'em regra'."
   },
   {
    "id": "A.a05.19",
@@ -4606,24 +4645,24 @@
     },
     {
      "obra": "bechara",
-     "loc": "a30d›#436 (item 4)",
+     "loc": "a30c›#436 (continua em a30d) (item 4)",
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "Três esquemas de tempos nas condicionais."
+     "nota": "Três esquemas de tempos nas condicionais (item 4); conferido na conferência de fontes em 2026-12-03 e pelo revisor das aulas a06 e a08. Bechara lê o par imperfeito + futuro do pretérito como fato não realizado ou, com certeza, não realizável; Garcia (1.6.6), como possível, provável ou desejável: a forma é a mesma, a leitura varia."
     }
    ],
    "usoEmExercicio": "enunciado-delimitador",
-   "pendencia": "Bechara descreve os esquemas em #436 item 4; reler e conferir o detalhe antes de usar em item objetivo."
+   "pendencia": null
   },
   {
    "id": "A.a05.20",
    "aula": "a05",
    "secao": "s5",
    "tema": "T21",
-   "enunciado": "O futuro do subjuntivo aparece em adverbiais condicionais, temporais e conformativas e em adjetivas, quando a principal está no futuro ou no presente (*Se transpuserem..., serão capturados*).",
+   "enunciado": "O futuro do subjuntivo aparece em adverbiais condicionais, temporais e conformativas e em adjetivas (Cunha, Cegalla e Bechara registram contextos); só Cunha (p. 488) enuncia a condição de a principal estar no futuro ou no presente (*Se transpuserem..., serão capturados*).",
    "status": "confirmada",
-   "confianca": "alta",
+   "confianca": "media",
    "nomenclatura": {
     "adotada": null,
     "alternativas": []
@@ -4635,23 +4674,23 @@
      "trata": "sim",
      "concorda": "sim",
      "relido": true,
-     "nota": "Futuro do subjuntivo."
+     "nota": "Futuro do subjuntivo em adverbiais condicionais, conformativas e temporais e em adjetivas 'cuja principal vem enunciada no futuro ou no presente' (p. 488)."
     },
     {
      "obra": "cegalla",
      "loc": "p. 590-591",
      "trata": "sim",
-     "concorda": "sim",
+     "concorda": "com-ressalva",
      "relido": true,
-     "nota": "Condicionais, temporais, proporcionais, adjetivas."
+     "nota": "Condicionais, temporais, proporcionais, adjetivas, com exemplos (p. 590-591); não enuncia a condição sobre a principal e não lista conformativas."
     },
     {
      "obra": "bechara",
      "loc": "a29d›#258",
      "trata": "sim",
-     "concorda": "sim",
+     "concorda": "com-ressalva",
      "relido": true,
-     "nota": "Citação de Epifânio: condicional, temporal, conformativa e adjetiva."
+     "nota": "Citação de Epifânio: condicional, temporal, conformativa e adjetiva; sem a condição sobre a principal."
     }
    ],
    "usoEmExercicio": "resposta-unica",
@@ -4662,7 +4701,7 @@
    "aula": "a05",
    "secao": "s5",
    "tema": "T21",
-   "enunciado": "Quadro de correlação de tempos e modos entre principal e subordinada (presente/presente, pretérito/imperfeito etc.) como roteiro didático. Nenhuma das quatro obras traz quadro nem regra geral; Cunha adverte contra 'automatismo rígido' e Bechara remete o assunto à Estilística.",
+   "enunciado": "Quadro de correlação de tempos e modos entre principal e subordinada (presente/presente, pretérito/imperfeito etc.) como roteiro didático. Nenhuma das quatro obras traz quadro nem regra geral; Cunha (p. 487, nota 11) transcreve G. Moignet, para quem há 'certos hábitos de concordância dos tempos' que não procedem de um automatismo rígido; Bechara remete o assunto à Estilística.",
    "status": "sintese-autoral",
    "confianca": "baixa",
    "nomenclatura": {
@@ -4676,7 +4715,7 @@
      "trata": "parcial",
      "concorda": "n/a",
      "relido": true,
-     "nota": "Contexto: 'certos hábitos de concordância dos tempos', sem automatismo rígido."
+     "nota": "Nota 11 (p. 487) é citação de G. Moignet (subjuntivo no latim pós-clássico e no francês antigo): 'certos hábitos de concordância dos tempos', sem automatismo rígido; não é afirmação de Cunha sobre o português."
     },
     {
      "obra": "bechara",
@@ -4693,49 +4732,56 @@
  ],
  "lacunas": [
   "NGB: texto da Portaria MEC nº 36/1959 não consultado; a nomenclatura é adotada por ser a das obras alinhadas a ela, sem afirmar o que a NGB 'prevê'.",
-  "Correlação de tempos e modos: nenhuma das quatro obras traz quadro ou regra geral. A unidade A trata como SÍNTESE AUTORAL explicitamente identificada, exceto: período condicional (Cegalla, Garcia, Bechara), futuro do subjuntivo (Cunha, Cegalla, Bechara) e modo por tipo de oração (Cunha, Bechara).",
-  "*Ter* impessoal: só Cunha (p. 144-145) e Cegalla (p. 463) o tratam; Bechara não foi localizado; sem classificação normativa.",
+  "Correlação de tempos e modos: nenhuma das quatro obras traz quadro ou regra geral. A unidade A trata como SÍNTESE AUTORAL explicitamente identificada, exceto: período condicional (Cegalla, Garcia, Bechara), futuro do subjuntivo (contextos nas três obras; a condição 'principal no presente ou no futuro' só em Cunha, p. 488) e modo por tipo de oração (Cunha, Bechara).",
+  "*Ter* impessoal: Cunha (p. 144-145) e Cegalla (p. 463) o registram sem censura; Bechara (nota 153 de a30_notas, ligada a a30b›#376) o classifica como incorreção na língua culta; divergência declarada (A.a02.11), sem classificação normativa pela unidade.",
   "'Ou seja': não localizado em nenhuma das obras; a aula não classifica.",
   "Polifuncionais *bem/mal/a*: sem tratamento unitário nas obras; *mais, tanto, só, mesmo* dispersos. Síntese autoral rotulada em A.a01.02.",
-  "*Que* exclamativo: só Bechara.",
+  "*Que* exclamativo: Cunha (p. 370) o trata como emprego exclamativo do interrogativo e Bechara, como indefinido intensivo; os rótulos diferem; sem uso em exercício (A.a01.06).",
   "Exemplos discutíveis a NÃO reproduzir: Cegalla p. 294 (exemplo de 'consecutiva' de valor ambíguo) e p. 327 (terceiro exemplo da obs. sobre *ser/estar* impessoais, ambíguo).",
   "Garcia não traz gabarito dos exercícios; os de Cegalla têm gabarito na p. 694, não lido. Todos os itens da unidade são autorais e o gabarito é próprio.",
   "Critério agente × paciente para CN × AN e 'complemento relativo': origem atribuída a Rocha Lima, não consultado.",
   "Prática das bancas quanto à nomenclatura não verificada; a afirmação de Bechara (a30c›#396) de que a doutrina de Rocha Lima é 'adotada por muitas bancas' é dele e não foi conferida.",
-  "Bechara: dentro da própria obra há duas listas de adverbiais (dez em a30a›#304; onze em a30d›#436); quadros em imagem não vistos (exceto os listados).",
+  "Bechara: dentro da própria obra há duas listas de adverbiais (dez em a30a›#304; onze em a30c›#436 (continua em a30d)); quadros em imagem não vistos (exceto os listados).",
   "Edição: Bechara 40.ª × '41.ed.' da ficha; Cunha com quatro formas de edição e 795 × 800 páginas; Cegalla sem edição, ano e ISBN; Garcia com 333 páginas no arquivo × 548 impressas.",
-  "Exemplos autorais das aulas não passam por motor automático; a conferência da análise e da grafia (Acordo Ortográfico/VOLP) é humana."
+  "Exemplos autorais das aulas não passam por motor automático; a conferência da análise e da grafia (Acordo Ortográfico/VOLP) é humana.",
+  "Notas de fim do Bechara (a29_notas, a30_notas) só lidas em parte; a nota 153 (*ter* impessoal) foi lida e as notas 160, 161 e 173 só por varredura de palavras-chave.",
+  "*Vende-se casas*: 'antiliterário' é citação de M. Aguiar em Bechara (a29b›#186), que ali registra as duas sintaxes como corretas; a voz própria de Bechara (a30b›#389) fala em formas 'irregulares à luz da língua exemplar'; Cunha (p. 321): 'se evita' na linguagem cuidada. Nunca apresentar como erro absoluto.",
+  "Cegalla p. 382 (exercícios) não foi relida; não usar como fonte."
  ],
  "pendencias": [
   "Registrar os SHA-256 completos das fontes públicas em unidade.json; o levantamento traz só prefixos (Said Ali, provas e editais).",
-  "Reler Cunha p. 160-161 antes de qualquer item objetivo sobre predicativo do objeto (A.a02.15) e Bechara a30e›#505 (A.a02.10) e a30d›#436 item 4 (A.a05.19).",
+  "Reler Bechara a30e›#505 (A.a02.10) antes de qualquer item objetivo sobre *ser* de tempo com plural; Cunha p. 160-161 (A.a02.16) e Bechara item 4 das condicionais (A.a05.19) já foram conferidos em 2026-12-03.",
   "Reler Cegalla p. 264 e 367 se o texto das aulas vier a afirmar a lista completa de denotativas ou a continuação do vocativo.",
   "Obter o texto da NGB (Portaria MEC nº 36/1959) para poder, se desejado, afirmar o que ela prevê.",
-  "Confirmar com o exemplar físico a edição, o ano, o ISBN e a cidade do Cegalla; cidade de Cunha e de Garcia.",
+  "Confirmar com o exemplar físico a edição, o ano, o ISBN e a cidade do Cegalla (a cidade de Cunha e de Garcia consta da ficha catalográfica: Rio de Janeiro).",
   "Conferir em provas anteriores a nomenclatura adotada pela banca (OI × complemento relativo; CN × AN; conjunções); até lá, itens só com enunciado delimitador.",
   "Revisão pedagógica final independente (cacd-revisao-pedagogica) da unidade, por quem não a redigiu.",
-  "Pontos 'se o' (colocação pronominal) ficam FORA da unidade A: Cunha p. 322 diz que *se* nunca se combina com *o/a/os/as*, sem condenar 'se o'; Cegalla não trata; só Bechara (a29b›#188 obs. 3.ª) rejeita. A confirmar na Unidade C; nenhum exercício da A depende disso."
+  "Pontos 'se o' (colocação pronominal) ficam FORA da unidade A: Cunha p. 322 diz que *se* nunca se combina com *o/a/os/as*, sem condenar 'se o'; Cegalla não trata; só Bechara (a29b›#188 obs. 3.ª) rejeita. A confirmar na Unidade C; nenhum exercício da A depende disso.",
+  "Ler as notas de fim do Bechara (a29_notas, a30_notas) por inteiro antes de afirmar que ele 'não trata' qualquer ponto da unidade; hoje só a nota 153 foi lida e as notas 160, 161 e 173 por varredura.",
+  "Garantir nos blocos `fonte` das aulas que não constem Cegalla p. 382 nem páginas de exercícios das obras, e que as remissões de Bechara usem a30c›#436 (continua em a30d).",
+  "Conferir na a02 o bloco `divergencia` com regras:[\"A.a02.11\"] (*ter* impessoal), exigido pelo status divergente da regra."
  ],
  "contagem": {
   "total": 107,
   "porStatus": {
    "confirmada": 80,
    "sintese-autoral": 5,
-   "pendente": 6,
-   "divergente": 16
+   "pendente": 5,
+   "divergente": 17
   },
   "porConfianca": {
-   "media": 45,
-   "alta": 55,
+   "media": 46,
+   "alta": 54,
    "baixa": 7
   },
   "porStatusEConfianca": {
-   "confirmada/alta": 55,
+   "confirmada/alta": 54,
    "confirmada/media": 25,
-   "divergente/media": 16,
-   "pendente/baixa": 6,
-   "sintese-autoral/baixa": 1,
-   "sintese-autoral/media": 4
+   "divergente/media": 17,
+   "pendente/baixa": 5,
+   "sintese-autoral/media": 4,
+   "confirmada/baixa": 1,
+   "sintese-autoral/baixa": 1
   },
   "porAula": {
    "a01": 19,
