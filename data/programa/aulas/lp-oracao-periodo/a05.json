@@ -1,0 +1,591 @@
+{
+  "id": "a05",
+  "tipo": "aula",
+  "titulo": "Adverbiais, reduzidas e correlação",
+  "objetivos": [
+    "Classificar as adverbiais pelos nove tipos da tradição e reconhecer as modais e locativas de Bechara e Cegalla.",
+    "Decidir o valor de conjunções polissêmicas, como desde que e como, por paráfrase.",
+    "Converter orações reduzidas em desenvolvidas e o inverso, preservando valor e sujeito.",
+    "Aplicar a correspondência de tempos e modos nas condicionais e no futuro do subjuntivo, distinguindo o que as obras confirmam da síntese autoral."
+  ],
+  "secoes": [
+    {
+      "id": "s1",
+      "titulo": "Diagnóstico",
+      "blocos": [
+        {
+          "t": "p",
+          "x": "Responda de cabeça e confira. Os itens retomam o que a Aula 4 deixou pronto (subordinação por função) e antecipam a conversão de reduzidas e a correspondência de tempos."
+        },
+        {
+          "t": "pense",
+          "q": "Troque a oração por um adjunto adverbial e diga o tipo: *Assim que o quórum foi atingido, a sessão foi aberta.*",
+          "a": "*Logo depois de atingido o quórum*, ou *em seguida*: tempo. Adverbial temporal; a conjunção equivalente (*assim que*) denuncia o valor (Aula 5, seção 2).",
+          "regras": [
+            "A.a05.01",
+            "A.a05.03"
+          ]
+        },
+        {
+          "t": "pense",
+          "q": "O valor de *desde que* é o mesmo em *Desde que o regimento foi alterado, as sessões duram menos* e em *Desde que haja quórum, a sessão pode começar*?",
+          "a": "Não. No primeiro, temporal (*desde o momento em que*; indicativo). No segundo, condicional (*contanto que*; subjuntivo). O contexto e a paráfrase decidem (Aula 5, seção 3).",
+          "regras": [
+            "A.a05.05"
+          ]
+        },
+        {
+          "t": "pense",
+          "q": "Desenvolva: *Ao chegar ao plenário, o ministro cumprimentou os presentes.*",
+          "a": "*Quando chegou ao plenário, o ministro cumprimentou os presentes.* Reduzida de infinitivo, valor temporal (Aula 5, seção 4).",
+          "regras": [
+            "A.a05.13",
+            "A.a05.15"
+          ]
+        },
+        {
+          "t": "pense",
+          "q": "Complete: *Se o prazo ___ (prorrogar), a comissão concluiria o texto.*",
+          "a": "*Fosse prorrogado*: imperfeito do subjuntivo na condição, futuro do pretérito na principal (Aula 5, seção 5).",
+          "regras": [
+            "A.a05.19"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "titulo": "Adverbiais: tipos e conjunções",
+      "blocos": [
+        {
+          "t": "p",
+          "x": "A adverbial exerce a função de **adjunto adverbial** da oração principal. O teste é a comutação: a oração se troca por um advérbio ou locução adverbial, e a conjunção equivalente indica o tipo. Os nove tipos abaixo são comuns às três obras que sustentam a unidade.",
+          "regras": [
+            "A.a05.01",
+            "A.a05.03"
+          ]
+        },
+        {
+          "t": "tabela",
+          "cab": [
+            "Tipo e conjunções típicas",
+            "Exemplo",
+            "Valor"
+          ],
+          "linhas": [
+            [
+              "**Causal:** *porque, já que, uma vez que*",
+              "Como o relatório estava incompleto, a votação foi adiada.",
+              "causa do fato"
+            ],
+            [
+              "**Concessiva:** *embora, ainda que, conquanto*",
+              "Embora tenha sido consultada, a missão não se manifestou.",
+              "obstáculo que não impede (subjuntivo)"
+            ],
+            [
+              "**Condicional:** *se, caso, a menos que*",
+              "Caso o prazo se esgote, a oferta caduca.",
+              "condição"
+            ],
+            [
+              "**Final:** *para que*",
+              "Redigiu-se a nota para que todos a compreendessem.",
+              "finalidade"
+            ],
+            [
+              "**Temporal:** *quando, assim que, logo que*",
+              "Assim que o quórum foi atingido, a sessão foi aberta.",
+              "tempo"
+            ],
+            [
+              "**Consecutiva:** *de modo que; tão... que*",
+              "A proposta foi tão ampla que ninguém a rejeitou.",
+              "consequência de uma intensidade"
+            ],
+            [
+              "**Comparativa:** *que, do que, quanto, como*",
+              "A adesão foi maior do que se previa.",
+              "comparação"
+            ],
+            [
+              "**Conformativa:** *conforme, segundo, consoante*",
+              "Conforme o regimento prevê, o voto é secreto.",
+              "conformidade"
+            ],
+            [
+              "**Proporcional:** *à medida que*",
+              "À medida que as negociações avançavam, o clima melhorava.",
+              "proporção"
+            ]
+          ],
+          "regras": [
+            "A.a05.01",
+            "A.a05.04"
+          ]
+        },
+        {
+          "t": "resolvido",
+          "titulo": "Classifique e prove por substituição",
+          "enunciado": "1) Logo que o relatório circulou, as críticas começaram. 2) Ainda que o prazo seja curto, a comissão cumprirá o cronograma. 3) Segundo o regimento dispõe, a votação é nominal.",
+          "passos": [
+            "**(1)** Troca por adjunto: *logo após a circulação do relatório*. A conjunção *logo que* é das temporais. Temporal.",
+            "**(2)** Troca: *apesar do prazo curto*. *Ainda que* é conjunção concessiva e pede subjuntivo (*seja*). Concessiva.",
+            "**(3)** Troca: *de acordo com o regimento*. *Segundo* funciona aqui como conjunção conformativa. Conformativa."
+          ],
+          "resposta": "(1) temporal; (2) concessiva; (3) conformativa.",
+          "regras": [
+            "A.a05.03",
+            "A.a05.04"
+          ]
+        },
+        {
+          "t": "divergencia",
+          "x": "**Nove × onze tipos.** Cunha e Cintra tratam nove tipos de adverbiais. Bechara e Cegalla admitem onze, com as modais (*sem que, como*) e as locativas (*onde* sem antecedente: *Onde houver consenso, avançaremos*); ambos notam que a nomenclatura tradicional não as contempla. Bechara traz ainda uma lista de dez, sem as locativas, noutro ponto. A oração é a mesma; muda o rótulo. Sem declaração, use os nove e reconheça os outros dois.",
+          "regras": [
+            "A.a05.02"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "titulo": "Polissemia, como se, comparativas e consecutivas",
+      "blocos": [
+        {
+          "t": "p",
+          "x": "Muitas conjunções não têm valor único: o tipo sai do contexto e da paráfrase, e não da forma isolada (Cegalla e Cunha tratam as fronteiras entre os tipos como esperadas). A tabela mostra conjunções que mudam de tipo em períodos nossos.",
+          "regras": [
+            "A.a05.05"
+          ]
+        },
+        {
+          "t": "tabela",
+          "cab": [
+            "Conjunção",
+            "Valor",
+            "Exemplo",
+            "Prova"
+          ],
+          "linhas": [
+            [
+              "*desde que*",
+              "temporal (indicativo)",
+              "Desde que o regimento foi alterado, as sessões duram menos.",
+              "= *desde o momento em que*"
+            ],
+            [
+              "*desde que*",
+              "condicional (subjuntivo)",
+              "Desde que haja quórum, a sessão pode começar.",
+              "= *contanto que*, *se*"
+            ],
+            [
+              "*como*",
+              "causal (anteposto)",
+              "Como a coordenação falhou, o comunicado saiu truncado.",
+              "= *já que*"
+            ],
+            [
+              "*como*",
+              "conformativo",
+              "Como determina o estatuto, a eleição será bienal.",
+              "= *conforme*"
+            ],
+            [
+              "*como*",
+              "comparativo",
+              "O embaixador negocia como joga xadrez: com paciência.",
+              "= *da mesma maneira que*"
+            ],
+            [
+              "*enquanto*",
+              "tempo concomitante",
+              "Enquanto as delegações discutiam, o secretariado redigia a ata.",
+              "= *ao mesmo tempo que*"
+            ],
+            [
+              "*enquanto*",
+              "oposição",
+              "Enquanto o norte pedia abertura, o sul defendia a proteção.",
+              "= *ao passo que*"
+            ]
+          ],
+          "regras": [
+            "A.a05.05"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Cegalla e Garcia registram ainda o valor causal de *desde que*, e as obras divergem sobre quantos valores tem *sem que* (Cegalla, quatro; Bechara, seis); por isso a aula não fixa número. **Técnica da paráfrase (síntese autoral da Chancelaria):** reescreva o período com uma conjunção explícita de cada tipo candidato e veja qual preserva o sentido do contexto. Cunha fala em \"circunstâncias fronteiriças\" e Garcia usa a equivalência estrutural como método de estilo; a técnica, em si, é nossa. Sobre *Padre que seja*, Cunha (p. 619-620) admite a análise tradicional (concessiva) e registra quem veja relativo predicativo; análise não pacífica, que não deve ser tomada como resposta única.",
+          "regras": [
+            "A.a05.05",
+            "A.a05.06",
+            "A.a05.11"
+          ]
+        },
+        {
+          "t": "tabela",
+          "cab": [
+            "Tipo",
+            "Quantificador ou conectivo",
+            "Exemplo",
+            "Observação"
+          ],
+          "linhas": [
+            [
+              "Comparativa",
+              "*mais, menos, maior, melhor* + *que/do que*; *tão/tanto* + *como/quanto*; *tal* + *qual*",
+              "As exportações cresceram mais do que as importações.",
+              "O verbo da segunda parte costuma ficar subentendido (*cresceram*)."
+            ],
+            [
+              "Consecutiva",
+              "*tão, tanto, tal, tamanho* + *que*; *de modo que*",
+              "A pressão foi tamanha que o texto foi retirado.",
+              "O intensivo pode estar oculto; *de modo que* pode ser consecutiva, conclusiva ou final (Garcia)."
+            ],
+            [
+              "Proporcional",
+              "*à medida que, à proporção que, quanto mais... mais*",
+              "Quanto mais as partes cediam, mais o texto se aproximava do consenso.",
+              "Nas correlatas, a segunda é *principal* (Cunha); Bechara anota também tempo concomitante."
+            ]
+          ],
+          "regras": [
+            "A.a05.07",
+            "A.a05.09",
+            "A.a05.12"
+          ]
+        },
+        {
+          "t": "divergencia",
+          "x": "**Comparativas e consecutivas.** Cunha as trata como adverbiais; Cegalla chama a análise do verbo subentendido de tradicional, mas artificial; Bechara as separa das adverbiais propriamente ditas porque dependem de quantificador. Nota teórica: nenhum item depende dela.",
+          "regras": [
+            "A.a05.08"
+          ]
+        },
+        {
+          "t": "resolvido",
+          "titulo": "Decida o valor da conjunção",
+          "enunciado": "1) Desde que o comitê aprove o plano, os recursos serão liberados. 2) Desde que o comitê foi instalado, as reuniões são mensais. 3) O delegado falava como se o texto já estivesse aprovado. 4) Tão intensa foi a pressão que o texto foi retirado.",
+          "passos": [
+            "**(1)** Paráfrase *contanto que*; verbo no subjuntivo (*aprove*). Condicional.",
+            "**(2)** Paráfrase *desde o momento em que*; indicativo, fato passado e ainda vigente. Temporal.",
+            "**(3)** *Como se* introduz uma comparação hipotética: o delegado agia de um modo que só caberia se o texto estivesse aprovado; verbo no subjuntivo (*estivesse*). Comparativa hipotética.",
+            "**(4)** *Tão... que*: intensidade (*tão intensa*) e consequência (*o texto foi retirado*). Consecutiva."
+          ],
+          "resposta": "(1) condicional; (2) temporal; (3) comparativa hipotética; (4) consecutiva.",
+          "regras": [
+            "A.a05.05",
+            "A.a05.09",
+            "A.a05.10"
+          ]
+        },
+        {
+          "t": "pegadinha",
+          "x": "***Como se* não é *como* + *se* condicional.** Cunha, Cegalla e Bechara a tratam como comparativa hipotética única (locução comparativa, subjuntivo); Bechara registra que a maioria desdobra em comparativa + condicional, e a análise em duas orações fica mencionada, não adotada.",
+          "regras": [
+            "A.a05.10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "titulo": "Reduzidas e desenvolvidas",
+      "blocos": [
+        {
+          "t": "p",
+          "x": "A **reduzida** é uma oração dependente sem conjunção subordinativa e sem pronome relativo, com o verbo numa forma nominal (infinitivo, gerúndio ou particípio). Equivale a uma **desenvolvida**: verbo em forma finita, com conectivo. A conversão é um artifício de equivalência para reconhecer o valor, e não uma troca neutra: o valor sai do contexto.",
+          "regras": [
+            "A.a05.13"
+          ]
+        },
+        {
+          "t": "tabela",
+          "cab": [
+            "Reduzida",
+            "Desenvolvida",
+            "Valor"
+          ],
+          "linhas": [
+            [
+              "Ao chegar ao plenário, o ministro cumprimentou os presentes. (infinitivo)",
+              "Quando chegou ao plenário, o ministro cumprimentou os presentes.",
+              "adverbial temporal"
+            ],
+            [
+              "Sendo o quórum insuficiente, a sessão foi suspensa. (gerúndio)",
+              "Como o quórum era insuficiente, a sessão foi suspensa.",
+              "adverbial causal"
+            ],
+            [
+              "Concluída a leitura, abriu-se o debate. (particípio)",
+              "Depois que a leitura foi concluída, abriu-se o debate.",
+              "adverbial temporal"
+            ],
+            [
+              "A missão viajou para negociar o acordo. (infinitivo)",
+              "A missão viajou para que negociasse o acordo.",
+              "adverbial final"
+            ],
+            [
+              "É necessário revisar o texto. (infinitivo)",
+              "É necessário que se revise o texto.",
+              "substantiva subjetiva"
+            ]
+          ],
+          "regras": [
+            "A.a05.13",
+            "A.a05.15"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "O infinitivo forma reduzidas substantivas, adjetivas e adverbiais; o gerúndio, adjetivas e adverbiais; o particípio, adjetivas e adverbiais (temporais, causais, concessivas e condicionais). Muitas reduzidas admitem **mais de uma interpretação**: em *Tendo assinado o acordo, o país perdeu apoio*, a causa (*porque assinou*) e o tempo (*depois que assinou*) cabem na mesma forma; Cegalla (p. 414-415) lembra que elas se prestam a mais de uma interpretação, e a saída é desenvolver para eliminar a dúvida.",
+          "regras": [
+            "A.a05.15",
+            "A.a05.16"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**Não formam reduzida:** o infinitivo ou gerúndio de locução verbal (*A missão vai analisar o texto*: uma oração só); o infinitivo substantivado, de valor nominal (*O ir e vir dos negociadores cansou a plateia*); o particípio meramente adjetivo (*um país endividado*). As reduzidas fixas não se desdobram.",
+          "regras": [
+            "A.a05.14"
+          ]
+        },
+        {
+          "t": "resolvido",
+          "titulo": "Converta nos dois sentidos, mantendo o valor",
+          "enunciado": "1) Quando o relatório foi publicado, o mercado reagiu. 2) Não dispondo de quórum, a comissão adiou a votação.",
+          "passos": [
+            "**(1)** Desenvolvida temporal, sujeito *o relatório*. Reduzida de particípio: *Publicado o relatório, o mercado reagiu.* (também *Ao ser publicado o relatório*).",
+            "**(2)** Reduzida de gerúndio, sujeito *a comissão* (o da principal), valor causal: *Como não dispunha de quórum, a comissão adiou a votação.*",
+            "Confira se o valor e o sujeito foram preservados: a conversão não pode trocar um pelo outro."
+          ],
+          "resposta": "(1) *Publicado o relatório, o mercado reagiu*; (2) *Como não dispunha de quórum, a comissão adiou a votação*.",
+          "regras": [
+            "A.a05.13",
+            "A.a05.15"
+          ]
+        },
+        {
+          "t": "atencao",
+          "x": "**Orientação de estilo (Garcia, 4.4.5.1, pdf p. 175), não norma gramatical.** O sujeito da reduzida de gerúndio ou infinitivo é, em princípio, o da principal; se for outro, convém explicitá-lo ou desenvolver a oração. *Ao deixar o plenário, o telefone do ministro tocou* sugere que o telefone deixou o plenário; *Quando o ministro deixou o plenário, o telefone dele tocou* resolve. Ponto de fonte única, sem item objetivo.",
+          "regras": [
+            "A.a05.17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "titulo": "Correlação de tempos e modos",
+      "blocos": [
+        {
+          "t": "p",
+          "x": "Esta seção mistura duas coisas, e a separação importa. Primeiro, três pontos que as obras relidas confirmam: o modo conforme o sentido, a correspondência nas condicionais e o futuro do subjuntivo. Depois, um quadro de tendência que é **síntese autoral desta unidade**, identificado como tal na última caixa.",
+          "regras": [
+            "A.a05.18",
+            "A.a05.21"
+          ]
+        },
+        {
+          "t": "tabela",
+          "cab": [
+            "Sentido da principal ou tipo de oração",
+            "Modo da subordinada",
+            "Exemplo"
+          ],
+          "linhas": [
+            [
+              "afirmar, dizer",
+              "indicativo",
+              "A chancelaria declarou que o texto foi publicado."
+            ],
+            [
+              "ordem, desejo",
+              "subjuntivo",
+              "A presidência determinou que o texto fosse revisto."
+            ],
+            [
+              "dúvida",
+              "subjuntivo",
+              "O comitê duvida que o prazo seja suficiente."
+            ],
+            [
+              "finalidade",
+              "subjuntivo",
+              "Revisou-se o texto para que todos o compreendessem."
+            ],
+            [
+              "concessão",
+              "subjuntivo",
+              "Embora o prazo tenha sido prorrogado, a mesa não decidiu."
+            ],
+            [
+              "hipótese",
+              "subjuntivo",
+              "Se o prazo fosse prorrogado, a comissão concluiria o texto."
+            ]
+          ],
+          "regras": [
+            "A.a05.18"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**Condicionais.** Cegalla (p. 586, 590-591) e Garcia (1.6.6, pdf p. 58-59, referência de estilo) descrevem os pares abaixo; Bechara (a30d›#436, item 4) trata de esquemas de tempos nas condicionais.",
+          "regras": [
+            "A.a05.19"
+          ]
+        },
+        {
+          "t": "tabela",
+          "cab": [
+            "Condição (*se* +)",
+            "Principal",
+            "Exemplo"
+          ],
+          "linhas": [
+            [
+              "imperfeito do subjuntivo",
+              "futuro do pretérito",
+              "Se o prazo fosse prorrogado, a comissão concluiria o texto."
+            ],
+            [
+              "mais-que-perfeito do subjuntivo",
+              "futuro do pretérito composto",
+              "Se o prazo tivesse sido prorrogado, a comissão teria concluído o texto."
+            ],
+            [
+              "futuro do subjuntivo",
+              "futuro do presente",
+              "Se o prazo for prorrogado, a comissão concluirá o texto."
+            ]
+          ],
+          "regras": [
+            "A.a05.19"
+          ]
+        },
+        {
+          "t": "erros",
+          "itens": [
+            {
+              "e": "Se o prazo fosse prorrogado, a comissão concluía o texto.",
+              "c": "Se o prazo fosse prorrogado, a comissão concluiria o texto.",
+              "r": "Imperfeito do subjuntivo + imperfeito do indicativo fica fora da correspondência recomendada na linguagem culta formal (Cegalla, p. 586)."
+            }
+          ],
+          "regras": [
+            "A.a05.19"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**Futuro do subjuntivo.** Aparece em condicionais, temporais e conformativas e em adjetivas, quando a principal está no presente ou no futuro: *Quando o texto chegar, decidiremos*; *Conforme o regimento dispuser, a votação será nominal*; *O delegado que discordar poderá registrar reserva*. Se o fato é passado, usa-se o indicativo: *Quando o texto chegou, decidimos*.",
+          "regras": [
+            "A.a05.20"
+          ]
+        },
+        {
+          "t": "pense",
+          "q": "Por que *Quando o texto chegar, decidiremos* pede futuro do subjuntivo, e *Quando o texto chegou, decidimos*, pretérito do indicativo?",
+          "a": "Na primeira, a temporal refere fato futuro ou eventual, com principal no futuro: futuro do subjuntivo. Na segunda, o fato já ocorreu: indicativo (Cunha, Cegalla e Bechara registram o futuro do subjuntivo com principal no presente ou no futuro).",
+          "regras": [
+            "A.a05.20"
+          ]
+        },
+        {
+          "t": "atencao",
+          "x": "**Síntese autoral da Chancelaria:** como roteiro de estudo, a tendência é: principal no presente ou no futuro, subordinada no presente do subjuntivo (*A comissão quer que o texto seja revisto*); principal no pretérito, subordinada no imperfeito (*A comissão queria que o texto fosse revisto*). É organização didática desta unidade; as quatro obras relidas não trazem quadro de correlação nem regra geral. Cunha (p. 487, nota 11) fala de hábitos de concordância dos tempos, sem automatismo rígido; Bechara (a29d›#260) remete o assunto à Estilística. Por isso o sentido manda, e este quadro só vale como ponto de partida; só os três pontos anteriores são confirmados.",
+          "regras": [
+            "A.a05.21"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "titulo": "Aplicação: reescrita",
+      "blocos": [
+        {
+          "t": "p",
+          "x": "Aplique a conversão e a correspondência em um mesmo texto. Em cada reescrita, confira três coisas: o valor adverbial, o sujeito da oração e o tempo e modo do verbo desenvolvido.",
+          "regras": [
+            "A.a05.13",
+            "A.a05.15",
+            "A.a05.19"
+          ]
+        },
+        {
+          "t": "resolvido",
+          "titulo": "Desenvolva as duas reduzidas",
+          "enunciado": "Concluída a revisão e sendo o texto consensual, a presidência convocou a assinatura.",
+          "passos": [
+            "**Concluída a revisão:** particípio, sujeito *a revisão*, valor temporal (primeiro fato). Desenvolvida: *Depois que a revisão foi concluída*.",
+            "**Sendo o texto consensual:** gerúndio, sujeito *o texto*, valor causal (razão da convocação). Desenvolvida: *como o texto era consensual*.",
+            "As desenvolvidas ficam no indicativo, porque os fatos são reais e passados, em consonância com a principal no pretérito."
+          ],
+          "resposta": "Depois que a revisão foi concluída e como o texto era consensual, a presidência convocou a assinatura.",
+          "regras": [
+            "A.a05.13",
+            "A.a05.15",
+            "A.a05.18"
+          ]
+        },
+        {
+          "t": "tabela",
+          "cab": [
+            "Original",
+            "Reescrita",
+            "Mantém o sentido?",
+            "Por quê"
+          ],
+          "linhas": [
+            [
+              "Ao assinar o acordo, o país reduziu tarifas.",
+              "Quando assinou o acordo, o país reduziu tarifas.",
+              "Sim",
+              "Temporal em ambas; mesmo sujeito."
+            ],
+            [
+              "Tendo assinado o acordo, o país perdeu apoio.",
+              "Porque assinou o acordo, o país perdeu apoio.",
+              "Só se o contexto indicar causa",
+              "A reduzida admite causa ou tempo; a desenvolvida fixa um dos valores."
+            ],
+            [
+              "Esgotado o prazo, a oferta caducou.",
+              "Depois que o prazo se esgotou, a oferta caducou.",
+              "Sim",
+              "Particípio temporal; a causa (*como o prazo se esgotou*) também caberia."
+            ],
+            [
+              "Se o prazo fosse prorrogado, a comissão concluiria o texto.",
+              "Prorrogado o prazo, a comissão concluiria o texto.",
+              "Em parte",
+              "A reduzida de particípio admite valor condicional, mas a hipótese passa a ser inferida; o futuro do pretérito a sustenta."
+            ]
+          ],
+          "regras": [
+            "A.a05.13",
+            "A.a05.15",
+            "A.a05.16",
+            "A.a05.19"
+          ]
+        },
+        {
+          "t": "fonte",
+          "x": "O que as obras dizem, conforme relidas em 03/12/2026: Cunha & Cintra, p. 479-490, 600-604, 618-627; Cegalla, p. 396-403, 408-415, 586, 589-591; Bechara, a29d›#257-260; a30a›#304; a30c›#416-423; a30d›#436, #444-445, #448-451; Garcia (orientação de estilo, não norma): 1.6.3.3, pdf p. 48; 1.6.4, pdf p. 50-51; 1.6.6, pdf p. 58-59; 1.6.7.2, pdf p. 62; 4.4.5.1, pdf p. 175. Interpretação da Chancelaria: a técnica da paráfrase e o quadro de tendência da correlação de tempos e modos (síntese autoral; as obras lidas não trazem quadro de correlação). Os exemplos são originais.",
+          "regras": [
+            "A.a05.01",
+            "A.a05.21"
+          ]
+        }
+      ]
+    }
+  ]
+}

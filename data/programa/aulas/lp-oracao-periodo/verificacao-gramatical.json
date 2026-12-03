@@ -1,0 +1,4748 @@
+{
+ "versao": 1,
+ "unidade": "lp-oracao-periodo",
+ "elaboradoEm": "2026-12-03",
+ "descricao": "Registro de rastreabilidade gramatical da unidade A (Oração e período): cada regra ensinada, com suas fontes, localizações, divergências e uso nos exercícios. Não contém texto das obras (só localização, síntese própria e citação curta).",
+ "criterios": {
+  "confirmada": "≥ 2 obras com trata=sim e relido=true, sem concorda='diverge' e sem bloco de divergência.",
+  "divergente": "As obras divergem em rótulo ou análise; exige bloco `divergencia` na aula e registro em unidade.json.",
+  "sintese-autoral": "Organização didática da Chancelaria sem fonte de apoio; lista as obras só como contexto (trata != sim, concorda = n/a).",
+  "pendente": "Fonte única, não localizada ou a conferir; nunca é resposta única em exercício.",
+  "confianca": "alta = ≥ 2 obras relidas com acordo; media = apoio parcial ou ressalva; baixa = fonte única ou síntese.",
+  "usoEmExercicio": [
+   "resposta-unica",
+   "enunciado-delimitador",
+   "justificar-comparar",
+   "nao-usar"
+  ],
+  "localizacao": {
+   "bechara": "arquivo›#id (sem página impressa)",
+   "cunha-cintra": "página impressa",
+   "cegalla": "página impressa (PDF + 1)",
+   "garcia": "seção + pdf p."
+  },
+  "regraDeIntegridade": "Toda fonte listada foi relida (relido=true) ou vem com relido=false e pendência de reler antes de item objetivo; obra que não trata o ponto aparece como trata='nao-trata', nunca como apoio."
+ },
+ "obras": [
+  {
+   "id": "bechara",
+   "autor": "Evanildo Bechara",
+   "titulo": "Moderna gramática portuguesa",
+   "edicao": "40.ª edição (a ficha catalográfica do arquivo registra '41.ed.': inconsistência declarada e não resolvida; nenhuma das duas foi escolhida como definitiva)",
+   "editora": "Nova Fronteira / Lucerna",
+   "cidade": "Rio de Janeiro",
+   "ano": 2024,
+   "isbn": "9786556404301 (talvez só do e-book; não confirmado)",
+   "formato": "EPUB",
+   "paginacao": "Sem paginação impressa. Como citar: arquivo›#id (sigil_toc_id), p. ex. a30b›#376.",
+   "sha256": "84ca36d57b373f0b7976d57b40af70948c97ce3ca2701ae77cad1d7b24c1941b",
+   "estatuto": "Gramática normativa com quadro teórico próprio (transposição; complemento relativo; predicado simples/complexo); declara seguir a NGB e se afasta dela em pontos que indica. Nesta unidade entra como alternativa declarada (bloco divergencia), nunca como 'erro' da tradição.",
+   "naoVersionado": true
+  },
+  {
+   "id": "cunha-cintra",
+   "autor": "Celso Cunha; Lindley Cintra",
+   "titulo": "Nova gramática do português contemporâneo",
+   "edicao": "7.ª edição. O arquivo traz quatro formas, não harmonizadas: '7a edição' (rosto), '2a impressão', '7ª edição – 2016' e '7. ed., reimpr. 2017'",
+   "editora": "Lexikon",
+   "cidade": null,
+   "ano": "2017 (©; uma das formas indica edição de 2016)",
+   "isbn": "978-85-8300-031-0 (recurso eletrônico)",
+   "formato": "PDF (795 páginas no arquivo; a ficha informa 800)",
+   "paginacao": "Página impressa (p. N). PDF = impressa + 33 nas pp. 38-574 e + 32 de p. 575 em diante.",
+   "sha256": "8046b3b925bcd3d1614d27ad016db5fea11a8749eaf3e8961baa3138428cb8f2",
+   "estatuto": "Gramática descritiva e normativa de uso contemporâneo, alinhada à nomenclatura tradicional (NGB); 'não pacífico' é dito expressamente em pontos como o objeto indireto (p. 151) e 'Padre que seja' (p. 619). Cidade da edição não registrada no levantamento.",
+   "naoVersionado": true
+  },
+  {
+   "id": "cegalla",
+   "autor": "Domingos Paschoal Cegalla",
+   "titulo": "Novíssima gramática da língua portuguesa",
+   "edicao": "NÃO CONFIRMADA (PDF escaneado sem rosto nem ficha; a capa informa 'com a nova ortografia')",
+   "editora": "Companhia Editora Nacional (conforme a capa)",
+   "cidade": null,
+   "ano": null,
+   "isbn": null,
+   "formato": "PDF escaneado (imagem; sem texto extraível; leitura visual página a página)",
+   "paginacao": "Página impressa (p. N) = índice do PDF + 1.",
+   "sha256": "23620ebc024909449e9c85e7bdc85a2cb7623f0d882860a3ca44577f2c71e880",
+   "estatuto": "Gramática normativa escolar alinhada à nomenclatura tradicional (NGB); traz exercícios por listas, com gabarito (p. 694, não lido). Edição, ano e ISBN pendentes: o usuário pode informar pelo exemplar físico.",
+   "naoVersionado": true
+  },
+  {
+   "id": "garcia",
+   "autor": "Othon M. Garcia",
+   "titulo": "Comunicação em prosa moderna",
+   "edicao": "27.ª edição",
+   "editora": "FGV (Fundação Getulio Vargas)",
+   "cidade": null,
+   "ano": 2010,
+   "isbn": "978-85-225-0831-0",
+   "formato": "PDF (333 páginas no arquivo; 548 impressas; sem paginação impressa)",
+   "paginacao": "Seção do livro + 'pdf p. N' (índice do arquivo), p. ex. 1.1, pdf p. 23.",
+   "sha256": "0cb2339c97993a6bba8bba34f032ad57cec371191e1e43e9bd7da087657cd770",
+   "estatuto": "Manual de estilo e redação: referência de clareza, ambiguidade, paralelismo e reescrita. NUNCA autoridade normativa gramatical (política P4); o prefácio minimiza pronomes, crase e regência de *assistir*. Nesta unidade só se lhe atribui 'orientação de estilo'.",
+   "naoVersionado": true
+  }
+ ],
+ "naoConsultadas": {
+  "aviso": "Nenhum conteúdo da unidade é atribuído às obras e aos textos desta lista.",
+  "itens": [
+   "Texto da Nomenclatura Gramatical Brasileira (Portaria MEC nº 36/1959): NÃO consultado. Só existência, data e comissão foram verificadas em fontes secundárias públicas. Nenhuma aula escreve 'a NGB prevê X'; as obras (Cunha, Cegalla) declaram-se alinhadas à NGB, e a unidade só adota a nomenclatura por elas usada.",
+   "Rocha Lima, Gramática normativa da língua portuguesa: só citado por Bechara (a30b›#385 d; a30c›#396); origem da distinção CN × AN e do 'complemento relativo' atribuídos a ele não foi conferida.",
+   "Dicionários de regência (Luft, Fernandes, Borba): não consultados (regência é da Unidade B).",
+   "Manuais de redação (Presidência da República, Câmara, Itamaraty): não consultados.",
+   "Koch, Perini, Azeredo, Neves, Said Ali (Gramática secundária), N. M. de Almeida: não consultados.",
+   "Provas de 2019 a 2023, 1.ª fase de 2026 e gabarito definitivo de 2024: não localizados; nenhum conteúdo da aula depende da banca.",
+   "Said Ali, Dificuldades da língua portuguesa (7.ª ed., ABL/BN, 2008): lido só em parte e para a Unidade C; nada da unidade A lhe é atribuído."
+  ]
+ },
+ "leituras": [
+  {
+   "obra": "cunha-cintra",
+   "data": "2026-12-03",
+   "quem": "agente de releitura da Fase 1 (relatório releituras/cunha-garcia.md), leitura de texto extraído com conferência em imagem de p. 566, 603, 609, 487",
+   "relido": "p. 117-119, 133-152, 154-175, 225, 231, 259-260, 276-279, 319-322, 355-368, 398-400, 422, 462-463, 479-490 (inclui nota 11 da p. 487), 522, 555-567, 593-604, 607-631 (PDF = impressa + 33 até p. 574 e + 32 depois).",
+   "naoRelido": "p. 160 (apesar de p. 160-161 citadas, a p. 160 não consta da lista de páginas relidas), 313, 336, 464-478, 491-510, 138 (esquema, só vista), 662-663 (pontuação), p. 632 (PDF 664), 'só' adjetivo; 'mesmo' como reforço de pronome."
+  },
+  {
+   "obra": "bechara",
+   "data": "2026-12-03",
+   "quem": "agente de releitura da Fase 1 (relatório releituras/bechara.md), texto do HTML do EPUB, com conferência de uma imagem (a30c›#431, img_67)",
+   "relido": "a26›#28-#31; a29›#151; a29b›#177-#178, #186, #188 obs. 3.ª, #206-#207, #211-#213, #229-#230; a29d›#257-#260, #263; a30›#264-#265, #269-#273; a30a›#297-#306; a30b›#350, #375-#391; a30c›#392-#437; a30d›#436-#455, #469, #485, #490; a31›#553.",
+   "naoRelido": "a30d›#457-#460; a30e›#505 e #507; a31›#563; a29b›#187; a29c, a27-a28, a32-a36; a30d›#463-#484 e #491-#522 (Unidade B), exceto #469, #485-#486, #490; quadros em imagem exceto a26 img_41, a30b img_60-62, a30c img_67; paginação impressa inexistente."
+  },
+  {
+   "obra": "cegalla",
+   "data": "2026-12-03",
+   "quem": "agente de releitura da Fase 1 (relatórios releituras/cegalla-1.md e cegalla-2.md), leitura visual de imagens do PDF",
+   "relido": "p. 218-228, 262-263, 294, 319-366, 370-381, 383-392, 396-403, 408-415, 421-427, 444-445, 462-463, 538-546, 562-563, 567-568, 584-595.",
+   "naoRelido": "p. 184 (relativos), 264 (continuação das denotativas), 367 (continuação do vocativo), 393-395, 404-407, 416-420, 428 em diante, 560 (possessivos oblíquos), 663 em diante (exercícios de concursos), 694 (gabarito); dados editoriais."
+  },
+  {
+   "obra": "garcia",
+   "data": "2026-12-03",
+   "quem": "agente de releitura da Fase 1 (relatório releituras/cunha-garcia.md), texto nativo",
+   "relido": "1.1 (pdf p. 23); 1.2 (pdf p. 26); 1.4.1-1.4.5 (pdf p. 28-32); 1.5.1 (pdf p. 39); 1.5.2 (pdf p. 41-43); 1.6.3.3 (pdf p. 48); 1.6.4 (pdf p. 49-51); 1.6.6 (pdf p. 58-59); 1.6.7.2 (pdf p. 61-62); 1.6.8 (só abertura, pdf p. 63); 2.8 (pdf p. 84-87); 4.3.1 (pdf p. 163-166); 4.4.5.1 (pdf p. 175).",
+   "naoRelido": "1.6.5 (pdf p. 53-57), 1.6.8 completa, 3.4 (pdf p. 91-93), 4.4.5.6 (pdf p. 176-177), 1.5.3, 1.4.5 (paralelismo), 10 Ex.; exemplo de revisão de 4.2.3 (pdf p. 161) deliberadamente NÃO usado."
+  }
+ ],
+ "regras": [
+  {
+   "id": "A.a01.01",
+   "aula": "a01",
+   "secao": "s2",
+   "tema": "T01/T03",
+   "enunciado": "A classe (e o valor) de uma palavra polissêmica, sobretudo conjunção, decide-se pela função que ela exerce no enunciado, não pela forma isolada.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "classe pela função",
+    "alternativas": [
+     "classificação pelo sentido no contexto (Cegalla)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cegalla",
+     "loc": "p. 294",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Afirma que muitas conjunções não têm classificação única e se classificam pelo sentido no contexto. O exemplo de 'consecutiva' dessa página é discutível: não reproduzir."
+    },
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 604",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Polissemia conjuncional: valor condicionado ao contexto; 'circunstâncias fronteiriças'."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30a›#304",
+     "trata": "parcial",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Mostra o mesmo item (como) em valores distintos; não formula o princípio em termos gerais."
+    }
+   ],
+   "divergencia": {
+    "bloco": false,
+    "descricao": "Nenhuma divergência sobre o princípio; a extensão a todas as classes é generalização didática."
+   },
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a01.02",
+   "aula": "a01",
+   "secao": "s2",
+   "tema": "T01-T06",
+   "enunciado": "Roteiro de decisão da classe por função: (1) o que a palavra liga ou modifica; (2) que função sintática exerce na própria oração; (3) o que a substitui sem mudar o sentido; (4) se concorda (variável) ou é invariável.",
+   "status": "sintese-autoral",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "roteiro autoral",
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 358",
+     "trata": "parcial",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Contexto: critério 'função sintática na própria oração' separa relativo de conjunção. Não é apoio ao roteiro completo."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 294",
+     "trata": "parcial",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Contexto apenas: classificação pelo contexto."
+    }
+   ],
+   "usoEmExercicio": "justificar-comparar",
+   "pendencia": "Roteiro é síntese autoral da Chancelaria; deve ser rotulado como tal na aula (bloco aviso/atencao), sem atribuição às obras."
+  },
+  {
+   "id": "A.a01.03",
+   "aula": "a01",
+   "secao": "s3",
+   "tema": "T01",
+   "enunciado": "O *que* relativo exerce função sintática na oração que introduz (sujeito, objeto, adjunto etc.); o *que* conjunção integrante apenas liga e não exerce função.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": "pronome relativo × conjunção integrante",
+    "alternativas": [
+     "transpositor (Bechara)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 358-361",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Relativo 'desempenha sempre uma função sintática'; conjunções são meros conectivos."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a29b›#178; a30c›#435",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Relativo é transpositor e tem função própria; integrante não tem função."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 349, 354",
+     "trata": "parcial",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Só exemplos de *que* relativo como objeto direto e indireto; sem formular o critério."
+    }
+   ],
+   "divergencia": {
+    "bloco": false,
+    "descricao": "Diferença só de enquadramento teórico (transposição em Bechara); o critério prático coincide."
+   },
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a01.04",
+   "aula": "a01",
+   "secao": "s3",
+   "tema": "T01/T19",
+   "enunciado": "O *que* aparece como conjunção comparativa (depois de *mais, menos, maior, melhor*) e como consecutiva (correlato de *tão, tanto, tal, tamanho*, presente ou latente); o quantificador denuncia o valor.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 600-602",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Consecutiva com tal/tanto/tão/tamanho; comparativa depois de mais/menos/maior/melhor/pior."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#419-423",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Comparativas e consecutivas dependem de quantificador."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 294, 397, 400",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Comparativa e consecutiva; ver cuidado com exemplo da p. 294."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a01.05",
+   "aula": "a01",
+   "secao": "s3",
+   "tema": "T01",
+   "enunciado": "O *que* interrogativo (pronome ou adjetivo: 'que coisa', 'que espécie de') é distinto do relativo e da integrante; em interrogações indiretas introduz oração substantiva.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 367-368",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Interrogativo substantivo ou adjetivo; reforço por *o que* e *é que*."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a29b›#177; a30c›#410",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Pronome indefinido interrogativo; interrogativa indireta substantivada."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 383-384",
+     "trata": "parcial",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Interrogações indiretas com pronomes e advérbios interrogativos."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a01.06",
+   "aula": "a01",
+   "secao": "s3",
+   "tema": "T01",
+   "enunciado": "O *que* exclamativo/intensivo ('Que calor!') é tratado como valor próprio do pronome indefinido.",
+   "status": "pendente",
+   "confianca": "baixa",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "bechara",
+     "loc": "a29b›#177; a30c›#410",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Sentido francamente intensivo na exclamação."
+    },
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 356-368",
+     "trata": "nao-trata",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Busca textual não achou seção sobre *que* exclamativo."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 294, 349, 354, 383-384",
+     "trata": "nao-trata",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Não trata nas páginas relidas."
+    }
+   ],
+   "usoEmExercicio": "nao-usar",
+   "pendencia": "Só Bechara trata; a aula pode mencionar em uma linha atribuída a ele, mas nenhum item objetivo depende disso."
+  },
+  {
+   "id": "A.a01.07",
+   "aula": "a01",
+   "secao": "s3",
+   "tema": "T01",
+   "enunciado": "*Que* e *é que* de realce (expletivo) não exercem função sintática e podem ser retirados sem alterar a estrutura da oração.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "realce (expletivo)",
+    "alternativas": [
+     "expletivo (Bechara)",
+     "palavra denotativa de realce (Cunha)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 522, 566",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*É que* como locução de realce; palavra denotativa de realce."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a31›#553; a30a›#305",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Expressão expletiva ou de realce; *que* 'excessivo' dispensável na análise."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 263",
+     "trata": "parcial",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Lista *é que* entre as palavras de realce."
+    }
+   ],
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a01.08",
+   "aula": "a01",
+   "secao": "s4",
+   "tema": "T02",
+   "enunciado": "*Se* é conjunção quando introduz oração: integrante (objeto de verbo de dúvida/interrogação indireta) ou condicional; não se confunde com o pronome *se* (aula 3).",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 601, 603",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Integrante *que* e *se*; condicional em p. 601. O exemplo de 'dúvida' em p. 603 é uma ordem: cuidado ao usar 'certeza × incerteza' como critério único."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 383-384, 398-399",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Integrante e condicional."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30a›#303",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Integrante (interrogativa total) e condicional."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a01.09",
+   "aula": "a01",
+   "secao": "s4",
+   "tema": "T03/T19",
+   "enunciado": "*Como* pode ser causal (anteposto), comparativo, conformativo (= conforme) e fazer parte de *como se* (comparativo-hipotético); o valor sai do contexto e da paráfrase.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 557, 600-604",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Causal, comparativa, conformativa; advérbio interrogativo de modo."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 396-399",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Causal, comparativa, conformativa, *como se*."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30a›#304; a30d›#436",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Causal só anteposta; conformativo; comparativo; *como se*; modal (rótulo adicional de Bechara)."
+    }
+   ],
+   "divergencia": {
+    "bloco": false,
+    "descricao": "Bechara acrescenta o rótulo 'modal' (ver A.a05.02)."
+   },
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a01.10",
+   "aula": "a01",
+   "secao": "s5",
+   "tema": "T03",
+   "enunciado": "*Mais, menos* e *tanto* funcionam como quantificadores nas comparativas/consecutivas ou como advérbios de intensidade; *tanto* adnominal varia e o adverbial não.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 557, 602, 604",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Intensidade; correlato de *que/do que*; proporcionais."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#420",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*Tanto* adnominal flexiona; adverbial não."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 262, 294",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Comparativos analíticos; *tanto... que* consecutiva."
+    }
+   ],
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a01.11",
+   "aula": "a01",
+   "secao": "s5",
+   "tema": "T03/T06",
+   "enunciado": "*Só* e *mesmo* alternam entre adjetivo (varia) e advérbio/palavra denotativa (invariável): *só* de limitação ou realce; *mesmo* de inclusão ou realce, ou demonstrativo de identidade.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cegalla",
+     "loc": "p. 263, 444",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*Só* adjetivo (varia) × denotativa de limitação (invariável); *mesmo* inclusão e realce."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30d›#469; a30›#269 obs. 2.ª",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*Mesmo* adverbial 'ganha simpatia'; puristas condenam; denotadores de exclusão/inclusão."
+    },
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 356, 566",
+     "trata": "parcial",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*Mesmo* demonstrativo de identidade (p. 356) e denotativo de inclusão (p. 566). *Só* adjetivo não relido."
+    }
+   ],
+   "divergencia": {
+    "bloco": false,
+    "descricao": "Rótulos diferem (limitação × exclusão); nenhum item usa o rótulo como resposta."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a01.12",
+   "aula": "a01",
+   "secao": "s5",
+   "tema": "T03",
+   "enunciado": "*Bem* e *mal* são advérbios (modo; *bem* também intensificador); antes de particípio usa-se *mais bem/mais mal*, e não *melhor/pior*.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 556-557, 563-564",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Advérbio de modo; intensidade; comparativo regular antes de particípio."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30›#273 obs.",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*Mais bem/mais mal* (só esse ponto; o resto do enunciado não é tratado por ele)."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 262-263",
+     "trata": "parcial",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*Bem* intensificador; adjetivos com valor de advérbio."
+    }
+   ],
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": "Nenhuma obra trata bem/mal como polifuncionais em seção unitária; a aula apresenta o dado disperso e o registra como lacuna."
+  },
+  {
+   "id": "A.a01.13",
+   "aula": "a01",
+   "secao": "s5",
+   "tema": "T03/T19",
+   "enunciado": "*Mal* funciona como conjunção temporal ('mal chegou, saiu') além de advérbio.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 601",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Conjunção temporal."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 401",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*Mal* entre as temporais."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30d›#436",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*Mal... quando*."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a01.14",
+   "aula": "a01",
+   "secao": "s5",
+   "tema": "T04",
+   "enunciado": "Palavras denotativas (inclusão, exclusão, realce, retificação, designação) não modificam verbo, adjetivo ou advérbio e ficam fora das dez classes na análise.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": "palavras denotativas",
+    "alternativas": [
+     "denotadores (Bechara)",
+     "advérbios de exclusão/inclusão (conforme Cunha p. 567, item 3)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 566-567",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Rótulo de Oiticica adotado 'provisoriamente'; critério de não modificar verbo, adjetivo ou advérbio; a NGP as trata como advérbios (p. 567, item 3)."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 262-263",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Classificadas à parte, 'outrora consideradas advérbios'."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30›#269 obs. 2.ª",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Chama 'denotadores'; 'palavras denotativas' = Oiticica."
+    }
+   ],
+   "divergencia": {
+    "bloco": false,
+    "descricao": "Diferença de nomenclatura; efeito prático nulo na análise."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a01.15",
+   "aula": "a01",
+   "secao": "s5",
+   "tema": "T04",
+   "enunciado": "Categorias comuns às três obras: inclusão, exclusão, designação (*eis*), realce e retificação. As demais listas diferem (situação, afetividade, limitação, explicação/explanação).",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 566",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Inclusão, exclusão, designação, realce, retificação, situação."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 262-263",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Inclui afetividade, limitação, explanação; continuação na p. 264 não lida."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30›#269 obs. 2.ª",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Oito grupos, com expletivo e explicação."
+    }
+   ],
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": "Itens como *isto é* (retificação em Cunha; retificação e explanação em Cegalla; explicação em Bechara) e *só* não podem ser usados como resposta única."
+  },
+  {
+   "id": "A.a01.16",
+   "aula": "a01",
+   "secao": "s6",
+   "tema": "T05",
+   "enunciado": "Qualquer palavra ou expressão se substantiva ao receber artigo ou outro determinante anteposto ('o não', 'o bom da história'); o adjetivo substantivado designa o ser ou a ideia que qualifica.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 225, 231, 259-260",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Artigo 'faz' substantivo; critério sintático-funcional substantivo × adjetivo."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a29›#151; a30c›#414-415",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Adjetivo substantivado; relativa sem antecedente substantivada."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a01.17",
+   "aula": "a01",
+   "secao": "s6",
+   "tema": "T05",
+   "enunciado": "Mudança de classe sem mudança de forma (adjetivo > substantivo, substantivo > adjetivo etc.) chama-se derivação imprópria; Bechara a chama conversão e lembra que muitos não a veem como processo de formação.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "derivação imprópria",
+    "alternativas": [
+     "conversão (Bechara)",
+     "hipóstase (Cunha, nota)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 117-119",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Tipos de mudança; também 'conversão, habilitação, hipóstase'."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#350",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Conversão = derivação imprópria; discute o estatuto."
+    }
+   ],
+   "divergencia": {
+    "bloco": false,
+    "descricao": "Nomenclatura e estatuto teórico; sem efeito na análise."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a01.18",
+   "aula": "a01",
+   "secao": "s6",
+   "tema": "T06",
+   "enunciado": "Adjetivo concorda com o nome; advérbio é invariável. Adjetivo usado como advérbio junto a verbo tende a ficar invariável; há tolerância de flexão em uso atestado.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 276-279, 555-559",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Concordância × invariabilidade; adjetivo adverbializado fica invariável, com abonações de concordância (p. 279)."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30›#272; a30d›#485",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Critério formal da variabilidade; a distinção só aparece com feminino/plural."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 262, 444-445",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Adjetivos 'adverbiados' invariáveis; alternância registrada."
+    }
+   ],
+   "divergencia": {
+    "bloco": false,
+    "descricao": "Tolerância de flexão nos três; itens objetivos só com enunciado delimitador e sem *meio, alerta, caro, barato* (unidade B)."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a01.19",
+   "aula": "a01",
+   "secao": "s6",
+   "tema": "T06",
+   "enunciado": "A paráfrase com advérbio em *-mente* e a comutação por *assim* ajudam a decidir se o termo junto ao verbo é advérbio ou predicativo.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 278",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Paráfrase em *-mente*."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#388",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Comutação por *assim* ou por advérbio em *-mente* (anexo predicativo)."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 262",
+     "trata": "nao-trata",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Não dá teste nomeado."
+    }
+   ],
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a02.01",
+   "aula": "a02",
+   "secao": "s2",
+   "tema": "T07",
+   "enunciado": "Oração é a unidade com uma forma verbal (simples ou locução), expressa ou oculta; mais de um verbo, mais de uma oração. Período é a frase organizada em uma ou mais orações: simples (uma) ou composto (mais de uma).",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 133-136",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Oração = forma verbal; período simples ('absoluta') ou composto."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 321-322",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Oração com sujeito e predicado; critério prático 'um verbo = período simples'; verbo pode ser elíptico."
+    },
+    {
+     "obra": "garcia",
+     "loc": "1.1, pdf p. 23",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Período = agrupamento de orações; nem toda oração é frase."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#375-376",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Oração = enunciado com relação predicativa; chama o enunciado de 'período'."
+    }
+   ],
+   "divergencia": {
+    "bloco": false,
+    "descricao": "Bechara usa 'enunciado ou período'; ver A.a02.02 para 'frase'."
+   },
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a02.02",
+   "aula": "a02",
+   "secao": "s2",
+   "tema": "T07",
+   "enunciado": "'Frase' é o enunciado de sentido completo, com ou sem verbo (Cunha, Cegalla, Garcia); Bechara reserva 'frase' ao enunciado sem relação predicativa e chama de 'oração' o enunciado com ela.",
+   "status": "divergente",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "frase (sentido amplo)",
+    "alternativas": [
+     "frase só sem núcleo verbal (Bechara)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 133-134",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Frase pode ter zero, uma ou mais orações."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 319-321",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Frase: de uma palavra ao período complexo; frase nominal não é oração."
+    },
+    {
+     "obra": "garcia",
+     "loc": "1.1, pdf p. 23",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Frase = enunciado suficiente; uma frase pode ter duas orações."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#375-376",
+     "trata": "sim",
+     "concorda": "diverge",
+     "relido": true,
+     "nota": "Frase = enunciado sem relação predicativa."
+    }
+   ],
+   "divergencia": {
+    "bloco": true,
+    "descricao": "Cunha, Cegalla e Garcia usam 'frase' em sentido amplo; Bechara restringe. Efeito prático: o aluno deve reconhecer os dois usos."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a02.03",
+   "aula": "a02",
+   "secao": "s3",
+   "tema": "T08",
+   "enunciado": "Sujeito é o ser de quem se declara algo; tem núcleo (substantivo, pronome, numeral, palavra substantivada ou oração); simples (um núcleo) ou composto (mais de um).",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 136-141",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Definição, núcleo, simples × composto."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 324",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Sujeito, núcleo, simples e composto."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#376-378; a30d›#490",
+     "trata": "parcial",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Sujeito é explicitação léxica do sujeito gramatical; simples/composto só usados, não definidos."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a02.04",
+   "aula": "a02",
+   "secao": "s3",
+   "tema": "T08",
+   "enunciado": "O sujeito oculto (identificável pela desinência verbal ou pelo contexto) é distinto do indeterminado. Cunha chama o oculto de 'determinado'; Cegalla, de 'oculto ou elíptico'; Bechara nega a elipse: o sujeito gramatical está na desinência.",
+   "status": "divergente",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "sujeito oculto",
+    "alternativas": [
+     "determinado (Cunha)",
+     "elíptico (Cegalla)",
+     "sujeito gramatical na desinência, sem elipse (Bechara)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 141-142",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "'Sujeito oculto (determinado)'."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 325",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "'Oculto (ou elíptico)'."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#378; a31›#546",
+     "trata": "sim",
+     "concorda": "diverge",
+     "relido": true,
+     "nota": "'Não se pode falar, a rigor, de elipse do sujeito'."
+    },
+    {
+     "obra": "garcia",
+     "loc": "1.1, pdf p. 23",
+     "trata": "parcial",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Usa 'oculto' de passagem, sem discutir."
+    }
+   ],
+   "divergencia": {
+    "bloco": true,
+    "descricao": "Divergem rótulo e análise; o referente identificado é o mesmo. Itens só pedem o referente, não o rótulo."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a02.05",
+   "aula": "a02",
+   "secao": "s3",
+   "tema": "T08",
+   "enunciado": "Sujeito indeterminado: 3.ª pessoa do plural sem referente identificável ou verbo na 3.ª do singular com *se*; o agente existe, mas não se indica.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 142-143",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "3.ª plural ou 3.ª singular + *se*."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 325-326",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Três modos de indeterminar; os dois primeiros coincidem."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#376",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "3.ª plural sem referente; *se*."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a02.06",
+   "aula": "a02",
+   "secao": "s3",
+   "tema": "T08",
+   "enunciado": "O infinitivo impessoal também é registrado como forma de indeterminação do sujeito (terceiro modo).",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cegalla",
+     "loc": "p. 325-326",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Modo (c): infinitivo impessoal."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#376",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Infinitivo/3.ª singular com valor de plural."
+    },
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 142-143",
+     "trata": "nao-trata",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Lista só dois modos (3.ª plural e *se*)."
+    }
+   ],
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a02.07",
+   "aula": "a02",
+   "secao": "s3",
+   "tema": "T08",
+   "enunciado": "Critério: sujeito oculto é identificável (desinência, contexto, outra oração); no indeterminado, o agente não é identificado. Pronome indefinido (*alguém, ninguém*) é sujeito expresso, não indeterminado (atribuído a Cegalla).",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 141-143",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Oculto 'pode ser identificado'; indeterminado, por 3.ª plural ou *se*."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 325",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "'Não confundir indeterminado com oculto'; indefinido = sujeito expresso."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#376-378",
+     "trata": "parcial",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Sujeito na desinência; indeterminado sem referente."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": "A afirmação sobre pronome indefinido consta só de Cegalla (p. 325); atribuí-la a ele."
+  },
+  {
+   "id": "A.a02.08",
+   "aula": "a02",
+   "secao": "s4",
+   "tema": "T09",
+   "enunciado": "Orações sem sujeito (verbos impessoais): fenômenos da natureza; *haver* = existir/acontecer; *haver* e *fazer* com tempo decorrido ou clima; *ser* com horas, datas e distâncias.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 143-144",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Fenômenos; *haver* existencial; *haver/fazer/ir* de tempo; *ser* de tempo."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 326-327",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*Haver* (existir, acontecer, realizar-se, decorrer); *fazer, passar, ser, estar* de tempo. O terceiro exemplo da obs. sobre *ser/estar* (p. 327) é ambíguo: não reproduzir."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#376, #387",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Oito grupos; *são dez horas* sem sujeito, com predicativo."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": "As listas diferem nos extras (*ir, vir, andar, passar de, bastar, tratar-se de*); a aula ensina só o núcleo comum."
+  },
+  {
+   "id": "A.a02.09",
+   "aula": "a02",
+   "secao": "s4",
+   "tema": "T09",
+   "enunciado": "O verbo impessoal fica na 3.ª pessoa do singular; a exceção é *ser* de horas/datas, que concorda com o predicativo (*São duas horas*).",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 144",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Obs. 1: *ser* impessoal concorda com o predicativo."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 327",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Obs.: *ser* vai ao plural com horas e datas."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#387",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*São dez horas*: 'dez horas' é predicativo."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a02.10",
+   "aula": "a02",
+   "secao": "s4",
+   "tema": "T09",
+   "enunciado": "A impessoalidade se transmite à locução verbal (*deve haver, vai fazer dez anos*).",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 144",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Obs. 2."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 327, 462",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*Haver/fazer* em locução ficam impessoais."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30e›#505",
+     "trata": "parcial",
+     "concorda": "n/a",
+     "relido": false,
+     "nota": "Não relido nesta rodada."
+    }
+   ],
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": "Bechara a30e›#505 não foi relido; Cunha e Cegalla sustentam a regra. Reler antes de usar em item objetivo que dependa de Bechara."
+  },
+  {
+   "id": "A.a02.11",
+   "aula": "a02",
+   "secao": "s4",
+   "tema": "T09",
+   "enunciado": "Cunha e Cegalla registram *ter* = haver (impessoal) como corrente no português do Brasil, sem censura; Bechara não o trata nas passagens consultadas. A unidade só informa o fato e não o classifica como norma-padrão nem como erro.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 144-145",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Obs. 3: corrente no Brasil; na língua literária, com abonações."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 463",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Generalizado na língua popular brasileira; sem censura."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b; a30d; a30e; a31",
+     "trata": "nao-trata",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Busca textual sem ocorrência: não localizado."
+    }
+   ],
+   "divergencia": {
+    "bloco": false,
+    "descricao": "Registro descritivo de Cunha e Cegalla; omissão em Bechara."
+   },
+   "usoEmExercicio": "nao-usar",
+   "pendencia": "Não usar em item objetivo; a aula apresenta em bloco atencao, com atribuição."
+  },
+  {
+   "id": "A.a02.12",
+   "aula": "a02",
+   "secao": "s4",
+   "tema": "T09",
+   "enunciado": "Verbos de fenômeno da natureza usados em sentido figurado deixam de ser impessoais e têm sujeito.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 145",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Obs. 4."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 328, 463",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Sentido figurado: sujeito; *chover* figurado concorda."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a02.13",
+   "aula": "a02",
+   "secao": "s5",
+   "tema": "T10",
+   "enunciado": "Tradição: três tipos de predicado (nominal, verbal, verbo-nominal). Bechara recusa a distinção entre verbal e nominal (e dispensa o verbo-nominal) e fala em predicado simples × complexo.",
+   "status": "divergente",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "predicado nominal/verbal/verbo-nominal",
+    "alternativas": [
+     "predicado simples/complexo (Bechara)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 146-152",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Tripartição; verbo-nominal = dois núcleos (p. 151)."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 328-329",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Três tipos; estruturas verbo-nominais."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#384, #386",
+     "trata": "sim",
+     "concorda": "diverge",
+     "relido": true,
+     "nota": "Predicado simples/complexo; 'não distinção'."
+    }
+   ],
+   "divergencia": {
+    "bloco": true,
+    "descricao": "Quem lê só Bechara não reconhecerá 'verbo-nominal' no enunciado. Itens só com 'segundo a tradição'."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a02.14",
+   "aula": "a02",
+   "secao": "s5",
+   "tema": "T10",
+   "enunciado": "Verbo de ligação (copulativo): une sujeito e predicativo e indica estado, mudança, continuidade ou aparência; o mesmo verbo (estar, andar, ficar, continuar) pode ser significativo. Bechara não adota a classe: *ser/estar* são verbos plenos.",
+   "status": "divergente",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "verbo de ligação",
+    "alternativas": [
+     "copulativo (Cunha)",
+     "relacional (Bechara, citando a tradição)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 146-148",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Ligação × significativo."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 339-340",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Lista de ligação; 'sem classificação fixa'."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#386-387",
+     "trata": "sim",
+     "concorda": "diverge",
+     "relido": true,
+     "nota": "'Ligação' é rótulo da tradição; rejeita classe especial."
+    }
+   ],
+   "divergencia": {
+    "bloco": true,
+    "descricao": "Fato igual (o verbo une sujeito e qualificação); só muda a classe."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a02.15",
+   "aula": "a02",
+   "secao": "s5",
+   "tema": "T10",
+   "enunciado": "Predicativo do sujeito atribui qualidade ou estado ao sujeito, concorda com ele e pode ser substituído por *o* invariável (teste de Bechara).",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 148-149",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Substantivo, adjetivo, pronome, numeral, oração; *o* predicativo."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 343-344",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Atributo ou estado do sujeito; pode anteceder o sujeito."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#385 i, #387",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Concordância; comutação por *o* (*O trabalho o é*)."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a02.16",
+   "aula": "a02",
+   "secao": "s5",
+   "tema": "T10/T11",
+   "enunciado": "Predicativo do objeto qualifica o objeto de verbos como *chamar, julgar, considerar, eleger, achar*; só ocorre em verbo-nominal, na tradição. Bechara o chama 'anexo predicativo' (Said Ali).",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": "predicativo do objeto",
+    "alternativas": [
+     "anexo predicativo (Bechara/Said Ali)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cegalla",
+     "loc": "p. 344",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Predicativo do objeto; às vezes com preposição; *chamar* + OI."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#388",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "'Anexo predicativo'; comutável por *assim*; verbos que o pedem."
+    },
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 160-161",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": false,
+     "nota": "Só no verbo-nominal; com *chamar*, discute-se a análise. p. 160 não consta da lista de páginas relidas."
+    }
+   ],
+   "divergencia": {
+    "bloco": false,
+    "descricao": "Nomenclatura; o fato coincide."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": "Reler Cunha p. 160-161 antes de usar em item objetivo. O apoio vigente é Cegalla + Bechara (relidos)."
+  },
+  {
+   "id": "A.a02.17",
+   "aula": "a02",
+   "secao": "s6",
+   "tema": "T11",
+   "enunciado": "A transitividade não é propriedade fixa do verbo: depende do sentido na frase; o mesmo verbo pode ser intransitivo, transitivo direto ou indireto.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 152",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "'A análise da transitividade é feita de acordo com o texto'."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 340",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Verbos 'não têm classificação fixa, imutável'."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#384",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Transitivo/intransitivo 'mais pertence ao léxico do que à gramática'."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a02.18",
+   "aula": "a02",
+   "secao": "s6",
+   "tema": "T11",
+   "enunciado": "Tipos de verbo quanto à predicação: intransitivo (VI), transitivo direto (VTD), transitivo indireto (VTI), transitivo direto e indireto (VTDI) e de ligação. Bechara usa outra terminologia (complemento direto, complemento relativo, objeto indireto).",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": "VI / VTD / VTI / VTDI",
+    "alternativas": [
+     "complemento direto, complemento relativo, objeto indireto (Bechara)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 149-151",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "VI, VTD, VTI, VTDI."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 335-339",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "VI, VTD, VTI, VTDI (bitransitivos)."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#384-385",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Cinco determinantes argumentais; nomenclatura própria."
+    }
+   ],
+   "divergencia": {
+    "bloco": false,
+    "descricao": "O ponto sensível (OI × complemento relativo) é tratado em A.a03.04."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a02.19",
+   "aula": "a02",
+   "secao": "s6",
+   "tema": "T11/T23",
+   "enunciado": "Testes de objeto: o direto admite *o, a, os, as* e a passiva; o indireto admite *lhe(s)* ou preposição + pronome. Nenhum teste é infalível isolado (Bechara).",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 156-158, 399",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "OD com átono; *lhe(s)* essencialmente OI; transformação passiva."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 337-339, 348-351",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Pronomes *o(s)/a(s)* e *lhe(s)*; passiva; perguntas 'o quê? a quem?'."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#385 a, e",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Quatro estratégias do OD; 'nenhuma é infalível'."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a02.20",
+   "aula": "a02",
+   "secao": "s6",
+   "tema": "T15",
+   "enunciado": "Só verbos transitivos admitem passiva; Cegalla ressalva que os transitivos indiretos, em princípio, não a admitem (exceções: *pagar, perdoar, obedecer*); Bechara registra passiva possível sem OD em alguns verbos.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 399",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Só o transitivo admite transformação."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 219, 336, 339",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Intransitivos não passam à passiva; VTI 'em princípio' não."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#385 b, c",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Passiva impossível com OD de certos verbos; possível sem OD em outros."
+    }
+   ],
+   "divergencia": {
+    "bloco": false,
+    "descricao": "Ressalvas convergem para 'verbo regido': evitar itens com *assistir, obedecer, responder* nessa aula."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a02.21",
+   "aula": "a02",
+   "secao": "s7",
+   "tema": "T23",
+   "enunciado": "Roteiro de análise de uma oração: (1) localizar o verbo; (2) perguntar quem pratica ou suporta o fato; (3) definir a predicação; (4) identificar complementos por pronominalização, passiva e substituição.",
+   "status": "sintese-autoral",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "roteiro autoral",
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cegalla",
+     "loc": "p. 335, 424-426",
+     "trata": "parcial",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Contexto: perguntas e modelos de análise."
+    }
+   ],
+   "usoEmExercicio": "justificar-comparar",
+   "pendencia": "Rotular como síntese autoral na aula."
+  },
+  {
+   "id": "A.a03.01",
+   "aula": "a03",
+   "secao": "s2",
+   "tema": "T11",
+   "enunciado": "Objeto direto completa verbo transitivo sem preposição obrigatória, é substituível por *o, a, os, as* e passa a sujeito na passiva.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 154-157",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "OD; átono; preposicionado e pleonástico."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 348-349",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "OD 'não regido, normalmente, de preposição'; teste da passiva."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#385 a",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Pronome *o/a*, passiva, pergunta; 'nenhuma é infalível'."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a03.02",
+   "aula": "a03",
+   "secao": "s2",
+   "tema": "T11",
+   "enunciado": "Objeto direto preposicionado: preposição de rigor com pronome pessoal tônico e com *quem* relativo; facultativa por clareza, reciprocidade, sentimentos, ênfase ou ritmo. Não admite *lhe*.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": "objeto direto preposicionado",
+    "alternativas": [
+     "posvérbio (Bechara/Nascentes, para alguns casos)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 156",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Sentimentos, ambiguidade, antecipação; obrigatório com oblíquo tônico."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 349-351",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Nove casos; quatro de rigor e cinco facultativos."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#385 b",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Pronome tônico, sentimentos, inversão, recíproco, *a quem*."
+    }
+   ],
+   "divergencia": {
+    "bloco": false,
+    "descricao": "Nomenclatura em parte dos casos."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a03.03",
+   "aula": "a03",
+   "secao": "s2",
+   "tema": "T11",
+   "enunciado": "Objeto pleonástico: objeto antecipado e repetido por pronome átono, por ênfase ou ritmo; escritores modernos tendem a omitir o pronome.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 156-157, 159",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Pleonástico: pronome átono sempre; OI pleonástico."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 352, 354",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Pleonástico, enfático ou redundante."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#385 b, g",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Pleonasmo do objeto."
+    },
+    {
+     "obra": "garcia",
+     "loc": "4.3.1, pdf p. 163-166",
+     "trata": "parcial",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Exemplo literário de retomada por átono; sem classificação."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a03.04",
+   "aula": "a03",
+   "secao": "s2",
+   "tema": "T11",
+   "enunciado": "Objeto indireto (tradição): complemento regido de preposição necessária e sem valor circunstancial, de verbo transitivo indireto ou bitransitivo. Bechara separa o 'complemento relativo' (qualquer preposição) do 'objeto indireto' (só *a*/*para*, animado, comutável por *lhe*).",
+   "status": "divergente",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "objeto indireto",
+    "alternativas": [
+     "complemento relativo (Bechara, para o preposicionado em geral)",
+     "objeto indireto (Bechara, só com *a* e animado)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 151, 157-159",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "OI = complemento preposicionado; conceituação 'não é pacífica' (p. 151)."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 352-354",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "OI regido de preposição necessária; *lhe(s)*; não confundir com CN nem adjunto adverbial."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#385 d, e; a30c›#392, #409, #435",
+     "trata": "sim",
+     "concorda": "diverge",
+     "relido": true,
+     "nota": "Dois complementos: relativo e objeto indireto."
+    }
+   ],
+   "divergencia": {
+    "bloco": true,
+    "descricao": "Ponto de alto impacto. Quem lê só Bechara chama de 'complemento relativo' o que a tradição chama de OI preposicionado. Itens só 'segundo a tradição' ou de comparar."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a03.05",
+   "aula": "a03",
+   "secao": "s2",
+   "tema": "T11",
+   "enunciado": "*Lhe(s)* é objeto indireto (preposição implícita); *me, te, se, nos, vos* podem ser OD ou OI conforme o verbo.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 158",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*Lhe(s)* 'essencialmente' OI."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 353",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Preposição implícita em *me, te, se, lhe, nos, vos, lhes*."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#385 e",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "OI comutável por *lhe(s)*."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a03.06",
+   "aula": "a03",
+   "secao": "s2",
+   "tema": "T11/T13",
+   "enunciado": "A preposição do objeto indireto é esvaziada (exigida pelo verbo); a do adjunto adverbial é significativa. O termo exigido pelo verbo não se acumula com outros do mesmo tipo.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 159",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Obs.: preposição esvaziada × significativa."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 353, 364",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "'Não confundir OI com CN nem com adjunto adverbial'; quadro sair/água/gostar/medo do mar."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#385 e, f; a30c›#392",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Coordenação e supressão como testes; OI 'a meio caminho' dos adjuntos."
+    }
+   ],
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a03.07",
+   "aula": "a03",
+   "secao": "s3",
+   "tema": "T12",
+   "enunciado": "Complemento nominal completa nome (substantivo, adjetivo ou advérbio) de significação transitiva e vem sempre regido de preposição; o nome costuma corresponder a verbo de mesmo radical.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 153-154",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "CN; obs. 2: nome ↔ verbo transitivo."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 354-355",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Termo reclamado pelo nome transitivo; mesmas preposições do OI."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#394-396",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "CN por nominalização; amplia a classe (ver A.a03.09)."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a03.08",
+   "aula": "a03",
+   "secao": "s3",
+   "tema": "T12",
+   "enunciado": "Adjunto adnominal é termo de valor adjetivo que caracteriza ou determina o substantivo: adjetivo, locução adjetiva, artigo, pronome adjetivo, numeral, oração adjetiva.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 164-165",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Termo de valor adjetivo."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 363",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Caracteriza ou determina substantivos."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#395",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Expansão que não altera a função do núcleo."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a03.09",
+   "aula": "a03",
+   "secao": "s3",
+   "tema": "T12",
+   "enunciado": "Distinção CN × AN em 'N de N': Cegalla aplica o critério alvo/paciente (CN) × agente, origem, posse (AN); Cunha não explicita o critério; Bechara chama CN ambos os termos (nominalização, não apagável) e reconhece que a distinção tradicional é a adotada 'por muitas bancas' (afirmação dele, não verificada).",
+   "status": "divergente",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "complemento nominal × adjunto adnominal",
+    "alternativas": [
+     "complemento nominal 'subjetivo' (Bechara)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cegalla",
+     "loc": "p. 364",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Alvo × agente/posse; 'eleição do presidente' × 'discurso do presidente'."
+    },
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 154, 164",
+     "trata": "parcial",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Define CN e AN sem critério agente × paciente."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#396",
+     "trata": "sim",
+     "concorda": "diverge",
+     "relido": true,
+     "nota": "'A melhor doutrina nos parece' CN em ambos; recusa a distinção atribuída a Rocha Lima."
+    }
+   ],
+   "divergencia": {
+    "bloco": true,
+    "descricao": "Ponto de alto impacto. Rocha Lima (origem do critério citado) não foi consultado. Itens só com critério declarado no enunciado ou de comparar."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": "Rocha Lima não consultado; prática das bancas não verificada."
+  },
+  {
+   "id": "A.a03.10",
+   "aula": "a03",
+   "secao": "s4",
+   "tema": "T13",
+   "enunciado": "Agente da passiva: ser que pratica a ação na passiva analítica, regido por *por* (menos, *de*); corresponde ao sujeito da ativa. Na passiva pronominal o agente em geral não vem declarado.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 161-163, 321",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Por/de; calado na passiva pronominal na língua moderna."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 355-356",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Complemento de verbo na passiva; passiva pronominal não declara o agente."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#390",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Por (raro *de*); teste de trocar a preposição para distinguir de causa/meio."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a03.11",
+   "aula": "a03",
+   "secao": "s4",
+   "tema": "T13",
+   "enunciado": "Adjunto adverbial exprime circunstância (lugar, tempo, modo, causa, companhia, meio, intensidade, finalidade, assunto, negação), é opcional e acumulável; a lista é aberta e se classifica 'em face do texto'.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 165-169",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Dezessete tipos 'só em face do texto' (p. 166)."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 364",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Classifica-se por circunstância; sem classificação própria da NGB, segundo a obra."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#392-393",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Opcional, acumulável; teste de supressão e clivagem."
+    }
+   ],
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a03.12",
+   "aula": "a03",
+   "secao": "s4",
+   "tema": "T13",
+   "enunciado": "Termo exigido pelo verbo e de valor locativo (*morar em, ir a*): complemento relativo (Bechara) ou adjunto adverbial de lugar. Não há tratamento direto em Cunha e Cegalla nas passagens relidas.",
+   "status": "pendente",
+   "confianca": "baixa",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "bechara",
+     "loc": "a30c›#392; a30b›#385 d",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "'Muitos preferem adjunto'; propõe revisar o nome 'circunstancial'."
+    },
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 159, 165-169",
+     "trata": "nao-trata",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Não trata o caso do termo locativo exigido pelo verbo."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 353, 364",
+     "trata": "nao-trata",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Não trata o caso."
+    }
+   ],
+   "usoEmExercicio": "nao-usar",
+   "pendencia": "Fonte única; aula pode mencionar na divergência do OI; nenhum item depende."
+  },
+  {
+   "id": "A.a03.13",
+   "aula": "a03",
+   "secao": "s4",
+   "tema": "T14",
+   "enunciado": "Aposto explica, esclarece, desenvolve ou resume outro termo; com pausa (explicativo) ou sem pausa (especificativo); pode referir-se a uma oração inteira e tem a função do termo a que se refere.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 169-173",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Definição, tipos, aposto de oração."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 365-366",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Núcleo substantivo; pausa; aposto de oração; *isto é, a saber, como*."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#397-402",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Especificativo e explicativo; aposto de oração."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a03.14",
+   "aula": "a03",
+   "secao": "s4",
+   "tema": "T14",
+   "enunciado": "Adjetivo isolado por vírgula é predicativo, não aposto (Cunha e Cegalla). Bechara admite 'aposto circunstancial' com pausa e *como/quando/porque*.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 174",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Adjetivo 'não pode exercer a função de aposto'."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 365",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Adjetivo anteposto = predicativo do sujeito."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#397 c",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Aposto circunstancial ≠ predicativo."
+    }
+   ],
+   "divergencia": {
+    "bloco": false,
+    "descricao": "Bechara reconhece um 'aposto circunstancial'; a aula apresenta só como nota."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a03.15",
+   "aula": "a03",
+   "secao": "s4",
+   "tema": "T14",
+   "enunciado": "Vocativo chama ou interpela (2.ª pessoa), com entoação exclamativa e isolado por vírgula; não se liga ao verbo como sujeito ou objeto. Bechara o vê como 'unidade à parte'.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": "vocativo",
+    "alternativas": [
+     "unidade à parte (Bechara)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 174-175",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Termo isolado, entoação exclamativa."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 366",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Chama ou interpela; 2.ª pessoa. p. 367 (continuação) não lida."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#403",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "'Unidade à parte', fora da estrutura argumental."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a03.16",
+   "aula": "a03",
+   "secao": "s5",
+   "tema": "T15",
+   "enunciado": "Vozes verbais: ativa (sujeito agente), passiva (sujeito paciente: analítica com *ser* + particípio, ou pronominal) e reflexiva (sujeito agente e paciente). Só o verbo transitivo passa por conversão ativa ↔ passiva.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 398-400, 162-163",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Três vozes; esquema da conversão."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 219-222",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Ativa, passiva, reflexiva; conversão."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a29b›#229-230; a30›#264",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Vozes; passagem ativa → passiva em etapas."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a03.17",
+   "aula": "a03",
+   "secao": "s5",
+   "tema": "T15",
+   "enunciado": "As três gramáticas lidas evitam 'passiva sintética': Cunha e Cegalla dizem 'passiva pronominal' (pronome apassivador); Bechara cita 'sintética' e prefere 'pronominal' ou 'reflexa'.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": "passiva pronominal (com *se* apassivador)",
+    "alternativas": [
+     "passiva sintética (rótulo de uso escolar, citado por Bechara)",
+     "passiva reflexa (Bechara)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 321, 399",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "'Passiva pronominal'; 'sintética' não consta."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 220",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "'Voz passiva pronominal'."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#390",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "'Denominações melhores que passiva sintética'."
+    }
+   ],
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": "Não foi verificado se as provas usam 'sintética'; a aula não afirma isso."
+  },
+  {
+   "id": "A.a03.18",
+   "aula": "a03",
+   "secao": "s5",
+   "tema": "T02/T15",
+   "enunciado": "*Se* apassivador: verbo transitivo direto na 3.ª pessoa + *se*, com sujeito paciente e verbo concordando com ele; agente em geral não expresso. A regra completa de concordância é da Unidade B.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 321, 399",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Apassivador; concordância; evita-se o singular na linguagem cuidada (p. 321, obs. 2)."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 220, 325, 356, 562-563",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Voz passiva pronominal; sujeito paciente plural."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a29b›#186, #230",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Passiva pronominal/reflexa; 'Vende-se casas' é antiliterário."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a03.19",
+   "aula": "a03",
+   "secao": "s5",
+   "tema": "T02",
+   "enunciado": "*Se* índice de indeterminação do sujeito: verbo intransitivo, transitivo indireto ou de ligação (ou transitivo usado como intransitivo) na 3.ª singular, sem sujeito paciente.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 142-143, 321",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Verbos intransitivos ou transitivos usados como intransitivos."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 325-326, 563",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Verbo na 3.ª singular 'obrigatoriamente'; VI, VTI, ligação."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#376; a29b›#186",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "'Índice de indeterminação'; ressalva: autores divergem entre sujeito indeterminado e sem sujeito (a30b›#376 obs. 1.ª)."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a03.20",
+   "aula": "a03",
+   "secao": "s5",
+   "tema": "T02",
+   "enunciado": "Apassivador × índice se distingue pela transitividade e pela concordância: com transitivo direto e sujeito paciente que impõe a concordância, é apassivador; com VI, VTI ou verbo de ligação, é índice.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 321",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Obs. 2: concordância do apassivador."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 325, 563",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Indeterminação obrigatoriamente na 3.ª singular; teste explícito entre os dois não dado."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a29b›#186",
+     "trata": "parcial",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Evolução apassivador → indeterminador; explica 'Vende-se casas'."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": "Teste explícito de distinção não consta de nenhuma obra; o critério é consequência das duas regras; itens só com verbo de classificação indiscutível."
+  },
+  {
+   "id": "A.a03.21",
+   "aula": "a03",
+   "secao": "s6",
+   "tema": "T02",
+   "enunciado": "*Se* reflexivo: função de OD ou OI do verbo (sujeito agente e paciente); recíproco quando o sujeito é plural e a ação é mútua; teste: acrescentar *a mim mesmo/a si mesmo* (reflexivo) ou *um ao outro, mutuamente* (recíproco). Bechara: reflexivo, recíproco e passivo são interpretações contextuais, não valores de língua; acrescenta 'complemento relativo'.",
+   "status": "divergente",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "*se* reflexivo / recíproco",
+    "alternativas": [
+     "interpretação contextual de um único valor de reflexividade (Bechara)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 319-320, 422",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Reflexivo OD/OI; teste *a mim mesmo*; recíproco *um ao outro*."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 220-222, 562",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Reflexiva e recíproca; reflexivo/recíproco OD ou OI."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a29b›#186",
+     "trata": "sim",
+     "concorda": "diverge",
+     "relido": true,
+     "nota": "'Interpretações contextuais, e não valores de língua'."
+    }
+   ],
+   "divergencia": {
+    "bloco": true,
+    "descricao": "Fato igual (a ação volta ao sujeito ou é mútua); diverge a teoria e o rótulo. Itens só com enunciado delimitador."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a03.22",
+   "aula": "a03",
+   "secao": "s6",
+   "tema": "T02",
+   "enunciado": "*Se* parte integrante de verbos pronominais (queixar-se, arrepender-se, zangar-se): sem função sintática, não substituível por *a si mesmo*. Nenhuma obra lida usa o rótulo 'inerente'.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": "parte integrante do verbo",
+    "alternativas": [
+     "inerente (rótulo não encontrado nas três obras)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 321",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "'Parte integrante' dos verbos pronominais."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 221, 225, 563",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "'Meramente pronominais'; prova negativa *zango-me a mim mesmo*."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a29b›#186",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "'Parte integrante do verbo', sem classificação especial."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a03.23",
+   "aula": "a03",
+   "secao": "s6",
+   "tema": "T02",
+   "enunciado": "*Se* expletivo ou de realce: sem função sintática, de valor expressivo (espontaneidade), com verbos intransitivos, especialmente de movimento.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": "expletivo ou de realce",
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 321",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "'Palavra expletiva'."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 563",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "'Palavra expletiva ou de realce'; sem função."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a29b›#186, #230 obs. 3.ª",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "'Pronome de realce ou expletivo'."
+    }
+   ],
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a03.24",
+   "aula": "a03",
+   "secao": "s6",
+   "tema": "T02",
+   "enunciado": "*Se* 'sujeito de infinitivo' (deixar-se levar): Cunha e Cegalla o classificam assim; Bechara recusa a noção de 'sujeito do infinitivo' (o termo é OD + predicativo).",
+   "status": "divergente",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "sujeito do infinitivo",
+    "alternativas": [
+     "OD + predicativo (Bechara)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 319-321",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Sujeito de infinitivo."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 562",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Reflexivo 'sujeito de um infinitivo'."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30b›#389",
+     "trata": "sim",
+     "concorda": "diverge",
+     "relido": true,
+     "nota": "Recusa 'sujeito do infinitivo'."
+    }
+   ],
+   "divergencia": {
+    "bloco": true,
+    "descricao": "Nenhum item objetivo usa o ponto; apresentado só na divergência."
+   },
+   "usoEmExercicio": "nao-usar",
+   "pendencia": null
+  },
+  {
+   "id": "A.a03.25",
+   "aula": "a03",
+   "secao": "s7",
+   "tema": "T15/T23",
+   "enunciado": "Conversão ativa → passiva: o OD vira sujeito; o sujeito vira agente (*por*); o verbo passa a *ser* + particípio no mesmo tempo, concordando com o novo sujeito. Sujeito indeterminado → passiva sem agente.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 162-163, 398",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Esquema da conversão; agente calado com 3.ª plural indeterminada."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 222, 356",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "OD > sujeito; sujeito > agente; verbo no mesmo tempo."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30›#264",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Quatro etapas."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a04.01",
+   "aula": "a04",
+   "secao": "s2",
+   "tema": "T22",
+   "enunciado": "Período composto: tradição (Cunha, Cegalla, Garcia) = período com mais de uma oração, por coordenação, subordinação ou ambas; Bechara reserva 'composto' à coordenação e chama de 'oração complexa' a que tem subordinada; 'misto' é nome que ele diz não ser acolhido pela NGB.",
+   "status": "divergente",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "período composto por coordenação, por subordinação ou por ambas",
+    "alternativas": [
+     "oração complexa (Bechara)",
+     "período complexo (Garcia, registrando outros professores)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 607-609",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Composto por coordenação, subordinação ou ambas; 'complexo' não é termo da obra."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 370-371",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Misto (coordenação e subordinação); 'complexo' não localizado."
+    },
+    {
+     "obra": "garcia",
+     "loc": "1.1, pdf p. 23",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "'Alguns professores' distinguem composto (coordenadas) de complexo (também subordinadas)."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#407-408; a30d›#438",
+     "trata": "sim",
+     "concorda": "diverge",
+     "relido": true,
+     "nota": "Só há 'composto' com coordenação; 'oração complexa' para subordinação."
+    }
+   ],
+   "divergencia": {
+    "bloco": true,
+    "descricao": "Quem lê Bechara pode chamar de 'complexo' o que a tradição chama de composto por subordinação."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a04.02",
+   "aula": "a04",
+   "secao": "s2",
+   "tema": "T16",
+   "enunciado": "Coordenação liga orações de mesma natureza sintática (independentes entre si); pode ser sindética (com conjunção) ou assindética (justaposta, por pausa).",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 593-595, 610-612",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Assindética = justaposta; sindética recebe o nome da conjunção."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 370-373, 376",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Independentes; assindéticas separadas por pausa; interdependentes quanto ao sentido."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#427",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Justaposição ou assindetismo."
+    },
+    {
+     "obra": "garcia",
+     "loc": "1.4.1-1.4.5, pdf p. 28-32",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Coordenação = paralelismo de funções; justaposição = coordenação assindética."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a04.03",
+   "aula": "a04",
+   "secao": "s3",
+   "tema": "T16",
+   "enunciado": "Tradição: cinco classes de coordenativas (aditivas, adversativas, alternativas, conclusivas, explicativas). Bechara reconhece três conectores coordenativos (aditivo, alternativo, adversativo) e trata *pois, logo, portanto, contudo, todavia* como advérbios de relação textual.",
+   "status": "divergente",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "cinco classes de coordenativas",
+    "alternativas": [
+     "três conectores coordenativos (Bechara)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 594-595",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Cinco classes."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 373-375",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Cinco classes."
+    },
+    {
+     "obra": "garcia",
+     "loc": "1.4.1, pdf p. 28-29",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Cinco classes; ressalvas sobre advérbios e 'falsa coordenação' (pdf p. 30-32)."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30a›#298-302; a30c›#425-426",
+     "trata": "sim",
+     "concorda": "diverge",
+     "relido": true,
+     "nota": "Três conectores; os demais são advérbios."
+    }
+   ],
+   "divergencia": {
+    "bloco": true,
+    "descricao": "Quem lê Bechara tende a negar a classe 'conclusiva' e 'explicativa'. Itens só 'segundo a tradição (cinco classes)'."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a04.04",
+   "aula": "a04",
+   "secao": "s3",
+   "tema": "T16",
+   "enunciado": "*Pois* conclusivo vem posposto a um termo; *pois* explicativo, anteposto. Só *mas* ocupa obrigatoriamente o início da oração; as demais adversativas e conclusivas variam de posição.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 595-596, 612",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*Pois* posposto = conclusivo; só *mas* obrigatoriamente no início."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 375",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*Pois* conclusivo posposto ao verbo."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30a›#302",
+     "trata": "parcial",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Advérbios mudam de posição."
+    }
+   ],
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a04.05",
+   "aula": "a04",
+   "secao": "s3",
+   "tema": "T16",
+   "enunciado": "Explicativa × causal: a explicativa (coordenada) justifica a declaração anterior, vem com pausa e, muitas vezes, depois de imperativo; a causal (subordinada) dá a causa do fato.",
+   "status": "pendente",
+   "confianca": "baixa",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cegalla",
+     "loc": "p. 375 obs.",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Critério de pausa e de motivo da declaração × causa do fato."
+    },
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 595-596",
+     "trata": "parcial",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Lista *que, porque, pois, porquanto* nas explicativas; distingue por posição e sentido; sem critério equivalente."
+    },
+    {
+     "obra": "garcia",
+     "loc": "1.6.3, pdf p. 49",
+     "trata": "parcial",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "*Pois* explicativo-causal como limite."
+    }
+   ],
+   "usoEmExercicio": "justificar-comparar",
+   "pendencia": "Critério explícito só em Cegalla; usar em item de comparar. Tratar como 'critério prático' atribuído a Cegalla."
+  },
+  {
+   "id": "A.a04.06",
+   "aula": "a04",
+   "secao": "s3",
+   "tema": "T16",
+   "enunciado": "Distributivas (*ora... ora, quer... quer*): a tradição as inclui entre as alternativas; Bechara as vê como justaposição.",
+   "status": "divergente",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "alternativas (incluindo os pares *ora... ora*)",
+    "alternativas": [
+     "justaposição (Bechara)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 595, 611",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*Ora... ora* e *quer... quer* nas alternativas."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 375",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*Ora... ora, já... já*: coordenadas alternativas."
+    },
+    {
+     "obra": "garcia",
+     "loc": "1.4.1, pdf p. 28-30",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Alternativas; *quer... quer* com valor concessivo-condicional."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#428; a30a›#300",
+     "trata": "sim",
+     "concorda": "diverge",
+     "relido": true,
+     "nota": "Justaposição, não conectores."
+    }
+   ],
+   "divergencia": {
+    "bloco": true,
+    "descricao": "Itens só com a tradição declarada."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a04.07",
+   "aula": "a04",
+   "secao": "s3",
+   "tema": "T16",
+   "enunciado": "*Ou seja* não foi localizado nas obras lidas como conjunção coordenativa; *isto é* e *ou melhor* aparecem como palavras denotativas (retificação/explicação).",
+   "status": "pendente",
+   "confianca": "baixa",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 567",
+     "trata": "parcial",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "*Isto é, ou melhor*: denotativas de retificação."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 262-263",
+     "trata": "parcial",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "*Isto é*: retificação e explanação."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30›#269; a30c›#397 a",
+     "trata": "parcial",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "*Isto é, a saber*: explicação; conectores de aposto. 'Ou seja' não localizado."
+    }
+   ],
+   "usoEmExercicio": "nao-usar",
+   "pendencia": "'Ou seja' não localizado em nenhuma obra; a aula não classifica *ou seja*."
+  },
+  {
+   "id": "A.a04.08",
+   "aula": "a04",
+   "secao": "s3",
+   "tema": "T16",
+   "enunciado": "*E* e *mas* assumem valores além do básico (adversativo, consequência, finalidade; restrição, retificação); o valor sai do texto, não da conjunção.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 596-599",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Valores do *e* e do *mas*."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#424",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Valor adversativo do *e* é do texto, não da gramática."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 374",
+     "trata": "parcial",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Adversativas incluem *antes* e *e sim*."
+    }
+   ],
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a04.09",
+   "aula": "a04",
+   "secao": "s4",
+   "tema": "T17/T19",
+   "enunciado": "Subordinada exerce função de termo de outra oração: substantiva (como substantivo), adjetiva (como adjetivo), adverbial (como advérbio). Teste: substituir a oração por um termo equivalente.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 612-615",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Equivalência subordinada ↔ termo da oração simples."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 379-380, 384, 390, 396",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Substituição por substantivo, adjetivo e adjunto adverbial."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#409, #416",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Substituição por substantivo ou advérbio."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a04.10",
+   "aula": "a04",
+   "secao": "s4",
+   "tema": "T17",
+   "enunciado": "Substantivas: subjetiva, objetiva direta, objetiva indireta, predicativa e apositiva (Bechara usa 'completiva relativa' e 'objetiva indireta' para as preposicionadas).",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": "subjetiva, objetiva direta, objetiva indireta, predicativa, apositiva",
+    "alternativas": [
+     "completiva relativa (Bechara)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 614-615",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Sete funções, inclusive completiva nominal e agente da passiva."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 383-385",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Sete espécies."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#409, #431",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Quadro: subjetiva, objetiva direta, predicativa, apositiva; com preposição: completiva relativa e objetiva indireta."
+    }
+   ],
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a04.11",
+   "aula": "a04",
+   "secao": "s4",
+   "tema": "T17",
+   "enunciado": "Completiva nominal e oração com função de agente da passiva: Cunha e Cegalla as incluem entre as substantivas; Bechara classifica a completiva nominal como adjetiva e o agente oracional como adverbial.",
+   "status": "divergente",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "substantiva completiva nominal",
+    "alternativas": [
+     "adjetiva (Bechara)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 614-615",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Sete funções: completiva nominal e agente da passiva."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 383, 385-386",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Completiva nominal substantiva; agente da passiva sem previsão na NGB, segundo a obra."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#413 obs., #431",
+     "trata": "sim",
+     "concorda": "diverge",
+     "relido": true,
+     "nota": "'Manda a coerência': orações que completam nome são adjetivas; 'completiva nominal' ausente do quadro."
+    }
+   ],
+   "divergencia": {
+    "bloco": true,
+    "descricao": "Itens só 'segundo a tradição'."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a04.12",
+   "aula": "a04",
+   "secao": "s4",
+   "tema": "T17",
+   "enunciado": "Conectivos das substantivas: conjunção integrante *que* ou *se*, ou pronome/advérbio interrogativo (interrogativas indiretas); o *que* pode ser omitido com verbos de ordem, desejo e súplica.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 603, 615",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Integrante *que/se*; omissão com verbos de ordem e desejo."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 383-384",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Integrantes; interrogativas indiretas."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#410, #431, #433",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Interrogativa indireta; omissão do integrante."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a04.13",
+   "aula": "a04",
+   "secao": "s5",
+   "tema": "T18",
+   "enunciado": "Adjetiva restritiva (sem vírgula) limita o antecedente e é indispensável; explicativa (entre vírgulas) acrescenta informação acessória; a pontuação muda o sentido.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 618",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Restritiva indispensável, sem pausa; explicativa acessória."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 390-392, 427",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Restritiva e explicativa; contraste 'Meu irmão que mora... / Meu irmão, que mora...'."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#411-412",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Explicativa não altera a referência; restritiva delimita."
+    },
+    {
+     "obra": "garcia",
+     "loc": "1.5.1-1.5.2, pdf p. 39, 41-43",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Explicativa: ideia secundária; restritiva: indispensável; efeito de relevo."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a04.14",
+   "aula": "a04",
+   "secao": "s5",
+   "tema": "T18",
+   "enunciado": "Relativos: *que* (qualquer antecedente), *quem* (pessoa, em geral após preposição), *o qual* (clareza; depois de preposição), *cujo* (posse), *onde* (lugar), *quanto* (depois de *tudo/todos*); a função do relativo independe da do antecedente.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 360-366",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Quadro dos relativos."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 567-568",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*O qual, cujo, onde*."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#435; a29b›#178",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Funções do relativo; *quem* só com preposição; *o qual* para clareza."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a04.15",
+   "aula": "a04",
+   "secao": "s5",
+   "tema": "T18",
+   "enunciado": "A preposição antes do relativo é a exigida pelo verbo (ou nome) da oração adjetiva; com *a, com, de, em, por* usa-se de preferência *que*; com preposições mais longas ou locuções, *o qual*.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 362-363",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*O qual* obrigatório ou predominante depois de preposições que não são *a, com, de, em, por*."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 392, 568",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Preposição exigida pelo verbo; *que* preferível com monossílabas."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#435; a29b›#211",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Preposição do verbo; *o qual* com preposições de duas ou mais sílabas."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a04.16",
+   "aula": "a04",
+   "secao": "s5",
+   "tema": "T18",
+   "enunciado": "*Cujo* é sempre adjunto adnominal (posse ou relação), concorda com o termo que vem depois dele e dispensa o artigo.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 358-359, 364-365",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Adjunto adnominal só *cujo*; concorda com a coisa possuída."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 567",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Sem artigo depois; erro grosseiro usá-lo no lugar de *que/o qual*."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#435 d",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Adjunto adnominal; sem artigo."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a04.17",
+   "aula": "a04",
+   "secao": "s5",
+   "tema": "T18",
+   "enunciado": "Relativas sem antecedente (*quem, o que, quanto, onde*): duas análises: substantivada (Bechara, relativos 'indefinidos' em Cunha) ou desdobrável em 'aquele que' + adjetiva. Cegalla desaconselha o desdobramento.",
+   "status": "divergente",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "oração substantiva (relativa sem antecedente)",
+    "alternativas": [
+     "adjetiva com antecedente 'aquele' desdobrado"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 360",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "'Relativos indefinidos'; 'muitos gramáticos' desdobram."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 391, 402",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Desaconselha desdobrar *quem* em *aquele que*."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#414",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Substantivação; 'são possíveis as duas maneiras'."
+    }
+   ],
+   "divergencia": {
+    "bloco": true,
+    "descricao": "Bechara aceita as duas; item só de comparar."
+   },
+   "usoEmExercicio": "justificar-comparar",
+   "pendencia": null
+  },
+  {
+   "id": "A.a04.18",
+   "aula": "a04",
+   "secao": "s6",
+   "tema": "T22",
+   "enunciado": "Oração principal: Cunha e Cegalla a definem como a que não exerce função sintática em outra e tem dependente; Cegalla admite a coordenada que também é principal; Bechara aceita principais de várias 'categorias'.",
+   "status": "divergente",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 609",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Recusa 'subordinada e principal ao mesmo tempo'."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 378-379",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Coordenada pode ser principal; mais de uma principal no misto."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30d›#438-440",
+     "trata": "sim",
+     "concorda": "diverge",
+     "relido": true,
+     "nota": "Principal de 1.ª, 2.ª, 3.ª categoria."
+    }
+   ],
+   "divergencia": {
+    "bloco": true,
+    "descricao": "Itens só com a posição declarada (uma só principal por período, por Cunha)."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a04.19",
+   "aula": "a04",
+   "secao": "s6",
+   "tema": "T22",
+   "enunciado": "Orações subordinadas coordenadas entre si (mesma função, conectivo elíptico): Cegalla as descreve; Bechara as chama 'equipolentes'; Cunha não trata.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "orações subordinadas coordenadas",
+    "alternativas": [
+     "equipolente (Bechara)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cegalla",
+     "loc": "p. 380-381",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Subordinadas coordenadas, só de mesma espécie e função."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30d›#440",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Equipolente; 'a NGB não agasalhou'."
+    },
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 607-612",
+     "trata": "nao-trata",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Não trata."
+    }
+   ],
+   "divergencia": {
+    "bloco": false,
+    "descricao": "Nomenclatura; mesmo fenômeno."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a04.20",
+   "aula": "a04",
+   "secao": "s6",
+   "tema": "T22",
+   "enunciado": "Orações intercaladas (interferentes) funcionam como justapostas à margem da frase (citação, ressalva, opinião); não são subordinadas.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cegalla",
+     "loc": "p. 421-422",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "'Orações independentes justapostas'; basta dizer 'interferente'."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#429-430",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Justapostas; sete tipos."
+    },
+    {
+     "obra": "garcia",
+     "loc": "2.8, pdf p. 84-87",
+     "trata": "parcial",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Parentéticas no plano da justaposição."
+    },
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 607-612",
+     "trata": "nao-trata",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Não trata (só como pontuação, p. 662, não relida)."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a04.21",
+   "aula": "a04",
+   "secao": "s7",
+   "tema": "T22/T23",
+   "enunciado": "Roteiro de análise de período: (1) contar os verbos; (2) marcar conectivos; (3) separar coordenadas e subordinadas; (4) ligar cada subordinada ao termo que ela substitui; (5) classificar pelo valor.",
+   "status": "sintese-autoral",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "roteiro autoral",
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cegalla",
+     "loc": "p. 424-426",
+     "trata": "parcial",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Contexto: modelos de análise (dividir, classificar, termo a termo)."
+    }
+   ],
+   "usoEmExercicio": "justificar-comparar",
+   "pendencia": "Rotular como síntese autoral na aula."
+  },
+  {
+   "id": "A.a05.01",
+   "aula": "a05",
+   "secao": "s2",
+   "tema": "T19",
+   "enunciado": "Oração subordinada adverbial exerce função de adjunto adverbial; os nove tipos comuns às três obras: causal, concessiva, condicional, final, temporal, consecutiva, comparativa, conformativa e proporcional.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 600, 619-623",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Nove tipos."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 396-402",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Define pelo adjunto adverbial; lista inclui os nove."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30d›#436; a30a›#304",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Listas de dez e onze tipos incluem os nove."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a05.02",
+   "aula": "a05",
+   "secao": "s2",
+   "tema": "T19",
+   "enunciado": "Modais e locativas: Bechara e Cegalla as admitem (onze tipos), observando que a NGB as omite; Cunha trata nove tipos e não as reconhece. Bechara traz duas listas: dez (sem locativas) e onze.",
+   "status": "divergente",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "nove tipos de adverbiais",
+    "alternativas": [
+     "onze tipos, com modais e locativas (Bechara, Cegalla)"
+    ]
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 600, 619-623",
+     "trata": "nao-trata",
+     "concorda": "diverge",
+     "relido": true,
+     "nota": "Nove tipos; modais e locativas não aparecem."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 402-403",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Onze tipos; 'omissão' quanto às modais."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30d›#436; a30a›#304",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Onze (a30d) e dez (a30a) tipos."
+    }
+   ],
+   "divergencia": {
+    "bloco": true,
+    "descricao": "Itens só com o sistema declarado."
+   },
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a05.03",
+   "aula": "a05",
+   "secao": "s2",
+   "tema": "T19/T23",
+   "enunciado": "Teste: a adverbial equivale a um adjunto adverbial (advérbio ou locução); a conjunção equivalente indica o tipo.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cegalla",
+     "loc": "p. 380, 396",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Substituição por adjunto adverbial."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#416-417",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Comutação por advérbio ou locução adverbial."
+    },
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 612-614",
+     "trata": "parcial",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Equivalência com termo da oração simples."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a05.04",
+   "aula": "a05",
+   "secao": "s2",
+   "tema": "T19",
+   "enunciado": "Conjunções típicas por tipo: causais (*porque, já que, uma vez que*), concessivas (*embora, ainda que, conquanto*), condicionais (*se, caso, a menos que*), finais (*para que*), temporais (*quando, assim que, logo que*), consecutivas (*de modo que*), conformativas (*conforme, segundo, consoante*), proporcionais (*à medida que*).",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 600-604, 618-623",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Quadros de conjunções."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 396-402",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Listas por tipo."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30d›#436",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Listas por tipo."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a05.05",
+   "aula": "a05",
+   "secao": "s3",
+   "tema": "T19",
+   "enunciado": "Mesma conjunção, mais de um valor: *desde que* (temporal, condicional, causal); *como* (causal, comparativa, conformativa); *sem que*; *enquanto*; *ao passo que*. O contexto e a paráfrase decidem.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 604",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Polissemia conjuncional; 'circunstâncias fronteiriças'."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 396-402",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*Desde que* causal, condicional, temporal; *sem que* com vários valores."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30d›#436",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*Sem que, enquanto, ao passo que, desde que*."
+    },
+    {
+     "obra": "garcia",
+     "loc": "1.6.6, pdf p. 59; 1.6.7.2, pdf p. 62",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*Desde que/uma vez que*; *ao passo que/enquanto*."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": "As obras divergem sobre quantos valores tem *sem que* (Cegalla: quatro; Bechara: seis); a aula não afirma número."
+  },
+  {
+   "id": "A.a05.06",
+   "aula": "a05",
+   "secao": "s3",
+   "tema": "T19/T23",
+   "enunciado": "Para decidir o valor de conjunção ambígua, reescrever com uma conjunção explícita de cada tipo candidato e ver qual mantém o sentido do contexto.",
+   "status": "sintese-autoral",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": "teste de paráfrase",
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 604",
+     "trata": "parcial",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Contexto: 'circunstâncias fronteiriças'."
+    },
+    {
+     "obra": "garcia",
+     "loc": "1.6.3.3, pdf p. 48",
+     "trata": "parcial",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Contexto: equivalência estrutural, método de Garcia (estilo)."
+    }
+   ],
+   "usoEmExercicio": "justificar-comparar",
+   "pendencia": "Rotular como técnica autoral."
+  },
+  {
+   "id": "A.a05.07",
+   "aula": "a05",
+   "secao": "s3",
+   "tema": "T19",
+   "enunciado": "Comparativa: *que/do que* depois de *mais, menos, maior, melhor, pior*; *quanto/como* depois de *tanto/tão*; *qual* depois de *tal*; o verbo da segunda parte costuma ficar subentendido.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 622",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Obs. 1-2: primeiro membro oculto e verbo omitido."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 397-398",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Verbo expresso, subentendido e hipotéticas."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#419-423",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Quantificador + *que/como*."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a05.08",
+   "aula": "a05",
+   "secao": "s3",
+   "tema": "T19",
+   "enunciado": "Classificação teórica das comparativas e consecutivas: Cegalla chama a análise tradicional do verbo subentendido de 'artificial'; Bechara as separa das adverbiais 'propriamente ditas' porque dependem de quantificador.",
+   "status": "divergente",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 619-623",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Trata como adverbiais."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 397-398",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Análise 'tradicionalmente aceita, mas artificial'."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#416, #419",
+     "trata": "sim",
+     "concorda": "diverge",
+     "relido": true,
+     "nota": "Fora das adverbiais 'propriamente ditas'."
+    }
+   ],
+   "divergencia": {
+    "bloco": true,
+    "descricao": "Teórica; nenhum item objetivo depende. Apresentada em nota breve."
+   },
+   "usoEmExercicio": "nao-usar",
+   "pendencia": null
+  },
+  {
+   "id": "A.a05.09",
+   "aula": "a05",
+   "secao": "s3",
+   "tema": "T19",
+   "enunciado": "Consecutiva: oração que exprime consequência de intensidade expressa ou latente (*tão/tanto/tal/tamanho... que*; *de modo que, de sorte que*).",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 602, 621",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*Que* com tal/tanto/tão/tamanho; conjunção pode ser omitida."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 400",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Intensivo pode estar oculto; *de modo que*."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30c›#419-423",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Quantificador explícito ou elíptico."
+    },
+    {
+     "obra": "garcia",
+     "loc": "1.6.4, pdf p. 50-51",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "*De modo que*: consecutiva, conclusiva ou final; *a ponto de*."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a05.10",
+   "aula": "a05",
+   "secao": "s3",
+   "tema": "T19",
+   "enunciado": "*Como se* é comparativa hipotética (locução comparativa; verbo no subjuntivo); não se recomenda desdobrar subentendendo verbo. Bechara registra que 'a maioria' desdobra em comparativa + condicional.",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 485, 602, 621",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Comparativa hipotética; subjuntivo."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 397-398",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "'Preferível considerar *como se* uma locução comparativa'."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30d›#436 e obs. 1.ª",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Comparativa hipotética única; menciona o desdobramento."
+    }
+   ],
+   "divergencia": {
+    "bloco": false,
+    "descricao": "A análise em duas orações é mencionada, não adotada."
+   },
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a05.11",
+   "aula": "a05",
+   "secao": "s3",
+   "tema": "T19",
+   "enunciado": "*Padre que seja*: Cunha admite a análise tradicional (concessiva) e registra que há quem veja relativo predicativo; a análise 'não é pacífica'.",
+   "status": "pendente",
+   "confianca": "baixa",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 619-620",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Análise 'não pacífica'."
+    }
+   ],
+   "usoEmExercicio": "nao-usar",
+   "pendencia": "Fonte única; só atencao breve ou omitir; nenhum item."
+  },
+  {
+   "id": "A.a05.12",
+   "aula": "a05",
+   "secao": "s3",
+   "tema": "T19",
+   "enunciado": "Proporcional: *à medida que, à proporção que, quanto mais... mais*; a primeira é subordinada e a segunda, nas correlatas, é 'principal' (Cunha). Bechara anota também valor de tempo concomitante.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 604, 623",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Proporcionais; segunda 'principal'."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 401",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "*À medida que, à proporção que*; correlatas."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30d›#436",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Proporcionais, também tempo concomitante."
+    }
+   ],
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a05.13",
+   "aula": "a05",
+   "secao": "s4",
+   "tema": "T20",
+   "enunciado": "Oração reduzida: dependente sem conjunção subordinativa nem pronome relativo, com verbo em infinitivo, gerúndio ou particípio; equivale a uma desenvolvida (verbo em forma finita com conectivo).",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 623-625",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Definição; equiparável à desenvolvida."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 408-409",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "'Sem conectivo e com o verbo numa forma nominal'; tabela de equivalência."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30d›#444-445",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Reduzida com verbo em forma nominal; desdobramento como 'artifício de equivalência'."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a05.14",
+   "aula": "a05",
+   "secao": "s4",
+   "tema": "T20",
+   "enunciado": "Não formam reduzida: infinitivo ou gerúndio de locução verbal, infinitivo substantivado (valor nominal) e particípio meramente adjetivo; 'reduzidas fixas' não se desdobram.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cegalla",
+     "loc": "p. 409, 412-414",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Locução verbal, substantivados e particípios adjetivos; reduzidas fixas."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30d›#449-451",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Reduzidas fixas; casos em que não há reduzida."
+    },
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 623-631",
+     "trata": "parcial",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Define reduzida; não lista exclusões nas páginas relidas."
+    }
+   ],
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a05.15",
+   "aula": "a05",
+   "secao": "s4",
+   "tema": "T20",
+   "enunciado": "Formas e valores: infinitivo forma reduzidas substantivas, adjetivas e adverbiais; gerúndio, adjetivas e adverbiais; particípio, adjetivas e adverbiais (temporais, causais, concessivas, condicionais).",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 624-627",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Quadro por forma e valor."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 409-414",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Infinitivo, gerúndio e particípio."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30d›#448",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Preposições de infinitivo ↔ conjunções por valor."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a05.16",
+   "aula": "a05",
+   "secao": "s4",
+   "tema": "T20",
+   "enunciado": "Muitas reduzidas admitem mais de uma interpretação (causa/tempo, sobretudo as de gerúndio e particípio); 'o fundamental não é classificar, mas usar com acerto'.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cegalla",
+     "loc": "p. 414-415",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "'Prestam-se a mais de uma interpretação'."
+    },
+    {
+     "obra": "garcia",
+     "loc": "1.6.3.3, pdf p. 48",
+     "trata": "sim",
+     "concorda": "com-ressalva",
+     "relido": true,
+     "nota": "Gerúndio e particípio ambíguos entre causa e tempo (orientação de estilo)."
+    }
+   ],
+   "usoEmExercicio": "justificar-comparar",
+   "pendencia": "Garcia é referência de estilo; a ambiguidade é descritiva, e o apoio normativo é Cegalla."
+  },
+  {
+   "id": "A.a05.17",
+   "aula": "a05",
+   "secao": "s4",
+   "tema": "T20",
+   "enunciado": "Orientação de estilo (Garcia): o sujeito de reduzida de gerúndio ou infinitivo é, em princípio, o da principal; se for outro, convém explicitá-lo ou desenvolver a oração.",
+   "status": "pendente",
+   "confianca": "baixa",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "garcia",
+     "loc": "4.4.5.1, pdf p. 175",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Dois exemplos de gafe."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30d›#454",
+     "trata": "parcial",
+     "concorda": "n/a",
+     "relido": false,
+     "nota": "Posição do sujeito da reduzida; não lido em torno desta regra."
+    }
+   ],
+   "usoEmExercicio": "nao-usar",
+   "pendencia": "Fonte única e de estilo; a aula atribui a Garcia como orientação, sem item objetivo. Não reproduzir o exemplo de revisão de 4.2.3 (pdf p. 161)."
+  },
+  {
+   "id": "A.a05.18",
+   "aula": "a05",
+   "secao": "s5",
+   "tema": "T21",
+   "enunciado": "O modo do verbo da subordinada depende do sentido da principal e do tipo de oração: indicativo com verbos de afirmar e dizer; subjuntivo com ordem, desejo, dúvida, finalidade, hipótese e concessão.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 479-485",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Quadro indicativo × subjuntivo; subjuntivo por tipo de oração."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a29d›#259",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Emprego do subjuntivo por tipo de subordinada."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 589-590",
+     "trata": "parcial",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Subjuntivo 'mais frequentemente em orações subordinadas'."
+    }
+   ],
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": null
+  },
+  {
+   "id": "A.a05.19",
+   "aula": "a05",
+   "secao": "s5",
+   "tema": "T21",
+   "enunciado": "Período condicional: *se* + imperfeito do subjuntivo → futuro do pretérito; *se* + mais-que-perfeito do subjuntivo → futuro do pretérito composto; *se* + futuro do subjuntivo → futuro do presente.",
+   "status": "confirmada",
+   "confianca": "media",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cegalla",
+     "loc": "p. 586, 590-591",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Obs.: na linguagem culta formal respeitar a correspondência imperfeito do subjuntivo + futuro do pretérito."
+    },
+    {
+     "obra": "garcia",
+     "loc": "1.6.6, pdf p. 58-59",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Correspondência por 'perfectum' e 'infectum' (referência de estilo)."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a30d›#436 (item 4)",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Três esquemas de tempos nas condicionais."
+    }
+   ],
+   "usoEmExercicio": "enunciado-delimitador",
+   "pendencia": "Bechara descreve os esquemas em #436 item 4; reler e conferir o detalhe antes de usar em item objetivo."
+  },
+  {
+   "id": "A.a05.20",
+   "aula": "a05",
+   "secao": "s5",
+   "tema": "T21",
+   "enunciado": "O futuro do subjuntivo aparece em adverbiais condicionais, temporais e conformativas e em adjetivas, quando a principal está no futuro ou no presente (*Se transpuserem..., serão capturados*).",
+   "status": "confirmada",
+   "confianca": "alta",
+   "nomenclatura": {
+    "adotada": null,
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 488-490",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Futuro do subjuntivo."
+    },
+    {
+     "obra": "cegalla",
+     "loc": "p. 590-591",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Condicionais, temporais, proporcionais, adjetivas."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a29d›#258",
+     "trata": "sim",
+     "concorda": "sim",
+     "relido": true,
+     "nota": "Citação de Epifânio: condicional, temporal, conformativa e adjetiva."
+    }
+   ],
+   "usoEmExercicio": "resposta-unica",
+   "pendencia": null
+  },
+  {
+   "id": "A.a05.21",
+   "aula": "a05",
+   "secao": "s5",
+   "tema": "T21",
+   "enunciado": "Quadro de correlação de tempos e modos entre principal e subordinada (presente/presente, pretérito/imperfeito etc.) como roteiro didático. Nenhuma das quatro obras traz quadro nem regra geral; Cunha adverte contra 'automatismo rígido' e Bechara remete o assunto à Estilística.",
+   "status": "sintese-autoral",
+   "confianca": "baixa",
+   "nomenclatura": {
+    "adotada": "correlação de tempos e modos (síntese autoral)",
+    "alternativas": []
+   },
+   "fontes": [
+    {
+     "obra": "cunha-cintra",
+     "loc": "p. 487 nota 11",
+     "trata": "parcial",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Contexto: 'certos hábitos de concordância dos tempos', sem automatismo rígido."
+    },
+    {
+     "obra": "bechara",
+     "loc": "a29d›#260 obs.",
+     "trata": "parcial",
+     "concorda": "n/a",
+     "relido": true,
+     "nota": "Contexto: questões 'fogem ao âmbito da Gramática'."
+    }
+   ],
+   "usoEmExercicio": "justificar-comparar",
+   "pendencia": "SÍNTESE AUTORAL, sem fonte de apoio; identificar como tal na aula (bloco aviso) e não usar como resposta única fora dos casos confirmados (condicional, futuro do subjuntivo)."
+  }
+ ],
+ "lacunas": [
+  "NGB: texto da Portaria MEC nº 36/1959 não consultado; a nomenclatura é adotada por ser a das obras alinhadas a ela, sem afirmar o que a NGB 'prevê'.",
+  "Correlação de tempos e modos: nenhuma das quatro obras traz quadro ou regra geral. A unidade A trata como SÍNTESE AUTORAL explicitamente identificada, exceto: período condicional (Cegalla, Garcia, Bechara), futuro do subjuntivo (Cunha, Cegalla, Bechara) e modo por tipo de oração (Cunha, Bechara).",
+  "*Ter* impessoal: só Cunha (p. 144-145) e Cegalla (p. 463) o tratam; Bechara não foi localizado; sem classificação normativa.",
+  "'Ou seja': não localizado em nenhuma das obras; a aula não classifica.",
+  "Polifuncionais *bem/mal/a*: sem tratamento unitário nas obras; *mais, tanto, só, mesmo* dispersos. Síntese autoral rotulada em A.a01.02.",
+  "*Que* exclamativo: só Bechara.",
+  "Exemplos discutíveis a NÃO reproduzir: Cegalla p. 294 (exemplo de 'consecutiva' de valor ambíguo) e p. 327 (terceiro exemplo da obs. sobre *ser/estar* impessoais, ambíguo).",
+  "Garcia não traz gabarito dos exercícios; os de Cegalla têm gabarito na p. 694, não lido. Todos os itens da unidade são autorais e o gabarito é próprio.",
+  "Critério agente × paciente para CN × AN e 'complemento relativo': origem atribuída a Rocha Lima, não consultado.",
+  "Prática das bancas quanto à nomenclatura não verificada; a afirmação de Bechara (a30c›#396) de que a doutrina de Rocha Lima é 'adotada por muitas bancas' é dele e não foi conferida.",
+  "Bechara: dentro da própria obra há duas listas de adverbiais (dez em a30a›#304; onze em a30d›#436); quadros em imagem não vistos (exceto os listados).",
+  "Edição: Bechara 40.ª × '41.ed.' da ficha; Cunha com quatro formas de edição e 795 × 800 páginas; Cegalla sem edição, ano e ISBN; Garcia com 333 páginas no arquivo × 548 impressas.",
+  "Exemplos autorais das aulas não passam por motor automático; a conferência da análise e da grafia (Acordo Ortográfico/VOLP) é humana."
+ ],
+ "pendencias": [
+  "Registrar os SHA-256 completos das fontes públicas em unidade.json; o levantamento traz só prefixos (Said Ali, provas e editais).",
+  "Reler Cunha p. 160-161 antes de qualquer item objetivo sobre predicativo do objeto (A.a02.15) e Bechara a30e›#505 (A.a02.10) e a30d›#436 item 4 (A.a05.19).",
+  "Reler Cegalla p. 264 e 367 se o texto das aulas vier a afirmar a lista completa de denotativas ou a continuação do vocativo.",
+  "Obter o texto da NGB (Portaria MEC nº 36/1959) para poder, se desejado, afirmar o que ela prevê.",
+  "Confirmar com o exemplar físico a edição, o ano, o ISBN e a cidade do Cegalla; cidade de Cunha e de Garcia.",
+  "Conferir em provas anteriores a nomenclatura adotada pela banca (OI × complemento relativo; CN × AN; conjunções); até lá, itens só com enunciado delimitador.",
+  "Revisão pedagógica final independente (cacd-revisao-pedagogica) da unidade, por quem não a redigiu.",
+  "Pontos 'se o' (colocação pronominal) ficam FORA da unidade A: Cunha p. 322 diz que *se* nunca se combina com *o/a/os/as*, sem condenar 'se o'; Cegalla não trata; só Bechara (a29b›#188 obs. 3.ª) rejeita. A confirmar na Unidade C; nenhum exercício da A depende disso."
+ ],
+ "contagem": {
+  "total": 107,
+  "porStatus": {
+   "confirmada": 80,
+   "sintese-autoral": 5,
+   "pendente": 6,
+   "divergente": 16
+  },
+  "porConfianca": {
+   "media": 45,
+   "alta": 55,
+   "baixa": 7
+  },
+  "porStatusEConfianca": {
+   "confirmada/alta": 55,
+   "confirmada/media": 25,
+   "divergente/media": 16,
+   "pendente/baixa": 6,
+   "sintese-autoral/baixa": 1,
+   "sintese-autoral/media": 4
+  },
+  "porAula": {
+   "a01": 19,
+   "a02": 21,
+   "a03": 25,
+   "a04": 21,
+   "a05": 21
+  }
+ }
+}

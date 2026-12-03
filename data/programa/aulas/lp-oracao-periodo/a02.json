@@ -1,0 +1,154 @@
+{
+ "id": "a02",
+ "tipo": "aula",
+ "titulo": "Sujeito, predicado e predicação",
+ "objetivos": [
+  "Contar orações e classificar o período pelo número de formas verbais, inclusive locuções e verbos elípticos.",
+  "Identificar o tipo de sujeito (simples, composto, oculto, indeterminado) e reconhecer a oração sem sujeito.",
+  "Decidir o tipo de predicado (nominal, verbal, verbo-nominal) e distinguir verbo de ligação de verbo significativo.",
+  "Usar a transitividade, decidida pelo sentido na frase, como critério para classificar os termos que a seguem."
+ ],
+ "secoes": [
+  {
+   "id": "s1",
+   "titulo": "Diagnóstico",
+   "blocos": [
+    { "t": "p", "x": "Quatro análises rápidas, para medir o que já está automático. Responda e só então abra a resposta." },
+    { "t": "pense", "q": "Quantas orações há em *Os embaixadores chegaram cedo e o cerimonial já havia iniciado a recepção*? Que tipo de período é?", "a": "Duas: *chegaram* e *havia iniciado*. A locução verbal conta como uma só forma verbal. Há mais de uma oração, logo o período é composto.", "regras": ["A.a02.01"] },
+    { "t": "pense", "q": "Qual o sujeito de *disseram* em *Disseram que o prazo acabou* e de *vazou* em *Alguém vazou o documento*?", "a": "No primeiro, indeterminado: 3.ª pessoa do plural, sem referente identificável. No segundo, o sujeito é expresso: *alguém*. Cegalla (p. 325) trata o pronome indefinido como sujeito expresso, e não como indeterminado.", "regras": ["A.a02.05", "A.a02.07"] },
+    { "t": "pense", "q": "Em *Havia divergências no texto*, qual é o sujeito?", "a": "Não há sujeito: *haver* no sentido de existir é impessoal e fica na 3.ª pessoa do singular. *Divergências* não comanda o verbo; é o termo que o complementa.", "regras": ["A.a02.08", "A.a02.09"] },
+    { "t": "pense", "q": "Que tipo de predicado há em *Os ministros voltaram satisfeitos*?", "a": "Verbo-nominal, segundo a tradição: dois núcleos, o verbo significativo *voltaram* e o predicativo *satisfeitos*. A paráfrase *voltaram e estavam satisfeitos* mostra as duas declarações (Cegalla, p. 329).", "regras": ["A.a02.13"] }
+   ]
+  },
+  {
+   "id": "s2",
+   "titulo": "Frase, oração e período",
+   "blocos": [
+    { "t": "def", "termo": "Oração e período", "x": "**Oração** é a unidade que tem uma forma verbal (simples ou locução), expressa ou oculta: mais de um verbo, mais de uma oração. **Período** é a frase organizada em uma ou mais orações: **simples**, se tem uma; **composto**, se tem mais de uma.", "regras": ["A.a02.01"] },
+    { "t": "lista", "itens": [
+     "*Silêncio!* é frase, mas não é oração: não tem forma verbal. A frase pode ter zero, uma ou mais orações (Cunha & Cintra, p. 133-134).",
+     "*Chegamos.* é frase, com uma oração: período simples.",
+     "*Os embaixadores chegaram cedo e o cerimonial já havia iniciado a recepção.* é uma frase com duas orações: período composto. *Havia iniciado* conta como um verbo.",
+     "*A delegação pediu prazo; o secretariado, esclarecimentos.* tem duas orações: na segunda, o verbo *pediu* está elíptico, e Cegalla (p. 321-322) admite o verbo elíptico no critério de contagem."
+    ], "regras": ["A.a02.01", "A.a02.02"] },
+    { "t": "divergencia", "x": "Cunha & Cintra (p. 133-134), Cegalla (p. 319-321) e Garcia (1.1, pdf p. 23) usam **frase** em sentido amplo, com ou sem verbo. Bechara (a30b›#375-376) reserva *frase* ao enunciado sem relação predicativa e chama de *oração* o enunciado com ela. Efeito prático: a contagem de orações não muda; muda o rótulo da unidade menor. Responda pelo sistema que o enunciado declara; sem declaração, use a tradição e reconheça o outro uso.", "regras": ["A.a02.02"] }
+   ]
+  },
+  {
+   "id": "s3",
+   "titulo": "Sujeito",
+   "blocos": [
+    { "t": "p", "x": "Sujeito é o ser de quem se declara algo. Seu núcleo pode ser substantivo, pronome, numeral, palavra substantivada (Aula 1, seção 6) ou uma oração; é **simples** se tem um núcleo e **composto** se tem mais de um (Cunha & Cintra, p. 136-141; Cegalla, p. 324). Bechara (a30b›#376-378) o vê como explicitação léxica do sujeito gramatical. A dificuldade está na fronteira entre o oculto e o indeterminado, e o critério é a **identificabilidade**: se o texto, a desinência ou outra oração dão o referente, o sujeito é oculto; se o agente existe mas não se indica, é indeterminado.", "regras": ["A.a02.03", "A.a02.07"] },
+    { "t": "tabela", "cab": ["Tipo", "Sinal", "Teste", "Exemplo"], "linhas": [
+     ["Simples", "Um núcleo", "Concorda com o verbo", "**A delegação** pediu prazo."],
+     ["Composto", "Mais de um núcleo", "Verbo no plural, na ordem direta", "**A chancelaria e o ministério** divulgaram a nota."],
+     ["Oculto", "Desinência ou contexto identifica o referente", "Pergunta *quem?* e a resposta está no enunciado", "Chegamos ontem. (nós) / A delegação pediu prazo e **entregou** a nota. (a delegação)"],
+     ["Indeterminado (3.ª pessoa do plural)", "Verbo no plural sem referente", "A resposta a *quem?* não está no texto", "Disseram que o prazo acabou."],
+     ["Indeterminado (verbo + *se*)", "3.ª do singular + *se*", "O agente existe, mas não se indica", "Precisa-se de intérpretes."],
+     ["Expresso, com indefinido", "Pronome indefinido como núcleo", "É o sujeito, expresso no texto", "**Alguém** vazou o documento."]
+    ], "leg": "O *se* de *Precisa-se de intérpretes* é índice de indeterminação; os outros valores do *se* são tratados na Aula 3, seção 6. Cegalla (p. 325-326) e Bechara (a30b›#376) registram ainda o infinitivo impessoal como terceira forma de indeterminar; Cunha & Cintra (p. 142-143) listam só as duas primeiras.", "regras": ["A.a02.03", "A.a02.05", "A.a02.06", "A.a02.07"] },
+    { "t": "resolvido", "titulo": "Cinco verbos, quatro situações do sujeito", "enunciado": "Identifique o sujeito de cada verbo: *Informaram que a nota seria divulgada; a delegação pediu prazo e entregou o texto; alguém vazou o documento.*", "passos": [
+     "*Informaram*: 3.ª do plural; o texto não diz quem. Sujeito indeterminado.",
+     "*Seria divulgada*: o sujeito é *a nota*, com que o verbo concorda. Sujeito simples.",
+     "*Pediu* e *entregou*: *a delegação* é sujeito simples de *pediu*; *entregou* não repete o termo, mas o referente está na oração anterior. Sujeito oculto (identificável pelo contexto).",
+     "*Vazou*: *alguém* é pronome indefinido, expresso no texto; é sujeito expresso, e não indeterminado."
+    ], "resposta": "*Informaram*: indeterminado; *seria divulgada*: simples (*a nota*); *pediu*: simples (*a delegação*); *entregou*: oculto (a delegação); *vazou*: expresso (*alguém*).", "regras": ["A.a02.03", "A.a02.05", "A.a02.07"] },
+    { "t": "divergencia", "x": "Para a tradição, o sujeito identificável pela desinência ou pelo contexto é *oculto* (Cunha & Cintra, p. 141-142, também o chamam *determinado*; Cegalla, p. 325, *oculto ou elíptico*). Bechara (a30b›#378; a31›#546) nega, a rigor, a elipse: o sujeito gramatical está na desinência. Rótulo equivalente: ele não usa *oculto*. Efeito prático: o referente identificado é o mesmo. Em itens, responda pelo referente; sem declaração de sistema, use *oculto*.", "regras": ["A.a02.04"] },
+    { "t": "pegadinha", "x": "*Alguém*, *ninguém*, *algo* não indeterminam o sujeito: são pronomes indefinidos e, segundo Cegalla (p. 325), sujeito expresso. Indeterminado é o verbo (3.ª do plural ou *se*) cujo agente não se indica.", "regras": ["A.a02.07"] }
+   ]
+  },
+  {
+   "id": "s4",
+   "titulo": "Oração sem sujeito",
+   "blocos": [
+    { "t": "p", "x": "Há orações em que não existe agente nem paciente a ser declarado: o verbo é **impessoal** e não tem sujeito. As três obras convergem num núcleo, que é o que a aula ensina; as listas diferem nos extras (Cunha inclui *ir* de tempo; Cegalla, *passar* e *estar*; Bechara, oito grupos), e esses extras ficam como registro, sem uso em exercício." },
+    { "t": "lista", "itens": [
+     "**Fenômenos da natureza:** *Choveu muito durante a cúpula.*",
+     "**Haver no sentido de existir ou acontecer:** *Havia divergências no texto.*",
+     "**Haver ou fazer com tempo decorrido ou clima:** *Faz dois anos que a comissão não se reúne.*",
+     "**Ser com horas, datas e distâncias:** *Eram três horas quando a sessão começou.*"
+    ], "regras": ["A.a02.08"] },
+    { "t": "tabela", "cab": ["Oração", "Sujeito?", "Concordância", "Prova"], "linhas": [
+     ["Havia divergências no texto.", "Sem sujeito", "3.ª do singular", "*Divergências* não comanda o verbo"],
+     ["Faz dois anos que a comissão não se reúne.", "Sem sujeito em *faz*; *a comissão* é sujeito de *reúne*", "3.ª do singular", "São duas orações; só a segunda tem sujeito"],
+     ["Eram três horas quando a sessão começou.", "Sem sujeito em *eram*", "*Ser* concorda com o predicativo (*três horas*)", "Bechara (a30b›#387): *dez horas* é predicativo; a oração não tem sujeito"],
+     ["Deve haver objeções.", "Sem sujeito", "3.ª do singular; a locução fica impessoal", "A impessoalidade se transmite à locução"],
+     ["Choveram críticas sobre o texto.", "Sujeito: *críticas*", "Verbo concorda", "Sentido figurado: deixa de ser impessoal"]
+    ], "leg": "A concordância dos impessoais será aprofundada em unidade posterior.", "regras": ["A.a02.09", "A.a02.10", "A.a02.12"] },
+    { "t": "resolvido", "titulo": "Faz, reúne e deve haver", "enunciado": "Analise o sujeito em: *Faz dois anos que a comissão não se reúne e deve haver objeções ao novo calendário.*", "passos": [
+     "Conte as formas verbais: *faz*, *reúne* e *deve haver* (locução). São três orações.",
+     "*Faz*: indica tempo decorrido; o verbo não tem sujeito e fica na 3.ª do singular. Prova: *dois anos* não comanda o verbo, que não vai ao plural.",
+     "*Não se reúne*: *a comissão* é o sujeito simples (a análise da oração iniciada por *que* fica para a Aula 4).",
+     "*Deve haver*: *haver* existencial é impessoal e transmite a impessoalidade à locução; *objeções* é o termo que o complementa."
+    ], "resposta": "Três orações: *faz* e *deve haver* sem sujeito; *reúne*, com sujeito simples (*a comissão*).", "regras": ["A.a02.08", "A.a02.09", "A.a02.10"] },
+    { "t": "atencao", "x": "Cunha & Cintra (p. 144-145) e Cegalla (p. 463) registram *ter* no sentido de *haver* como corrente no português do Brasil, sem censura; Bechara não o trata nas passagens consultadas. A unidade só informa o fato: não o classifica como norma-padrão nem como erro, e não o cobra em exercício.", "regras": ["A.a02.11"] }
+   ]
+  },
+  {
+   "id": "s5",
+   "titulo": "Predicado e predicativo",
+   "blocos": [
+    { "t": "p", "x": "A tradição classifica o predicado pelo **núcleo**: nominal, quando o núcleo é o predicativo; verbal, quando é o verbo significativo; verbo-nominal, quando há **dois núcleos**, um verbo significativo e um predicativo (Cunha & Cintra, p. 146-152; Cegalla, p. 328-329).", "regras": ["A.a02.13"] },
+    { "t": "tabela", "cab": ["Predicado", "Núcleo", "Exemplo", "Teste"], "linhas": [
+     ["Nominal", "Predicativo do sujeito", "O relatório **é extenso**.", "O predicativo se substitui por *o* invariável: *O relatório o é*"],
+     ["Verbal", "Verbo significativo", "A cúpula **começou**.", "O verbo declara sozinho; não há predicativo"],
+     ["Verbo-nominal", "Verbo significativo e predicativo", "Os ministros **voltaram satisfeitos**.", "Paráfrase: *voltaram e estavam satisfeitos*"]
+    ], "regras": ["A.a02.13", "A.a02.15"] },
+    { "t": "p", "x": "**Predicativo do sujeito** atribui qualidade ou estado ao sujeito e concorda com ele (Cunha & Cintra, p. 148-149; Cegalla, p. 343-344). **Predicativo do objeto** qualifica o objeto de verbos como *chamar, julgar, considerar, eleger, achar*, e na tradição só ocorre em predicado verbo-nominal; Bechara o chama *anexo predicativo*, com comutação por *assim* (a30b›#388). Em *O plenário considerou o texto insuficiente*, *insuficiente* é predicativo do objeto: *considerou o texto assim*. **Verbo de ligação** une o sujeito ao predicativo e indica estado, mudança, continuidade ou aparência; o mesmo verbo pode ser significativo: *A delegação ficou preocupada* (ligação) e *A delegação ficou em Genebra* (significativo, no sentido de permanecer).", "regras": ["A.a02.14", "A.a02.15", "A.a02.16"] },
+    { "t": "resolvido", "titulo": "Predicado e predicativos num período", "enunciado": "Classifique os predicados e os predicativos de: *O plenário julgou a proposta inviável, mas os delegados continuaram otimistas.*", "passos": [
+     "Primeira oração: *julgou* é transitivo direto (*julgou-a*) e *inviável* qualifica o objeto: *julgou a proposta assim*. Há dois núcleos (verbo e predicativo): predicado verbo-nominal; *inviável* é predicativo do objeto.",
+     "Segunda oração: *continuaram* aqui une o sujeito ao estado: é de ligação (continuidade). *Otimistas* concorda com *os delegados*.",
+     "Teste prático de supressão (interpretação da Chancelaria, não das obras): sem *otimistas*, *continuaram* deixaria de declarar o estado; já em *voltaram satisfeitos*, o verbo mantém sentido próprio sem o predicativo.",
+     "O predicado da segunda oração é nominal, segundo a tradição, porque seu único núcleo é o predicativo do sujeito."
+    ], "resposta": "O1: predicado verbo-nominal (predicativo do objeto *inviável*). O2: predicado nominal (verbo de ligação *continuaram*; predicativo do sujeito *otimistas*).", "regras": ["A.a02.13", "A.a02.14", "A.a02.15", "A.a02.16"] },
+    { "t": "divergencia", "x": "Para a tradição, há três tipos de predicado e uma classe de verbo de ligação. Bechara (a30b›#384, #386-387) recusa a distinção entre predicado verbal e nominal, dispensa o verbo-nominal e fala em predicado simples ou complexo; também rejeita a classe especial: *ser* e *estar* são verbos plenos (cita a tradição como *relacional*). Equivalente aproximado do verbo-nominal: predicado complexo (dedução da Chancelaria). Em itens, responda pelo sistema declarado; sem declaração, use a tradição.", "regras": ["A.a02.13", "A.a02.14"] }
+   ]
+  },
+  {
+   "id": "s6",
+   "titulo": "Predicação e testes",
+   "blocos": [
+    { "t": "p", "x": "**Critério decisivo.** Antes de classificar objeto, predicativo, voz ou regência, classifique o verbo **naquele sentido, naquela frase**. A transitividade não é propriedade fixa do verbo: depende do sentido que ele tem na frase (Cunha & Cintra, p. 152; Cegalla, p. 340); Bechara (a30b›#384) acrescenta que a distinção pertence mais ao léxico do que à gramática. As aulas seguintes e as unidades posteriores partem dessa classificação.", "regras": ["A.a02.17"] },
+    { "t": "tabela", "cab": ["Predicação", "Complemento", "Teste", "Exemplo"], "linhas": [
+     ["Intransitivo (VI)", "Nenhum", "A frase se completa sozinha", "A reunião **terminou**."],
+     ["Transitivo direto (VTD)", "Sem preposição obrigatória", "*O, a, os, as*; passiva", "A secretaria **divulgou** a nota. / *divulgou-a* / *A nota foi divulgada*"],
+     ["Transitivo indireto (VTI)", "Com preposição", "Preposição mais pronome; em princípio, sem passiva", "A comissão **gostou** do texto. / *gostou dele*"],
+     ["Transitivo direto e indireto (VTDI)", "Os dois", "*O* para o direto e *lhe* para o indireto", "A missão **entregou** a carta ao embaixador. / *entregou-a*; *entregou-lhe a carta*"]
+    ], "leg": "Bechara (a30b›#384-385) usa outra terminologia: complemento direto, complemento relativo e objeto indireto. O ponto sensível (objeto indireto × complemento relativo) é tratado na Aula 3, seção 2.", "regras": ["A.a02.17", "A.a02.18", "A.a02.19", "A.a02.20"] },
+    { "t": "lista", "itens": [
+     "**Pronominalização:** o objeto direto admite *o, a, os, as*; o indireto, *lhe(s)* ou preposição mais pronome (Cunha & Cintra, p. 156-158; Cegalla, p. 337-339).",
+     "**Passiva:** só verbos transitivos admitem a transformação (Cunha & Cintra, p. 399). Cegalla (p. 336, 339) ressalva que os transitivos indiretos, em princípio, não a admitem, com exceções como *pagar*, *perdoar* e *obedecer*; Bechara (a30b›#385) registra passiva possível sem objeto direto em alguns verbos.",
+     "**Perguntas:** *o quê?* para o direto; *a quem?* para o indireto (Cegalla, p. 348-351).",
+     "**Cautela:** Bechara (a30b›#385) lembra que nenhum teste é infalível isolado; use dois."
+    ], "regras": ["A.a02.19", "A.a02.20"] },
+    { "t": "resolvido", "titulo": "O mesmo verbo, duas predicações", "enunciado": "Classifique a predicação de *passou* em (a) *O ministro passou o cargo ao sucessor* e (b) *O prazo passou*.", "passos": [
+     "Em (a), *passou* pede um complemento sem preposição e outro com *a*: *passou-o ao sucessor*, *passou-lhe o cargo*. Dois complementos: transitivo direto e indireto.",
+     "Passiva em (a): *O cargo foi passado ao sucessor*: confirma o objeto direto.",
+     "Em (b), nada complementa o verbo: *o prazo* é só o sujeito. Intransitivo.",
+     "A transitividade depende do sentido da frase, e não do verbo isolado: o mesmo *passou* mudou de predicação."
+    ], "resposta": "(a) transitivo direto e indireto (VTDI); (b) intransitivo (VI).", "regras": ["A.a02.17", "A.a02.18", "A.a02.19"] }
+   ]
+  },
+  {
+   "id": "s7",
+   "titulo": "Aplicação: análise de período institucional",
+   "blocos": [
+    { "t": "atencao", "x": "Síntese autoral da Chancelaria: roteiro de análise de uma oração, em quatro passos. (1) Localize o verbo. (2) Pergunte quem pratica ou suporta o fato. (3) Defina a predicação do verbo naquele sentido. (4) Identifique os complementos por pronominalização, passiva e substituição. Cegalla (p. 335, 424-426) traz perguntas e modelos de análise, que servem só de contexto; o roteiro não é atribuído a nenhuma obra.", "regras": ["A.a02.21"] },
+    { "t": "resolvido", "titulo": "Análise de um período composto", "enunciado": "Analise: *Havia dúvidas sobre o prazo, e os delegados pediram esclarecimentos.*", "passos": [
+     "Verbos: *havia* e *pediram*. Duas orações, logo período composto: [O1 Havia dúvidas sobre o prazo], [O2 e os delegados pediram esclarecimentos].",
+     "O1: *haver* no sentido de existir é impessoal, na 3.ª do singular; a oração não tem sujeito. *Dúvidas sobre o prazo* é o termo que complementa o verbo.",
+     "O2: *os delegados* é sujeito simples (concorda com *pediram*); *pediram* é transitivo direto: *pediram-nos* e *Esclarecimentos foram pedidos pelos delegados*.",
+     "*E* liga as duas orações: O2 é coordenada aditiva a O1 (Aula 4, seção 3)."
+    ], "resposta": "Quadro a seguir.", "regras": ["A.a02.08", "A.a02.09", "A.a02.17", "A.a02.19", "A.a02.21"] },
+    { "t": "tabela", "cab": ["Trecho", "Função ou classificação", "Como se prova"], "linhas": [
+     ["O1: *Havia dúvidas sobre o prazo*", "Oração sem sujeito; verbo impessoal", "*Haver* existencial; *dúvidas* não comanda o verbo"],
+     ["*e*", "Conjunção coordenativa aditiva", "Liga O2 a O1 sem criar dependência"],
+     ["*os delegados*", "Sujeito simples de *pediram*", "Concorda com o verbo (3.ª do plural)"],
+     ["*pediram*", "Verbo transitivo direto", "Pronominalização *pediram-nos*; passiva possível"],
+     ["*esclarecimentos*", "Objeto direto", "É o termo substituído por *os* e que vira sujeito na passiva"]
+    ], "regras": ["A.a02.08", "A.a02.19", "A.a02.21"] },
+    { "t": "fonte", "x": "Obras relidas, com localização. Cunha & Cintra, Nova gramática do português contemporâneo, 7.ª ed.: p. 133-152, 156-158, 399. Cegalla, Novíssima gramática da língua portuguesa: p. 219, 319-329, 335-340, 343-344, 348-351, 424-426, 462-463. Bechara, Moderna gramática portuguesa: a30b›#375-378, #384-388; a30d›#490; a31›#546. Garcia, Comunicação em prosa moderna, 27.ª ed.: 1.1, pdf p. 23 (usado só para o sentido de frase). Interpretação da Chancelaria: o roteiro de análise em quatro passos, o teste prático de supressão para o verbo de ligação e a escolha de \"critério decisivo\" para a transitividade; o equivalente aproximado do verbo-nominal em Bechara é dedução, não afirmação das passagens relidas." }
+   ]
+  }
+ ]
+}

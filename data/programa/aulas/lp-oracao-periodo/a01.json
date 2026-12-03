@@ -1,0 +1,149 @@
+{
+ "id": "a01",
+ "tipo": "aula",
+ "titulo": "Classes de palavras em função",
+ "objetivos": [
+  "Decidir a classe de uma palavra pela função que ela exerce no enunciado, e não pela forma isolada.",
+  "Distinguir os valores de que, se e como (relativo, integrante, comparativo, consecutivo, causal, conformativo, condicional).",
+  "Reconhecer palavras denotativas, a conjunção temporal mal e a substantivação de qualquer palavra.",
+  "Separar advérbio de adjetivo (predicativo) por testes de flexão e de paráfrase."
+ ],
+ "secoes": [
+  {
+   "id": "s1",
+   "titulo": "Diagnóstico",
+   "blocos": [
+    { "t": "p", "x": "Esta aula parte do que você já sabe: classificar uma palavra isolada é fácil; classificá-la dentro do período é onde se erra. Responda de cabeça e só então abra a resposta." },
+    { "t": "pense", "q": "Em *O ministro afirmou que o tratado que a comissão revisou será assinado*, classifique os dois *que*.", "a": "O primeiro é conjunção integrante: não exerce função, só liga e abre a oração que é objeto direto de *afirmou*. O segundo é pronome relativo: retoma *o tratado* e é objeto direto de *revisou*. Prova: só o segundo admite *o qual* (*o tratado o qual a comissão revisou*).", "regras": ["A.a01.03"] },
+    { "t": "pense", "q": "Compare *A chancelaria perguntou se o texto fora publicado* e *Se o texto for publicado, valerá a partir de março*. É o mesmo *se*?", "a": "Em ambas é conjunção, mas com valores distintos. Na primeira, integrante: introduz uma interrogação indireta (*perguntou: o texto foi publicado?*). Na segunda, condicional: equivale a *caso o texto seja publicado*.", "regras": ["A.a01.08"] },
+    { "t": "pense", "q": "Qual a classe de *mal* em *Mal o ministro chegou, a sessão começou* e em *O texto foi mal traduzido*?", "a": "Na primeira, conjunção temporal (equivale a *assim que*); liga duas orações. Na segunda, advérbio de modo, que modifica o particípio *traduzido*.", "regras": ["A.a01.13"] },
+    { "t": "pense", "q": "*Os negociadores falaram claro* e *as propostas ficaram claras*: a mesma palavra é do mesmo tipo?", "a": "Não. Em *falaram claro*, advérbio: invariável e parafraseável por *claramente*. Em *ficaram claras*, adjetivo (predicativo): concorda em número e gênero com *propostas*.", "regras": ["A.a01.18", "A.a01.19"] }
+   ]
+  },
+  {
+   "id": "s2",
+   "titulo": "A classe vem da função",
+   "blocos": [
+    { "t": "p", "x": "A gramática escolar costuma apresentar as classes como listas de palavras. Na análise, a lista falha justamente nas palavras que mais importam: *que*, *se*, *como*, *mal*, *só*, *mesmo*. Cegalla (p. 294) observa que muitas conjunções não têm classificação única e se classificam pelo sentido no contexto; Cunha & Cintra (p. 604) registram a mesma polissemia conjuncional. Estender o princípio a todas as classes é generalização didática desta aula, não afirmação das obras.", "regras": ["A.a01.01"] },
+    { "t": "def", "termo": "Classe em função", "x": "Classe de uma palavra, sobretudo das polifuncionais, é o que ela **faz no enunciado**: o que liga ou modifica, que função sintática exerce na própria oração e que substituição preserva o sentido. A forma (a mesma sequência de letras) não decide.", "regras": ["A.a01.01"] },
+    { "t": "atencao", "x": "Síntese autoral da Chancelaria: o roteiro de quatro passos abaixo é organização didática desta unidade; nenhuma das obras lidas o traz pronto. Como contexto, Cunha & Cintra (p. 358) usam a função sintática na própria oração para separar relativo de conjunção.", "regras": ["A.a01.02"] },
+    { "t": "lista", "ord": true, "itens": [
+     "**O que liga ou modifica?** Liga orações, liga termos, modifica verbo, adjetivo, advérbio ou nome?",
+     "**Que função sintática exerce na própria oração?** Se for sujeito, objeto, adjunto etc., é palavra com função (por exemplo, pronome relativo); se só conecta, é conectivo (conjunção).",
+     "**O que a substitui sem mudar o sentido?** *O qual*, *já que*, *conforme*, *assim que*, *caso*, *claramente*...",
+     "**Varia ou é invariável?** Concordar com um nome indica adjetivo (ou outra palavra variável); invariável aponta para advérbio ou palavra denotativa."
+    ], "regras": ["A.a01.02"] },
+    { "t": "resolvido", "titulo": "Duas ocorrências de *como*", "enunciado": "Classifique *como* em (a) *Como o prazo expirou, o pedido foi arquivado* e (b) *Como o acordo prevê, as partes se reunirão em junho*.", "passos": [
+     "Passo 1 (liga o quê?): nas duas, *como* liga uma oração subordinada à principal.",
+     "Passo 2 (função na própria oração): em *o prazo expirou* e em *o acordo prevê* o *como* não é sujeito, objeto nem adjunto: só conecta. Não é pronome; é conjunção.",
+     "Passo 3 (substituição): em (a), *já que o prazo expirou* mantém o sentido (a oração dá a causa); *conforme o prazo expirou* não. Em (b) acontece o contrário: *conforme o acordo prevê* mantém o sentido.",
+     "Passo 4 (variabilidade): invariável nos dois casos, o que confirma a conjunção."
+    ], "resposta": "(a) conjunção subordinativa causal; (b) conjunção subordinativa conformativa. A mesma forma, duas classes de valor, decididas pela substituição.", "regras": ["A.a01.01", "A.a01.09"] }
+   ]
+  },
+  {
+   "id": "s3",
+   "titulo": "O que: relativo, integrante, comparativo, consecutivo, interrogativo, realce",
+   "blocos": [
+    { "t": "p", "x": "O critério decisivo é um só: **o *que* tem função na oração que introduz?** Se tem, é pronome (relativo ou interrogativo). Se não tem, é conectivo (conjunção) ou partícula de realce. Cunha & Cintra (p. 358-361) afirmam que o relativo desempenha sempre função sintática; Bechara (a29b›#178; a30c›#435) diz o mesmo pelo seu quadro da transposição (o relativo é transpositor e tem função própria; a integrante, não). Muda o enquadramento teórico, não o critério prático.", "regras": ["A.a01.03"] },
+    { "t": "tabela", "cab": ["Valor", "Teste", "Exemplo"], "linhas": [
+     ["Pronome relativo", "Tem função na oração que introduz; cabe *o qual* / *a qual*", "O relatório **que** a missão redigiu foi aprovado. (objeto direto de *redigiu*)"],
+     ["Conjunção integrante", "Sem função; a oração introduzida completa o verbo da principal; admite *isso* no lugar da oração", "A comissão sabe **que** o prazo expirou."],
+     ["Conjunção comparativa", "Aparece depois de *mais, menos, maior, melhor, pior*; introduz o termo de comparação", "O déficit foi maior **que** o previsto."],
+     ["Conjunção consecutiva", "Correlata de *tão, tanto, tal, tamanho*, presente ou latente; a oração dá a consequência", "A delegação era tão numerosa **que** lotou o salão."],
+     ["Interrogativo", "Pergunta (direta ou indireta); pronome ou adjetivo (*que medida*, *que espécie de*)", "**Que** medida o governo adotará?"],
+     ["Realce (*é que*)", "Retirado, a estrutura da oração permanece; não tem função", "Quando **é que** a comissão se reúne?"]
+    ], "leg": "Em interrogações indiretas, o interrogativo introduz oração substantiva (Aula 4, seção 4).", "regras": ["A.a01.03", "A.a01.04", "A.a01.05", "A.a01.07"] },
+    { "t": "resolvido", "titulo": "Três *que* num só período", "enunciado": "Classifique os três *que* de: *Nenhum delegado percebeu que a emenda que o relator apresentou era mais restritiva que a original.*", "passos": [
+     "Primeiro *que* (*percebeu que*): não exerce função; a oração que ele abre pode ser trocada por *isso* (*percebeu isso*). Conjunção integrante; a oração é objeto direto de *percebeu*.",
+     "Segundo *que* (*a emenda que o relator apresentou*): retoma *a emenda* e é o objeto direto de *apresentou* (*o relator apresentou a emenda*); cabe *a qual*. Pronome relativo.",
+     "Terceiro *que* (*mais restritiva que a original*): vem depois de *mais* e introduz o termo de comparação; não admite *o qual* nem *isso*. Conjunção comparativa (o verbo *era* está elíptico: *que a original [era]*)."
+    ], "resposta": "Integrante, relativo (objeto direto de *apresentou*) e comparativo. O quantificador *mais* denuncia o terceiro valor.", "regras": ["A.a01.03", "A.a01.04"] },
+    { "t": "pegadinha", "x": "O quantificador denuncia o valor, mas não decide sozinho. Em *Os negociadores trouxeram mais propostas que a comissão havia pedido*, há duas leituras legítimas: comparativa (*mais do que a comissão havia pedido*) ou relativa (*mais propostas, as que a comissão havia pedido*). É um exemplo de ambiguidade declarada: só o contexto, não o período isolado, escolhe a análise.", "regras": ["A.a01.04"] },
+    { "t": "atencao", "x": "O *que* exclamativo ou intensivo (*Que prazo exíguo!*) é tratado como valor próprio do pronome indefinido só por Bechara (a29b›#177; a30c›#410); nas páginas relidas de Cunha & Cintra e de Cegalla não há seção sobre ele. Fica como menção atribuída, sem uso em exercício.", "regras": ["A.a01.06"] }
+   ]
+  },
+  {
+   "id": "s4",
+   "titulo": "Se e como",
+   "blocos": [
+    { "t": "p", "x": "*Se* conjunção introduz oração, e é integrante (objeto de verbo de dúvida ou de interrogação indireta) ou condicional (Cunha & Cintra, p. 601 e 603; Cegalla, p. 383-384 e 398-399; Bechara, a30a›#303). Não confunda com o pronome *se* (reflexivo, apassivador, índice de indeterminação), tratado na Aula 3, seção 6. O critério \"certeza × incerteza\" não serve sozinho: um dos exemplos de dúvida em Cunha & Cintra (p. 603) é, na verdade, uma ordem. Prefira a paráfrase.", "regras": ["A.a01.08"] },
+    { "t": "tabela", "cab": ["Valor", "Paráfrase", "Exemplo"], "linhas": [
+     ["*Se* integrante", "Pergunta direta (*o texto foi publicado?*)", "A chancelaria perguntou **se** o texto fora publicado."],
+     ["*Se* condicional", "*Caso*", "**Se** o texto for publicado, valerá a partir de março."],
+     ["*Como* causal (anteposto)", "*Já que*", "**Como** o prazo expirou, o pedido foi arquivado."],
+     ["*Como* conformativo", "*Conforme*", "**Como** o acordo prevê, as partes se reunirão."],
+     ["*Como* comparativo", "*Tão ... quanto*", "O ministro foi tão firme **como** o chanceler."],
+     ["*Como se*", "Comparação hipotética, com subjuntivo", "O delegado falava **como se** o texto já estivesse aprovado."]
+    ], "leg": "*Como se* será retomado na Aula 5, seção 3. Cunha & Cintra (p. 557) registram ainda *como* advérbio interrogativo de modo (*Como a comissão chegou ao consenso?*).", "regras": ["A.a01.08", "A.a01.09"] },
+    { "t": "resolvido", "titulo": "*Como* e *se* na mesma frase", "enunciado": "Classifique *como* e *se* em: *Como o regimento prevê, a secretaria verificará se o quórum foi atingido.*", "passos": [
+     "*Como*: liga uma subordinada à principal e não tem função. Teste da substituição: *conforme o regimento prevê* mantém o sentido; *já que o regimento prevê* deixa o verbo sem complemento e distorce a frase. Conformativo.",
+     "*Se*: a oração que ele abre é o objeto direto de *verificará* (*verificará isso*). Paráfrase: *verificará: o quórum foi atingido?* (interrogação indireta). *Caso o quórum foi atingido* não funciona, nem pelo modo (o condicional pediria subjuntivo). Integrante.",
+     "Confirmação: nenhuma das duas palavras exerce função sintática; as duas só conectam. Por isso nenhuma é pronome."
+    ], "resposta": "*Como*: conjunção conformativa; *se*: conjunção integrante (interrogação indireta). Nenhum dos dois exerce função sintática.", "regras": ["A.a01.08", "A.a01.09"] }
+   ]
+  },
+  {
+   "id": "s5",
+   "titulo": "Mais, tanto, só, mesmo, bem, mal e as palavras denotativas",
+   "blocos": [
+    { "t": "p", "x": "Estas palavras mudam de classe conforme o que modificam e se concordam ou não. Nenhuma obra lida as reúne num quadro; o quadro abaixo é **síntese autoral da Chancelaria**, montada com os dados dispersos que cada obra traz (as localizações estão no bloco de fonte)." },
+    { "t": "tabela", "cab": ["Palavra", "Valor", "Teste", "Exemplo"], "linhas": [
+     ["*mais, menos*", "Quantificador de comparativa ou advérbio de intensidade", "Correlato de *que / do que*", "A cúpula foi **mais** longa que a anterior."],
+     ["*tanto*", "Adnominal (varia) ou adverbial (não varia)", "Flexiona com o nome?", "**Tantas** objeções surgiram. / As propostas desagradaram **tanto** que foram retiradas."],
+     ["*só*", "Adjetivo (varia) ou denotativa de limitação (invariável)", "Varia? Equivale a *apenas*?", "**Só** o relator votou contra. / Os dois ficaram **sós** na sala."],
+     ["*mesmo*", "Adjetivo de identidade (varia) ou denotativa de inclusão ou realce (invariável)", "Flexiona? Equivale a *até* ou reforça?", "Os **mesmos** delegados voltaram. / **Mesmo** o chefe da delegação concordou. / É isso **mesmo**."],
+     ["*bem, mal*", "Advérbio de modo (*bem* também intensifica)", "Modifica verbo, adjetivo ou particípio", "O texto foi **mal** traduzido; o anexo foi **mais bem** redigido que o corpo do tratado."],
+     ["*mal*", "Conjunção temporal", "*Assim que*; liga orações", "**Mal** o ministro chegou, a sessão começou."]
+    ], "leg": "Antes de particípio usa-se *mais bem / mais mal*, e não *melhor / pior* (Cunha & Cintra, p. 563-564). A grafia de *mal* e *mau* será tratada na unidade de Ortografia.", "regras": ["A.a01.10", "A.a01.11", "A.a01.12", "A.a01.13"] },
+    { "t": "def", "termo": "Palavras denotativas", "x": "Palavras que não modificam verbo, adjetivo nem advérbio e que, na análise, ficam fora das dez classes: exprimem inclusão, exclusão, realce, retificação ou designação. Teste: *até* de inclusão (*Até o chefe da delegação concordou*) não rege termo; *até* preposição (*até a fronteira*) rege.", "regras": ["A.a01.14", "A.a01.15"] },
+    { "t": "tabela", "cab": ["Categoria", "Ideia", "Exemplo"], "linhas": [
+     ["Inclusão", "Acrescenta um elemento ao conjunto", "**Até** o chefe da delegação concordou."],
+     ["Exclusão (ou limitação)", "Restringe ou retira elementos", "**Só** o relator votou contra."],
+     ["Designação", "Aponta o objeto (*eis*)", "**Eis** o texto final."],
+     ["Realce", "Reforça sem alterar a estrutura", "É isso **mesmo**."],
+     ["Retificação", "Corrige ou precisa o dito", "Cada obra lista palavras diferentes; sem exemplo único."]
+    ], "leg": "As três obras lidas coincidem em inclusão, exclusão, designação, realce e retificação; as demais categorias (situação, afetividade, limitação, explicação) variam.", "regras": ["A.a01.15"] },
+    { "t": "divergencia", "x": "Cunha & Cintra (p. 566-567) adotam o rótulo \"palavras denotativas\" (de Oiticica), \"provisoriamente\", e informam que a nomenclatura portuguesa (NGP) as trata como advérbios; Cegalla (p. 262-263) as classifica à parte. Bechara (a30›#269) chama-as \"denotadores\". Efeito prático: nenhum, na análise da oração. Reconheça os três termos e use o da tradição.", "regras": ["A.a01.14"] },
+    { "t": "p", "x": "Cuidado com os rótulos de palavras isoladas: *isto é* é retificação em Cunha, retificação e explanação em Cegalla e explicação em Bechara; *só* e *mesmo* também mudam de categoria conforme a obra. Por isso nenhum deles é gabarito de rótulo: o que importa é reconhecer que a palavra não modifica verbo, adjetivo nem advérbio e que é invariável.", "regras": ["A.a01.15", "A.a01.11"] }
+   ]
+  },
+  {
+   "id": "s6",
+   "titulo": "Substantivação e advérbio × adjetivo",
+   "blocos": [
+    { "t": "p", "x": "**Substantivação.** Qualquer palavra ou expressão passa a substantivo ao receber artigo ou outro determinante anteposto e ocupar a posição de núcleo: *o não do plenário surpreendeu a presidência*; *o essencial do acordo foi preservado*. O adjetivo substantivado designa o ser ou a ideia que qualificava (Cunha & Cintra, p. 225, 231 e 259-260; Bechara, a29›#151 e a30c›#414-415). Esse mecanismo (mudança de classe sem mudança de forma) chama-se **derivação imprópria** na tradição; Bechara o chama **conversão** e lembra que muitos não o veem como processo de formação de palavras (a30b›#350); Cunha & Cintra mencionam também \"hipóstase\" (p. 117-119). Efeito prático: nenhum na análise sintática.", "regras": ["A.a01.16", "A.a01.17"] },
+    { "t": "tabela", "cab": ["Frase", "Palavra e classe", "Teste"], "linhas": [
+     ["Os negociadores falaram **claro**.", "Advérbio (modo)", "Invariável; paráfrase *claramente*; modifica *falaram*"],
+     ["As propostas ficaram **claras**.", "Adjetivo (predicativo)", "Concorda com *propostas*; a paráfrase *claramente* muda o sentido"],
+     ["O **não** do plenário surpreendeu.", "Substantivo (por derivação imprópria)", "Artigo anteposto; núcleo do sujeito de *surpreendeu*"],
+     ["O **essencial** do acordo foi preservado.", "Adjetivo substantivado", "Artigo anteposto; designa a ideia qualificada"]
+    ], "leg": "Critério de flexão: o adjetivo concorda com o nome; o advérbio é invariável. A comutação por *assim* ou por advérbio em *-mente* ajuda a decidir entre advérbio e predicativo.", "regras": ["A.a01.18", "A.a01.19"] },
+    { "t": "pegadinha", "x": "O adjetivo adverbializado tende a ficar invariável (*falaram claro*), mas Cunha & Cintra (p. 279), Bechara e Cegalla registram tolerância de flexão em uso atestado. A aula não condena a flexão; em exercício, a flexão só se cobra com enunciado que a delimite. Palavras como *meio*, *alerta*, *caro* e *barato* ficam para unidade posterior.", "regras": ["A.a01.18"] }
+   ]
+  },
+  {
+   "id": "s7",
+   "titulo": "Aplicação: classificar palavras num editorial",
+   "blocos": [
+    { "t": "resolvido", "titulo": "Oito palavras, um parágrafo", "enunciado": "Parágrafo (original): *O governo informou que o tratado que a comissão revisou será assinado se o Congresso concluir a votação. Como o prazo é curto, a equipe trabalhou sem folga. Mal a minuta foi divulgada, só os negociadores experientes a leram, mesmo no fim de semana. Falaram claro: o não de uma delegação basta para travar o texto.* Classifique: o segundo *que*, *se*, *como*, *mal*, *só*, *mesmo*, *claro* e *o não*.", "passos": [
+     "Aplique o roteiro (Aula 1, seção 2): o que liga ou modifica; que função tem; que substituição cabe; varia ou não.",
+     "Palavras que ligam orações (*que* relativo, *se*, *como*, *mal*): decida pela função e pela paráfrase. O segundo *que* é objeto direto de *revisou* e admite *o qual*; *se* admite *caso*; *como* admite *já que*; *mal* admite *assim que*.",
+     "Palavras invariáveis que não ligam nem têm função (*só*, *mesmo*): são denotativas. *Só* limita (só os negociadores); *mesmo* inclui (equivale a *até* no fim de semana). Em *claro*, a paráfrase *claramente* o define como advérbio.",
+     "*O não*: o artigo anteposto e a posição de núcleo do sujeito de *basta* o tornam substantivo."
+    ], "resposta": "Quadro a seguir.", "regras": ["A.a01.01", "A.a01.03", "A.a01.08", "A.a01.09", "A.a01.11", "A.a01.13", "A.a01.14", "A.a01.16", "A.a01.18"] },
+    { "t": "tabela", "cab": ["Palavra", "Classificação", "Como se prova"], "linhas": [
+     ["*que* (2.º)", "Pronome relativo (objeto direto de *revisou*)", "Cabe *o qual*; retoma *o tratado*"],
+     ["*se*", "Conjunção condicional", "Paráfrase *caso*; verbo no futuro do subjuntivo"],
+     ["*Como*", "Conjunção causal", "Paráfrase *já que*; anteposto à principal"],
+     ["*Mal*", "Conjunção temporal", "Paráfrase *assim que*; liga duas orações"],
+     ["*só*", "Palavra denotativa (limitação)", "Invariável; não modifica verbo, adjetivo nem advérbio"],
+     ["*mesmo*", "Palavra denotativa (inclusão)", "Equivale a *até*; invariável"],
+     ["*claro*", "Advérbio de modo", "Invariável; paráfrase *claramente*"],
+     ["*o não*", "Substantivo (derivação imprópria)", "Artigo anteposto; núcleo do sujeito de *basta*"]
+    ], "regras": ["A.a01.01", "A.a01.03", "A.a01.08", "A.a01.09", "A.a01.11", "A.a01.13", "A.a01.14", "A.a01.16", "A.a01.18"] },
+    { "t": "fonte", "x": "Obras relidas, com localização. Cunha & Cintra, Nova gramática do português contemporâneo, 7.ª ed.: p. 117-119, 225, 231, 259-260, 276-279, 356, 358-361, 367-368, 522, 555-559, 563-567, 600-604. Cegalla, Novíssima gramática da língua portuguesa: p. 262-263, 294, 349, 354, 383-384, 396-401, 444-445. Bechara, Moderna gramática portuguesa: a29›#151; a29b›#177-#178; a30›#269, #272-#273; a30a›#303-#305; a30b›#350, #388; a30c›#410, #414-#415, #419-#423, #435; a30d›#436, #469, #485; a31›#553. Interpretação da Chancelaria: o roteiro de quatro passos, o quadro das polifuncionais da seção 5 e a generalização do critério funcional a todas as classes; nenhuma obra lida os apresenta assim." }
+   ]
+  }
+ ]
+}

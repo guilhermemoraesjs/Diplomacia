@@ -1,0 +1,570 @@
+{
+  "id": "a04",
+  "tipo": "aula",
+  "titulo": "Período composto: coordenação e subordinação",
+  "objetivos": [
+    "Ler a hierarquia de um período composto, ligando cada subordinada ao termo que ela substitui.",
+    "Classificar as coordenadas pelas cinco classes da tradição e reconhecer o rótulo de Bechara.",
+    "Distinguir as funções das orações substantivas e a completiva nominal pelo teste da substituição.",
+    "Usar os relativos com a preposição exigida e explicar o efeito da vírgula entre restritiva e explicativa."
+  ],
+  "secoes": [
+    {
+      "id": "s1",
+      "titulo": "Diagnóstico",
+      "blocos": [
+        {
+          "t": "p",
+          "x": "Responda de cabeça antes de abrir cada resposta. Os quatro itens testam os critérios que a aula desenvolve; anote o que errar e releia a seção indicada."
+        },
+        {
+          "t": "pense",
+          "q": "Quantas orações há em *A comissão aprovou o texto, mas a plenária rejeitou o anexo*? Alguma é termo da outra?",
+          "a": "Duas, cada uma com seu verbo (*aprovou*, *rejeitou*). Nenhuma exerce função sintática na outra: são coordenadas, e a segunda é adversativa (*mas*). Período composto por coordenação (Aula 4, seção 2).",
+          "regras": [
+            "A.a04.01",
+            "A.a04.02"
+          ]
+        },
+        {
+          "t": "pense",
+          "q": "Em *O relator informou que o prazo expirou*, a oração *que o prazo expirou* pode ser trocada por um substantivo? Que função ela tem?",
+          "a": "Pode: *informou o fim do prazo* (ou *informou isso*). É objeto direto de *informou*: substantiva objetiva direta. O *que* é integrante: apenas liga, sem função (Aula 4, seção 4).",
+          "regras": [
+            "A.a04.09",
+            "A.a04.12"
+          ]
+        },
+        {
+          "t": "pense",
+          "q": "O que muda entre *Os delegados que chegaram atrasados perderam a abertura* e *Os delegados, que chegaram atrasados, perderam a abertura*?",
+          "a": "Sem vírgulas (restritiva), só alguns delegados chegaram atrasados e perderam a abertura. Com vírgulas (explicativa), todos os delegados chegaram atrasados: a oração apenas acrescenta uma informação (Aula 4, seção 5).",
+          "regras": [
+            "A.a04.13"
+          ]
+        },
+        {
+          "t": "pense",
+          "q": "Reformule para a norma formal: *a convenção que o Brasil aderiu*.",
+          "a": "*A convenção a que o Brasil aderiu* (ou *à qual*): *aderir* exige a preposição *a*, e ela vem antes do relativo (Aula 4, seção 5).",
+          "regras": [
+            "A.a04.15"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "titulo": "Coordenação e justaposição",
+      "blocos": [
+        {
+          "t": "p",
+          "x": "Antes de classificar uma oração, decida se ela é independente ou dependente. A pergunta é sintática: a oração exerce função de termo em outra? Se não exerce, a relação é de coordenação; se exerce, de subordinação. É o primeiro corte de qualquer análise de período.",
+          "regras": [
+            "A.a04.02"
+          ]
+        },
+        {
+          "t": "def",
+          "termo": "Coordenação",
+          "x": "Relação entre orações sintaticamente independentes entre si: nenhuma é termo da outra. É **sindética** quando há conjunção (e a classe da conjunção dá o nome à oração) e **assindética** (ou justaposta) quando só a pausa separa as orações, marcada por vírgula, ponto e vírgula ou dois-pontos.",
+          "regras": [
+            "A.a04.02"
+          ]
+        },
+        {
+          "t": "tabela",
+          "cab": [
+            "Relação",
+            "Exemplo",
+            "Como se reconhece"
+          ],
+          "linhas": [
+            [
+              "Coordenação sindética",
+              "A delegação pediu prazo e a plenária o concedeu.",
+              "Duas orações autônomas ligadas por *e*; nenhuma substitui um termo da outra."
+            ],
+            [
+              "Coordenação assindética",
+              "A delegação chegou, a plenária se instalou, o debate começou.",
+              "Sem conjunção; só a pausa liga as orações."
+            ],
+            [
+              "Subordinação (contraste)",
+              "A delegação pediu que a plenária concedesse prazo.",
+              "*Que a plenária concedesse prazo* equivale a *prazo*: é objeto direto de *pediu*. Dependente."
+            ]
+          ],
+          "regras": [
+            "A.a04.02",
+            "A.a04.09"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "A independência é **sintática**, não de sentido. Em *Os delegados chegaram; podemos, pois, começar*, a segunda oração só se entende por causa da primeira, e continua coordenada: nenhuma delas é termo da outra (Cegalla, p. 370-373, observa essa interdependência de sentido). Como orientação de estudo (interpretação da Chancelaria a partir dessa definição), pergunte sempre: dá para trocar a oração por um substantivo, adjetivo ou advérbio da outra? Se der, é subordinada.",
+          "regras": [
+            "A.a04.02",
+            "A.a04.09"
+          ]
+        },
+        {
+          "t": "divergencia",
+          "x": "**Período composto.** Cunha e Cintra e Cegalla chamam de composto o período com mais de uma oração, por coordenação, por subordinação ou por ambas (Cegalla também diz *misto*). Bechara reserva *composto* à coordenação e chama de *oração complexa* a que contém subordinada; Garcia registra que alguns professores fazem distinção semelhante. O fato analisado é o mesmo; muda o rótulo. Responda pelo sistema que o enunciado declara; sem declaração, use a tradição e reconheça *complexo*.",
+          "regras": [
+            "A.a04.01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "titulo": "As coordenativas",
+      "blocos": [
+        {
+          "t": "p",
+          "x": "As cinco classes da tradição diferem pelo **valor** que a conjunção dá à relação entre orações independentes. A tabela reúne os conectivos típicos, o valor e um período original de cada uma.",
+          "regras": [
+            "A.a04.03"
+          ]
+        },
+        {
+          "t": "tabela",
+          "cab": [
+            "Classe",
+            "Conectivos típicos",
+            "Valor",
+            "Exemplo"
+          ],
+          "linhas": [
+            [
+              "Aditiva",
+              "*e*, *nem*, *não só... mas também*",
+              "soma ou enfatiza",
+              "Não só reduziu tarifas, mas também ampliou cotas."
+            ],
+            [
+              "Adversativa",
+              "*mas*, *porém*, *contudo*, *todavia*",
+              "oposição, restrição, retificação",
+              "A comissão aprovou o texto, mas a plenária rejeitou o anexo."
+            ],
+            [
+              "Alternativa",
+              "*ou*, *ora... ora*, *quer... quer*",
+              "alternância ou exclusão",
+              "Ou o prazo é prorrogado ou as negociações fracassam."
+            ],
+            [
+              "Conclusiva",
+              "*logo*, *portanto*, *pois* (posposto)",
+              "conclusão do que se disse",
+              "Os delegados chegaram; podemos, pois, começar."
+            ],
+            [
+              "Explicativa",
+              "*que*, *porque*, *pois* (anteposto), *porquanto*",
+              "justifica a declaração anterior",
+              "Não insista, que o prazo já expirou."
+            ]
+          ],
+          "regras": [
+            "A.a04.03",
+            "A.a04.04"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**Posição.** Só *mas* ocupa obrigatoriamente o início da oração; *porém, contudo, todavia, portanto* podem vir deslocados (*A plenária, porém, rejeitou o anexo*). **Valores além do básico.** *E* e *mas* assumem outros valores, e quem os fixa é o texto, não a conjunção: *O governo anunciou a abertura e manteve as barreiras* (o *e* soa adversativo); *Não foi uma recusa, mas um pedido de tempo* (retificação). Cunha descreve esses valores; Bechara observa que o valor adversativo do *e* é do texto, e não da gramática.",
+          "regras": [
+            "A.a04.04",
+            "A.a04.08"
+          ]
+        },
+        {
+          "t": "resolvido",
+          "titulo": "Classifique cada coordenada em destaque",
+          "enunciado": "1) Os negociadores cederam em tarifas, porém não abriram mão das salvaguardas. 2) A cúpula terminou; o comunicado, portanto, será divulgado hoje. 3) Não insista, pois o prazo já expirou. 4) Ora o texto avançava, ora o impasse voltava.",
+          "passos": [
+            "**(1) *porém não abriram mão...*:** a segunda oração opõe-se à primeira (cedeu... mas não cedeu em tudo) e o conectivo é da lista das adversativas. Adversativa.",
+            "**(2) *o comunicado, portanto, será divulgado*:** o fato posterior decorre do anterior; *portanto* aparece deslocado, o que a tradição admite. Conclusiva.",
+            "**(3) *pois o prazo já expirou*:** *pois* vem **anteposto** e justifica a ordem dada, não um fato anterior. Explicativa (ver a atenção seguinte).",
+            "**(4) *ora o impasse voltava*:** alternância no tempo. Pela tradição, alternativa (par *ora... ora*); em Bechara é justaposição, não conector (ver a divergência)."
+          ],
+          "resposta": "(1) adversativa; (2) conclusiva; (3) explicativa; (4) alternativa, segundo a tradição.",
+          "regras": [
+            "A.a04.03",
+            "A.a04.04",
+            "A.a04.06"
+          ]
+        },
+        {
+          "t": "pegadinha",
+          "x": "***Pois* muda de classe pela posição.** *Podemos, pois, começar* (posposto a um termo: conclusivo, paráfrase *portanto*) × *Cale-se, pois o prazo expirou* (anteposto: explicativo, paráfrase *porque*). É o critério de Cunha e Cintra (p. 595-596 e 612); a vírgula sozinha não decide.",
+          "regras": [
+            "A.a04.04"
+          ]
+        },
+        {
+          "t": "atencao",
+          "x": "**Explicativa × causal (critério prático de Cegalla, p. 375).** A explicativa justifica a *declaração* anterior, vem com pausa e muitas vezes depois de imperativo (*Não insista, que o prazo expirou*); a causal subordinada dá a *causa do fato* (*O pedido foi arquivado porque o prazo expirou*). É um critério auxiliar, não regra única; Garcia trata o *pois* explicativo-causal como caso-limite e, como leitura de estilo, fala em \"coordenação gramatical, subordinação psicológica\" para explicativas e conclusivas: a forma é de coordenação, mas o pensamento as torna dependentes. As obras lidas não classificam *ou seja*: não o trate como conectivo de classe fixa.",
+          "regras": [
+            "A.a04.05",
+            "A.a04.07"
+          ]
+        },
+        {
+          "t": "divergencia",
+          "x": "**Cinco classes × três conectores; distributivas.** A tradição (Cunha, Cegalla; Garcia com ressalvas) reconhece cinco classes e põe as distributivas (*ora... ora, quer... quer*) entre as alternativas. Bechara reconhece três conectores coordenativos (aditivo, alternativo, adversativo): para ele, *pois, logo, portanto, contudo, todavia* são advérbios de relação textual, e *ora... ora* é justaposição. Muda o rótulo, não a leitura do período. Sem declaração do sistema, use as cinco classes e reconheça o outro rótulo.",
+          "regras": [
+            "A.a04.03",
+            "A.a04.06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "titulo": "Subordinação e orações substantivas",
+      "blocos": [
+        {
+          "t": "p",
+          "x": "A subordinada exerce **função de termo** em outra oração, e a função se prova por substituição: a oração troca-se por um substantivo (substantiva), um adjetivo (adjetiva) ou um advérbio (adverbial). Esta seção trata das substantivas; as adverbiais são o tema da Aula 5.",
+          "regras": [
+            "A.a04.09"
+          ]
+        },
+        {
+          "t": "tabela",
+          "cab": [
+            "Tipo",
+            "Exemplo",
+            "Como se prova"
+          ],
+          "linhas": [
+            [
+              "Subjetiva",
+              "É necessário que o texto seja revisto.",
+              "*Isso é necessário*: a oração é o sujeito de *é*."
+            ],
+            [
+              "Objetiva direta",
+              "O relator informou que o texto seria revisto.",
+              "*Informou isso*: complemento sem preposição."
+            ],
+            [
+              "Objetiva indireta",
+              "A delegação precisa de que o texto seja aprovado.",
+              "*Precisa disso*: a preposição é exigida pelo verbo."
+            ],
+            [
+              "Predicativa",
+              "A esperança é que haja consenso.",
+              "Depois de verbo de ligação: *A esperança é essa*."
+            ],
+            [
+              "Apositiva",
+              "Restou uma exigência: que o texto fosse publicado.",
+              "Explica um substantivo (*uma exigência*), após dois-pontos ou vírgula."
+            ],
+            [
+              "Completiva nominal",
+              "Havia a esperança de que houvesse acordo.",
+              "Completa um nome abstrato (*esperança*) por preposição: *esperança disso*."
+            ]
+          ],
+          "regras": [
+            "A.a04.10",
+            "A.a04.11"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Compare *A esperança é que haja consenso* (predicativa, depois de *é*) com *Havia a esperança de que houvesse acordo* (completiva nominal, preposição *de* ligada ao nome). Para distinguir a completiva nominal da objetiva indireta, pergunte se a preposição é exigida por um verbo ou por um nome; a mesma lógica separa o complemento nominal do objeto indireto (Aula 3, seção 3). O conectivo é a integrante *que* ou *se* (*perguntou se o prazo expirou*) ou um pronome ou advérbio interrogativo nas interrogativas indiretas (*perguntou quando o prazo expirava*). Com verbos de ordem, desejo e súplica o *que* pode ser omitido; reintegrá-lo ajuda a reconhecer a oração.",
+          "regras": [
+            "A.a04.11",
+            "A.a04.12"
+          ]
+        },
+        {
+          "t": "resolvido",
+          "titulo": "Classifique as substantivas",
+          "enunciado": "A delegação não sabia se o texto seria votado, mas confiava em que a plenária o aprovasse; o receio era que faltasse quórum.",
+          "passos": [
+            "Seis verbos, seis orações: [O1 A delegação não sabia [O2 se o texto seria votado ]], [O3 mas confiava [O4 em que a plenária o aprovasse ]]; [O5 o receio era [O6 que faltasse quórum ]]. (As principais são O1 *sabia*, O3 *confiava* e O5 *era*; O2, O4 e O6 são as encaixadas.)",
+            "**O2 → O1:** *não sabia isso*, sem preposição; o conectivo *se* é integrante (interrogação indireta). Substantiva objetiva direta.",
+            "**O4 → O3:** *confiava nisso*; *confiar* exige *em*, que precede o *que*. Substantiva objetiva indireta.",
+            "**O6 → O5:** vem depois de *era* (verbo de ligação): *o receio era esse*. Substantiva predicativa. **O3 e O5** são coordenadas a O1 (adversativa e assindética)."
+          ],
+          "resposta": "O2 objetiva direta; O4 objetiva indireta; O6 predicativa.",
+          "regras": [
+            "A.a04.09",
+            "A.a04.10",
+            "A.a04.12"
+          ]
+        },
+        {
+          "t": "divergencia",
+          "x": "**Completiva nominal e agente da passiva.** Cunha e Cegalla incluem a completiva nominal (*esperança de que houvesse acordo*) e a oração em função de agente da passiva entre as substantivas. Bechara classifica a completiva nominal como adjetiva e o agente oracional como adverbial; seu quadro das substantivas tem quatro tipos sem preposição e, com preposição, *completiva relativa* e *objetiva indireta* (equivalente aproximado na nomenclatura tradicional: objetiva indireta, por dedução). O teste de substituição é o mesmo; responda pela tradição, salvo declaração em contrário.",
+          "regras": [
+            "A.a04.10",
+            "A.a04.11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "titulo": "Orações adjetivas e relativos",
+      "blocos": [
+        {
+          "t": "p",
+          "x": "A oração **adjetiva** funciona como adjunto adnominal do antecedente e é introduzida por pronome relativo. Dois eixos organizam a seção: o efeito de sentido (restritiva × explicativa) e a escolha do relativo com a preposição correta.",
+          "regras": [
+            "A.a04.13"
+          ]
+        },
+        {
+          "t": "tabela",
+          "cab": [
+            "Período",
+            "Leitura",
+            "Prova"
+          ],
+          "linhas": [
+            [
+              "Os delegados que chegaram atrasados perderam a abertura.",
+              "**Restritiva:** só alguns delegados, os que chegaram atrasados.",
+              "Sem pausa; retirar a oração muda a referência (*todos* perderiam a abertura)."
+            ],
+            [
+              "Os delegados, que chegaram atrasados, perderam a abertura.",
+              "**Explicativa:** todos os delegados chegaram atrasados.",
+              "Entre vírgulas; retirar a oração não altera de quem se fala."
+            ]
+          ],
+          "regras": [
+            "A.a04.13"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "A pontuação, portanto, **altera o sentido**; o uso da vírgula nesse caso será retomado na unidade de Pontuação. Como leitura de estilo (Garcia), a explicativa passa a informação para segundo plano, e a restritiva a torna indispensável: escolher entre elas é decidir o que o leitor deve reter.",
+          "regras": [
+            "A.a04.13"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**O relativo e o antecedente.** A função do relativo independe da função do antecedente: em *O tratado que a comissão revisou será assinado*, *o tratado* é sujeito de *será assinado*, mas o relativo *que* é objeto direto de *revisou* (Aula 1, seção 3).",
+          "regras": [
+            "A.a04.14"
+          ]
+        },
+        {
+          "t": "tabela",
+          "cab": [
+            "Relativo",
+            "Valor",
+            "Exemplo",
+            "Função do relativo"
+          ],
+          "linhas": [
+            [
+              "*que*",
+              "qualquer antecedente",
+              "o tratado que a comissão revisou",
+              "objeto direto de *revisou*"
+            ],
+            [
+              "*quem*",
+              "pessoa; em geral depois de preposição",
+              "o embaixador a quem a nota foi dirigida",
+              "objeto indireto de *foi dirigida*"
+            ],
+            [
+              "*o qual*",
+              "clareza; depois de preposição",
+              "a assessora do ministro, a qual redigiu a nota",
+              "sujeito de *redigiu*; o feminino fixa o antecedente"
+            ],
+            [
+              "*cujo*",
+              "posse ou relação",
+              "o diplomata cujo parecer foi aceito",
+              "adjunto adnominal de *parecer*"
+            ],
+            [
+              "*onde*",
+              "lugar",
+              "o país onde se reunirá a cúpula",
+              "adjunto adverbial de lugar"
+            ],
+            [
+              "*quanto*",
+              "depois de *tudo, todos*",
+              "Tudo quanto o comitê propôs foi aceito",
+              "objeto direto de *propôs*"
+            ]
+          ],
+          "regras": [
+            "A.a04.14"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**Preposição + relativo.** A preposição antes do relativo é a que o verbo (ou o nome) da adjetiva exige: *a convenção a que o Brasil aderiu*, *o texto de que o relator falou*. Com *a, com, de, em, por* prefere-se *que*; com preposições maiores ou locuções, *o qual*: *a questão sobre a qual divergimos*, *as negociações durante as quais o impasse se agravou*. *Quem* só aparece com preposição.",
+          "regras": [
+            "A.a04.14",
+            "A.a04.15"
+          ]
+        },
+        {
+          "t": "erros",
+          "itens": [
+            {
+              "e": "o diplomata cujo o parecer foi aceito",
+              "c": "o diplomata cujo parecer foi aceito",
+              "r": "*Cujo* já faz o papel de determinante do substantivo seguinte: dispensa o artigo (Cunha, Cegalla e Bechara)."
+            },
+            {
+              "e": "a comissão cujo relatórios foram aprovados",
+              "c": "a comissão cujos relatórios foram aprovados",
+              "r": "*Cujo* é sempre adjunto adnominal e concorda com o termo que vem depois dele, e não com o antecedente."
+            }
+          ],
+          "regras": [
+            "A.a04.16"
+          ]
+        },
+        {
+          "t": "resolvido",
+          "titulo": "Dê a função de cada relativo",
+          "enunciado": "(1) o tratado que a comissão revisou; (2) a convenção a que o Brasil aderiu; (3) o diplomata cujo parecer foi aceito.",
+          "passos": [
+            "**(1)** *A comissão revisou o tratado*: o relativo repõe o objeto direto de *revisou*.",
+            "**(2)** *O Brasil aderiu à convenção*: *aderir* pede *a*; o relativo é objeto indireto e leva a preposição.",
+            "**(3)** *O parecer do diplomata foi aceito*: *cujo* substitui *do diplomata* e é adjunto adnominal de *parecer*."
+          ],
+          "resposta": "(1) objeto direto; (2) objeto indireto (com *a*); (3) adjunto adnominal.",
+          "regras": [
+            "A.a04.14",
+            "A.a04.15",
+            "A.a04.16"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**Relativas sem antecedente.** Em *Quem assinar o termo ficará vinculado*, *quem* não retoma nenhum termo anterior. Há duas análises: (i) *quem assinar o termo* é uma oração **substantiva** (subjetiva de *ficará vinculado*); (ii) a frase se desdobra em *Aquele que assinar o termo ficará vinculado*, com adjetiva restritiva ligada a *aquele*. Em ambas, o relativo é sujeito de *assinar*; muda a classificação da oração inteira. O mesmo vale para *o que*, *quanto* e *onde* (*Faremos o que a assembleia decidir*).",
+          "regras": [
+            "A.a04.17"
+          ]
+        },
+        {
+          "t": "divergencia",
+          "x": "**Relativa sem antecedente.** Cunha chama esses relativos de *indefinidos* e registra que muitos gramáticos desdobram a oração em *aquele que* + adjetiva; Bechara trata-as como substantivadas e diz serem possíveis as duas maneiras; Cegalla desaconselha desdobrar *quem* em *aquele que*. Duas análises admitidas: ao comparar, apresente ambas e diga que a função do relativo é a mesma. Responda por uma só apenas quando o enunciado declarar qual.",
+          "regras": [
+            "A.a04.17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "titulo": "Hierarquia do período",
+      "blocos": [
+        {
+          "t": "p",
+          "x": "Ler a hierarquia é dizer, para cada oração, **de qual ela depende e como**. No período *A comissão informou que o texto que revisou será publicado*, a leitura é esta (a oração encaixada vai dentro dos colchetes): [O1 A comissão informou [O2 que o texto [O3 que revisou ] será publicado ]].",
+          "regras": [
+            "A.a04.18",
+            "A.a04.21"
+          ]
+        },
+        {
+          "t": "lista",
+          "ord": true,
+          "itens": [
+            "**O1:** oração principal (não exerce função em outra e tem dependentes).",
+            "**O2 → O1:** substantiva objetiva direta de *informou* (*informou isso*).",
+            "**O3 → O2:** adjetiva restritiva de *o texto*; o relativo *que* é objeto direto de *revisou*."
+          ],
+          "regras": [
+            "A.a04.09",
+            "A.a04.18"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Duas situações pedem cuidado. **Subordinadas coordenadas entre si:** em *A delegação confirmou que o texto foi revisto e que a data foi fixada*, as duas substantivas têm a mesma função (objeto direto de *confirmou*) e a segunda se coordena à primeira com a conjunção *e* (Cegalla as chama de subordinadas coordenadas; Bechara, de *equipolentes*). **Intercaladas:** em *O texto, informou o relator, será revisto*, a oração *informou o relator* é uma interferente: funciona como justaposta, à margem da frase (citação, ressalva, opinião), e não é subordinada.",
+          "regras": [
+            "A.a04.19",
+            "A.a04.20"
+          ]
+        },
+        {
+          "t": "divergencia",
+          "x": "**Oração principal.** Cunha e Cegalla definem a principal como a que não exerce função em outra e tem dependente; Cunha recusa a oração subordinada e principal ao mesmo tempo, e Cegalla admite que a coordenada também seja principal (pode haver mais de uma no período). Bechara aceita principais de várias categorias. As relações de dependência são as mesmas; muda quantas se contam como principais. Responda pela posição que o enunciado declarar; sem declaração, use uma só principal por período e reconheça as outras.",
+          "regras": [
+            "A.a04.18"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "titulo": "Aplicação: períodos longos",
+      "blocos": [
+        {
+          "t": "p",
+          "x": "A aplicação reúne tudo: contar orações, ligar cada subordinada ao termo que ela substitui e classificá-la. Analise o período e confira.",
+          "regras": [
+            "A.a04.21"
+          ]
+        },
+        {
+          "t": "resolvido",
+          "titulo": "Analise um período longo (jornalístico)",
+          "enunciado": "Embora o prazo tenha sido prorrogado, a delegação, que representa o bloco, avisou que não assinará o texto e pediu novas consultas. Colchetado: [O1 Embora o prazo tenha sido prorrogado], [O2 a delegação, [O3 que representa o bloco], avisou [O4 que não assinará o texto] [O5 e pediu novas consultas]].",
+          "passos": [
+            "Contam-se cinco verbos (*tenha sido prorrogado*, uma locução, vale uma oração): *tenha sido prorrogado*, *representa*, *avisou*, *assinará*, *pediu*. Cinco orações.",
+            "**O2** (*a delegação avisou*) não depende de ninguém e tem dependentes: principal. **O1 → O2:** *embora* é conjunção adverbial concessiva (Aula 5); equivale a um adjunto adverbial de concessão.",
+            "**O3 → *a delegação*:** adjetiva explicativa (entre vírgulas; retirá-la não muda a referência). **O4 → O2:** *avisou isso*; substantiva objetiva direta.",
+            "**O5:** *e pediu novas consultas* tem o mesmo sujeito (*a delegação*) e é coordenada aditiva a O2. Pela posição de Cegalla (ver a divergência da seção 6), O5 é também principal; pela de Cunha, só O2."
+          ],
+          "resposta": "O1 adverbial concessiva (→ O2); O2 principal; O3 adjetiva explicativa; O4 substantiva objetiva direta; O5 coordenada aditiva a O2.",
+          "regras": [
+            "A.a04.13",
+            "A.a04.18",
+            "A.a04.21"
+          ]
+        },
+        {
+          "t": "pense",
+          "q": "Analise: *Os ministros reconheceram que a proposta, cuja redação fora revista, atendia às exigências, mas ressalvaram que o consenso dependia de quem ainda não se manifestara.*",
+          "a": "Seis orações. O1 *Os ministros reconheceram* (principal); O2 *que a proposta atendia às exigências* (objetiva direta → O1); O3 *cuja redação fora revista* (adjetiva explicativa → *a proposta*; *cujo* é adjunto adnominal de *redação*); O4 *mas ressalvaram* (coordenada adversativa a O1); O5 *que o consenso dependia de...* (objetiva direta → O4); O6 *quem ainda não se manifestara* (relativa sem antecedente, preposicionada por *dependia de*: substantiva objetiva indireta, ou adjetiva se desdobrada em *daqueles que*; duas análises admitidas).",
+          "regras": [
+            "A.a04.17",
+            "A.a04.18"
+          ]
+        },
+        {
+          "t": "atencao",
+          "x": "**Síntese autoral da Chancelaria.** O roteiro de análise de período usado aqui é organização didática nossa: (1) contar os verbos (locução vale uma oração); (2) marcar os conectivos; (3) separar coordenadas e subordinadas; (4) ligar cada subordinada ao termo que ela substitui; (5) classificar pelo valor. Cegalla (p. 424-426) apresenta modelos de análise, mas não este roteiro.",
+          "regras": [
+            "A.a04.21"
+          ]
+        },
+        {
+          "t": "fonte",
+          "x": "O que as obras dizem, conforme relidas em 03/12/2026: Cunha & Cintra, p. 358-366, 593-599, 607-619; Cegalla, p. 370-375, 378-392, 421-422, 427, 567-568; Bechara, a29b›#178, #211; a30a›#298-302; a30c›#407-437; a30d›#438-440; Garcia (orientação de estilo, não norma): 1.4.1-1.4.5, pdf p. 28-32; 1.5.1-1.5.2, pdf p. 39 e 41-43; 1.6.3, pdf p. 49; 2.8, pdf p. 84-87. Interpretação da Chancelaria: os testes de substituição, o uso de *isso* como prova e o roteiro de análise (síntese autoral). Os exemplos são originais.",
+          "regras": [
+            "A.a04.01",
+            "A.a04.21"
+          ]
+        }
+      ]
+    }
+  ]
+}
