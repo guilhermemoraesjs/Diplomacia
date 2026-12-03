@@ -1,0 +1,226 @@
+{
+ "id": "lp-oracao-periodo",
+ "versao": 1,
+ "disciplina": "lp",
+ "titulo": "Oração e período",
+ "subtitulo": "Da função do termo à hierarquia das orações",
+ "resumo": "Parte A da morfossintaxe, para estudante nativo e de nível avançado: classes de palavras em função (que, se, como e outras polifuncionais), sujeito, predicado e predicação, complementos e acessórios, voz e valores do se, coordenação, subordinação substantiva e adjetiva, adverbiais, reduzidas e correlação de tempos e modos. Cada ponto parte do critério e do teste, depois do rótulo; as divergências entre as gramáticas lidas ficam em bloco próprio. Inclui exercícios de análise de períodos, um resumo de consulta e uma revisão ativa de raciocínio.",
+ "nivel": "Avançado: estudante nativo, foco em análise e justificativa",
+ "vinculo": {
+  "itemOficial": "lp.1.2",
+  "numero": "1.2",
+  "textoOficial": "Morfossintaxe.",
+  "recorte": "oração e período (parte A): classes em função, termos da oração, voz, período composto, adverbiais, reduzidas e correlação de tempos e modos",
+  "aviso": "O edital não enumera o conteúdo do item 1.2 (Morfossintaxe). A divisão do conteúdo em três unidades (A: oração e período; B: concordância, regência e crase; C: colocação, sentido e redação) e a inclusão futura da crase são interpretação da Chancelaria, e não do edital. Esta unidade cobre somente a parte A. A situação do item oficial no Programa continua sendo decisão sua e não é alterada automaticamente."
+ },
+ "aulas": [
+  {
+   "id": "a01",
+   "tipo": "aula",
+   "titulo": "Classes de palavras em função",
+   "tempoMin": 30,
+   "arquivo": "a01.json"
+  },
+  {
+   "id": "a02",
+   "tipo": "aula",
+   "titulo": "Sujeito, predicado e predicação",
+   "tempoMin": 35,
+   "arquivo": "a02.json"
+  },
+  {
+   "id": "a03",
+   "tipo": "aula",
+   "titulo": "Complementos, acessórios, voz e o “se”",
+   "tempoMin": 40,
+   "arquivo": "a03.json"
+  },
+  {
+   "id": "a04",
+   "tipo": "aula",
+   "titulo": "Período composto: coordenação e subordinação",
+   "tempoMin": 35,
+   "arquivo": "a04.json"
+  },
+  {
+   "id": "a05",
+   "tipo": "aula",
+   "titulo": "Adverbiais, reduzidas e correlação",
+   "tempoMin": 35,
+   "arquivo": "a05.json"
+  },
+  {
+   "id": "a06",
+   "tipo": "exercicios",
+   "titulo": "Exercícios: da aplicação ao nível CACD",
+   "tempoMin": 60,
+   "arquivo": "a06.json"
+  },
+  {
+   "id": "a07",
+   "tipo": "resumo",
+   "titulo": "Resumo de revisão: quadros de análise",
+   "tempoMin": 10,
+   "arquivo": "a07.json"
+  },
+  {
+   "id": "a08",
+   "tipo": "revisao",
+   "titulo": "Revisão ativa: decidir, justificar e recuperar",
+   "tempoMin": 20,
+   "arquivo": "a08.json"
+  }
+ ],
+ "fontes": {
+  "consultadas": [],
+  "indicadas": [
+   {
+    "titulo": "BECHARA, Evanildo. Moderna gramática portuguesa. Nova Fronteira / Lucerna, Rio de Janeiro, 2024. Edição: 40.ª (a ficha catalográfica do arquivo registra “41.ed.”: inconsistência declarada e não resolvida; nenhuma das duas foi escolhida como definitiva). ISBN 9786556404301 (talvez só do e-book; não confirmado).",
+    "nota": "TEXTO LIDO nesta produção (EPUB; exemplar fornecido pelo usuário; arquivo não versionado; sem URL). Lido: trechos sobre frase e oração, sujeito e predicado, transitividade e complementos, classes de palavras, coordenação, subordinação, adverbiais e relativos, citados nas aulas como arquivo›#id; sem paginação impressa. SHA-256 do arquivo local: 84ca36d57b373f0b7976d57b40af70948c97ce3ca2701ae77cad1d7b24c1941b. Partes não relidas e pontos a reler estão em verificacao-gramatical.json."
+   },
+   {
+    "titulo": "CUNHA, Celso; CINTRA, Lindley. Nova gramática do português contemporâneo. Lexikon, 7.ª edição. Ano: 2017 (©; uma das formas do arquivo indica edição de 2016). ISBN 978-85-8300-031-0 (recurso eletrônico). Cidade não registrada. O arquivo traz quatro formas de edição, não harmonizadas: “7a edição”, “2a impressão”, “7ª edição – 2016” e “7. ed., reimpr. 2017”.",
+    "nota": "TEXTO LIDO nesta produção (PDF; 795 páginas no arquivo, a ficha informa 800; exemplar fornecido pelo usuário; arquivo não versionado; sem URL). Lido: páginas sobre classes de palavras, frase, oração e período, sujeito, predicado, complementos, voz, coordenação, subordinação e adverbiais (páginas impressas citadas nas aulas). SHA-256 do arquivo local: 8046b3b925bcd3d1614d27ad016db5fea11a8749eaf3e8961baa3138428cb8f2. A p. 160 não consta das páginas relidas (pendência abaixo)."
+   },
+   {
+    "titulo": "CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. Companhia Editora Nacional (conforme a capa, que informa “com a nova ortografia”). Edição, ano, ISBN e cidade NÃO CONFIRMADOS: o PDF é escaneado e sem rosto nem ficha.",
+    "nota": "TEXTO LIDO nesta produção (PDF escaneado, lido visualmente página a página; exemplar fornecido pelo usuário; arquivo não versionado; sem URL). Lido: páginas sobre classes de palavras, frase e oração, termos da oração, coordenação, subordinação e adverbiais (páginas impressas citadas nas aulas). SHA-256 do arquivo local: 23620ebc024909449e9c85e7bdc85a2cb7623f0d882860a3ca44577f2c71e880. Exercícios e gabarito da obra não foram usados."
+   },
+   {
+    "titulo": "GARCIA, Othon M. Comunicação em prosa moderna. FGV (Fundação Getulio Vargas), 27.ª edição, 2010. ISBN 978-85-225-0831-0.",
+    "nota": "TEXTO LIDO nesta produção (PDF; 333 páginas no arquivo, 548 impressas; exemplar fornecido pelo usuário; arquivo não versionado; sem URL). Lido: seções citadas nas aulas (seção e pdf p.). Usado só como orientação de estilo (clareza, ambiguidade, reescrita), nunca como autoridade normativa gramatical. SHA-256 do arquivo local: 0cb2339c97993a6bba8bba34f032ad57cec371191e1e43e9bd7da087657cd770."
+   },
+   {
+    "titulo": "Nomenclatura Gramatical Brasileira (Portaria MEC nº 36/1959).",
+    "nota": "NÃO consultada. Só a existência, a data e a comissão foram verificadas em fontes secundárias públicas. Nenhuma aula atribui conteúdo à NGB: a unidade adota a nomenclatura usada por Cunha e Cintra e por Cegalla, que se declaram alinhados a ela."
+   },
+   {
+    "titulo": "ROCHA LIMA. Gramática normativa da língua portuguesa.",
+    "nota": "NÃO consultada. Aparece só como citado por Bechara; a origem atribuída a ele da distinção entre complemento nominal e adjunto adnominal e do complemento relativo não foi conferida."
+   },
+   {
+    "titulo": "Dicionários de regência (Luft, Fernandes, Borba) e manuais de redação oficiais (Presidência da República, Câmara dos Deputados, Itamaraty).",
+    "nota": "NÃO consultados. A regência é tema da unidade B; os manuais não foram necessários para a parte A."
+   },
+   {
+    "titulo": "Outras obras (Koch, Perini, Azeredo, Neves, Said Ali, N. M. de Almeida).",
+    "nota": "NÃO consultadas; nada nesta unidade lhes é atribuído."
+   }
+  ],
+  "lidas": [
+   {
+    "id": "bechara",
+    "autor": "Evanildo Bechara",
+    "titulo": "Moderna gramática portuguesa",
+    "edicao": "40.ª edição (a ficha catalográfica do arquivo registra '41.ed.': inconsistência declarada e não resolvida; nenhuma das duas foi escolhida como definitiva)",
+    "editora": "Nova Fronteira / Lucerna",
+    "ano": 2024,
+    "isbn": "9786556404301 (talvez só do e-book; não confirmado)",
+    "formato": "EPUB",
+    "sha256": "84ca36d57b373f0b7976d57b40af70948c97ce3ca2701ae77cad1d7b24c1941b",
+    "origem": "exemplar fornecido pelo usuário; arquivo não versionado"
+   },
+   {
+    "id": "cunha-cintra",
+    "autor": "Celso Cunha; Lindley Cintra",
+    "titulo": "Nova gramática do português contemporâneo",
+    "edicao": "7.ª edição. O arquivo traz quatro formas, não harmonizadas: '7a edição' (rosto), '2a impressão', '7ª edição – 2016' e '7. ed., reimpr. 2017'",
+    "editora": "Lexikon",
+    "ano": "2017 (©; uma das formas indica edição de 2016)",
+    "isbn": "978-85-8300-031-0 (recurso eletrônico)",
+    "formato": "PDF (795 páginas no arquivo; a ficha informa 800)",
+    "sha256": "8046b3b925bcd3d1614d27ad016db5fea11a8749eaf3e8961baa3138428cb8f2",
+    "origem": "exemplar fornecido pelo usuário; arquivo não versionado"
+   },
+   {
+    "id": "cegalla",
+    "autor": "Domingos Paschoal Cegalla",
+    "titulo": "Novíssima gramática da língua portuguesa",
+    "edicao": "NÃO CONFIRMADA (PDF escaneado sem rosto nem ficha; a capa informa 'com a nova ortografia')",
+    "editora": "Companhia Editora Nacional (conforme a capa)",
+    "ano": null,
+    "isbn": null,
+    "formato": "PDF escaneado (imagem; sem texto extraível; leitura visual página a página)",
+    "sha256": "23620ebc024909449e9c85e7bdc85a2cb7623f0d882860a3ca44577f2c71e880",
+    "origem": "exemplar fornecido pelo usuário; arquivo não versionado"
+   },
+   {
+    "id": "garcia",
+    "autor": "Othon M. Garcia",
+    "titulo": "Comunicação em prosa moderna",
+    "edicao": "27.ª edição",
+    "editora": "FGV (Fundação Getulio Vargas)",
+    "ano": 2010,
+    "isbn": "978-85-225-0831-0",
+    "formato": "PDF (333 páginas no arquivo; 548 impressas; sem paginação impressa)",
+    "sha256": "0cb2339c97993a6bba8bba34f032ad57cec371191e1e43e9bd7da087657cd770",
+    "origem": "exemplar fornecido pelo usuário; arquivo não versionado"
+   }
+  ],
+  "divergencias": [
+   "Frase e oração: Cunha e Cintra, Cegalla e Garcia usam frase em sentido amplo, com ou sem verbo; Bechara reserva frase ao enunciado sem relação predicativa e chama de oração o enunciado com ela (Aula 2).",
+   "Sujeito oculto: a tradição o admite quando a desinência ou o contexto identifica o referente; Bechara nega, a rigor, a elipse e vê o sujeito gramatical na desinência (Aula 2).",
+   "Predicado: a tradição tem três tipos (nominal, verbal, verbo-nominal) e a classe do verbo de ligação; Bechara recusa a tripartição e fala em predicado simples ou complexo, com ser e estar como verbos plenos (Aula 2).",
+   "Objeto indireto: a tradição o define pela preposição necessária; Bechara separa o complemento relativo (qualquer preposição exigida) do objeto indireto (só a ou para) (Aula 3).",
+   "Complemento nominal e adjunto adnominal em nome mais de mais nome: Cegalla aplica o critério alvo × agente, origem ou posse; Bechara chama complemento nominal os dois (Aula 3).",
+   "Se reflexivo, recíproco e sujeito do infinitivo: Cunha e Cegalla os tratam como pronomes com função e o se como sujeito do infinitivo; Bechara os vê como leituras contextuais e recusa o sujeito do infinitivo (Aula 3).",
+   "Período composto: a tradição o define por mais de uma oração; Bechara o reserva à coordenação e chama de oração complexa a que contém subordinada (Aula 4).",
+   "Coordenativas: cinco classes (tradição) × três conectores (Bechara), que trata pois, logo, portanto, contudo e todavia como advérbios de relação textual e ora... ora como justaposição (Aula 4).",
+   "Completiva nominal e agente oracional da passiva: substantivas para Cunha e Cegalla; para Bechara, a completiva nominal é adjetiva e o agente oracional é adverbial (Aula 4).",
+   "Relativas sem antecedente: duas análises admitidas (substantiva ou adjetiva de aquele que); Cegalla desaconselha desdobrar quem em aquele que (Aula 4).",
+   "Oração principal: Cunha e Cegalla divergem quanto a quantas se contam por período; Bechara aceita principais de várias categorias (Aula 4).",
+   "Adverbiais: nove tipos (Cunha) × onze, com modais e locativas (Bechara e Cegalla); dentro da própria obra de Bechara há uma lista de dez e outra de onze (Aula 5).",
+   "Palavras denotativas: Cunha e Cegalla usam esse rótulo; Bechara fala em denotadores; as listas e as categorias de cada palavra variam entre as obras (Aula 1).",
+   "Em todos os casos acima, a unidade ensina pela tradição, apresenta a posição de Bechara em bloco próprio, sem tratá-la como erro, e pede que o aluno responda pelo sistema que o enunciado declarar. Nada disso é escolha editorial erguida a consenso.",
+   "Edição das obras: Bechara é registrado como 40.ª edição, mas a ficha catalográfica do arquivo traz “41.ed.”; Cunha tem quatro formas de edição e 795 × 800 páginas; Cegalla não traz edição, ano nem ISBN; Garcia tem 333 páginas no arquivo e 548 impressas. Nenhuma forma foi escolhida como definitiva."
+  ],
+  "limitacoes": "Limitações desta unidade: (1) as quatro obras lidas não trazem quadro nem regra geral de correlação de tempos e modos; o quadro da Aula 5 é síntese autoral desta unidade, e só três pontos têm apoio nelas (modo conforme o sentido, correspondência nas condicionais e futuro do subjuntivo). (2) Não há motor automático de verificação gramatical (como o da unidade de Acentuação): a conferência da análise dos exemplos é feita pelas fontes lidas e por revisão independente, a registrar. (3) Amostras de provas da banca não foram usadas para afirmar incidência, e nenhuma aula afirma o que a banca cobra. (4) Os exemplos e as questões são autorais, nenhum é oficial do Cebraspe, e nenhuma frase das obras foi reproduzida. (5) O texto da NGB não foi consultado; as aulas não lhe atribuem conteúdo. (6) As aulas só atribuem às obras o que foi relido, com localização; as partes não relidas estão em verificacao-gramatical.json.",
+  "pendencias": [
+   "Reler Cunha e Cintra, p. 160-161, antes de qualquer item objetivo sobre predicativo do objeto; reler Bechara a30e›#505 (complemento relativo) e a30d›#436, item 4 (esquemas de tempos nas condicionais) antes de qualquer item objetivo que dependa deles.",
+   "Reler Cegalla p. 264 e 367 se o texto das aulas vier a afirmar a lista completa de palavras denotativas ou a continuação do vocativo.",
+   "Obter o texto da Nomenclatura Gramatical Brasileira (Portaria MEC nº 36/1959) para poder, se desejado, citar o que ela estabelece.",
+   "Conferir, nos exemplares físicos, a edição, o ano, o ISBN e a cidade de Cegalla, e a cidade de Cunha e Cintra e de Garcia; o usuário pode informá-los.",
+   "Conferir em provas anteriores do CACD a nomenclatura efetivamente adotada (objeto indireto × complemento relativo; complemento nominal × adjunto adnominal; conjunções); até lá, os itens objetivos só se apoiam em enunciado delimitador. Provas de 2019 a 2023, a 1.ª fase de 2026 e o gabarito definitivo de 2024 não foram localizados.",
+   "Consultar Rocha Lima (Gramática normativa da língua portuguesa), citado por Bechara, para a origem do critério de agente × paciente e do complemento relativo; e consultar dicionários de regência e manuais de redação, se a unidade B os exigir.",
+   "O ponto se o em colocação pronominal (Cunha, p. 322, diz que o se nunca se combina com o, a, os, as, sem condenar se o; Cegalla não trata; só Bechara rejeita) fica fora desta unidade: a confirmar na unidade C. Nenhum item da unidade A depende dele.",
+   "Registrar os SHA-256 completos das fontes públicas que vierem a ser citadas (o levantamento traz só prefixos de algumas).",
+   "A Aula 6 (Exercícios: análise de períodos) foi escrita em separado: conferir título, remissões e gabaritos contra as Aulas 1 a 5 antes da integração.",
+   "Revisão pedagógica final independente (cacd-revisao-pedagogica) da unidade inteira, por quem não a redigiu: ainda não realizada."
+  ],
+  "verificacao": "verificacao-gramatical.json"
+ },
+ "producao": {
+  "data": "2026-12-03",
+  "autor": "agente cacd-conteudo (redação); a registrar o nome da pessoa ou sessão responsável quando a coordenação definir",
+  "revisaoIndependente": "pendente: a registrar (revisor, data e resultado) quando houver",
+  "validacao": "Cada regra ensinada tem registro em verificacao-gramatical.json, com fonte, localização, status (confirmada, divergente, pendente ou síntese autoral) e confiança. Não há motor automático de verificação gramatical: a conferência dos exemplos é humana, por leitura das obras e revisão independente (ainda a registrar). Os testes unitários da unidade verificam a estrutura dos arquivos, não a correção gramatical."
+ },
+ "grupos": [
+  {
+   "titulo": "Termos da oração",
+   "desc": "Classes em função, sujeito, predicado e complementos",
+   "ids": [
+    "a01",
+    "a02",
+    "a03"
+   ]
+  },
+  {
+   "titulo": "O período",
+   "desc": "Coordenação, subordinação, adverbiais e reduzidas",
+   "ids": [
+    "a04",
+    "a05"
+   ]
+  },
+  {
+   "titulo": "Consolidação e prática",
+   "desc": "Exercícios, resumo e revisão ativa",
+   "ids": [
+    "a06",
+    "a07",
+    "a08"
+   ]
+  }
+ ]
+}

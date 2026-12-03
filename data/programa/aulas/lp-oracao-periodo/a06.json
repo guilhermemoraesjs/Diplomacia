@@ -1,0 +1,520 @@
+{
+ "id": "a06",
+ "tipo": "exercicios",
+ "titulo": "Exercícios: da aplicação ao nível CACD",
+ "objetivos": [
+  "Aplicar os testes de classe, de função sintática e de classificação das orações a frases e períodos novos.",
+  "Resolver casos-limite declarando o critério ou a nomenclatura adotada, e reconhecer o rótulo alternativo.",
+  "Praticar o julgamento de afirmações (certo ou errado) sobre um mesmo texto e a reescrita justificada."
+ ],
+ "origem": "Todas as questões desta unidade são **autorais**, escritas para este curso. Nenhuma é questão oficial de concurso e nenhuma foi retirada de prova anterior ou de obra consultada. Os blocos de certo ou errado são prática de julgamento de afirmações; o nome do nível não indica equivalência com o formato nem com a dificuldade de qualquer prova. Nos itens que dependem de escolha de nomenclatura (tradição ou Bechara) ou de norma, o enunciado declara o critério adotado; nos demais, há uma única análise defensável.",
+ "niveis": [
+  {
+   "id": "aplicacao",
+   "nome": "Aplicação",
+   "desc": "Aplicação direta dos testes e das regras a frases curtas."
+  },
+  {
+   "id": "analise",
+   "nome": "Análise",
+   "desc": "Análise de períodos e de textos curtos, com mais de um critério."
+  },
+  {
+   "id": "avancado",
+   "nome": "Avançado",
+   "desc": "Casos-limite, critérios declarados no enunciado e reescrita justificada."
+  },
+  {
+   "id": "cacd",
+   "nome": "Nível CACD",
+   "desc": "Textos contextualizados, itens de certo ou errado e reescrita com mais de um critério."
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "oa01",
+   "nivel": "aplicacao",
+   "tipo": "me",
+   "q": "Classifique o segundo *que* do período: *A secretaria confirmou que o prazo que o comitê fixou terminará na sexta-feira.*",
+   "alt": [
+    "Conjunção integrante, sem função, que abre o objeto direto de *confirmou*",
+    "Pronome relativo, com a função de objeto direto de *fixou*",
+    "Pronome relativo, com a função de sujeito de *terminará*",
+    "Conjunção comparativa, que introduz um termo de comparação"
+   ],
+   "gab": "B",
+   "exp": "O segundo *que* retoma *o prazo* e tem função na oração que introduz: *o comitê fixou o prazo*, logo é objeto direto de *fixou*, e cabe *o qual* (*o prazo o qual o comitê fixou*). A conjunção integrante descreve o primeiro *que* (*confirmou que…*), que não tem função e abre o objeto direto de *confirmou*; tomá-lo pelo segundo é confundir as duas ocorrências. Dizer que o relativo é sujeito de *terminará* confunde a função do relativo com a do antecedente: *o prazo* é o sujeito de *terminará*, mas o relativo exerce a função que tem na própria oração. Não há *mais*, *menos* nem outro quantificador antes do *que*, e por isso a leitura comparativa não se sustenta (Aula 1, seção 3; Aula 4, seção 5).",
+   "regras": [
+    "A.a01.03"
+   ]
+  },
+  {
+   "id": "oa02",
+   "nivel": "aplicacao",
+   "tipo": "me",
+   "q": "Classifique o sujeito de *comentaram* em: *No corredor do plenário, comentaram que o texto seria votado ainda hoje.*",
+   "alt": [
+    "Oculto, identificado pela desinência verbal como *eles*",
+    "Simples, expresso por *o texto*, núcleo que comanda a concordância do verbo",
+    "Indeterminado: verbo na 3.ª pessoa do plural, sem referente no texto",
+    "Inexistente: a oração é sem sujeito, por ter verbo impessoal"
+   ],
+   "gab": "C",
+   "exp": "Há um agente (quem comentou), mas nenhum termo da frase nem do contexto o identifica; com o verbo na 3.ª pessoa do plural e sem referente, o sujeito é indeterminado. Tratá-lo como oculto exigiria um referente recuperável (pela desinência ou por outra oração), que aqui não existe. *O texto* é sujeito de *seria votado*, na outra oração, e não de *comentaram*, que está no plural. Quanto ao verbo impessoal, *comentar* é transitivo e tem agente, apenas não declarado: a oração tem sujeito, só não identificado (Aula 2, seção 3).",
+   "regras": [
+    "A.a02.05",
+    "A.a02.07"
+   ]
+  },
+  {
+   "id": "oa03",
+   "nivel": "aplicacao",
+   "tipo": "me",
+   "q": "Assinale a alternativa que contém uma oração sem sujeito (não confundir com sujeito indeterminado).",
+   "alt": [
+    "*Faz três anos que a missão trabalha na região.*",
+    "*Existem dúvidas quanto ao calendário da cúpula.*",
+    "*Choveram críticas ao texto durante a plenária.*",
+    "*Avisaram os observadores da mudança de local.*"
+   ],
+   "gab": "A",
+   "exp": "Em *Faz três anos que a missão trabalha na região*, *fazer* indicando tempo decorrido é impessoal e fica na 3.ª pessoa do singular: a oração *Faz três anos* não tem sujeito (a outra, *a missão trabalha*, tem sujeito próprio). Em *Existem dúvidas…*, *existir* é pessoal: *dúvidas* é o sujeito e leva o verbo ao plural. Em *Choveram críticas…*, o verbo de fenômeno da natureza está em sentido figurado e passa a ter sujeito (*críticas*), por isso concorda. Em *Avisaram os observadores…*, há sujeito indeterminado (3.ª pessoa do plural sem referente): existe sujeito, apenas não identificado, e isso difere de não haver sujeito (Aula 2, seção 4; Aula 2, seção 3).",
+   "regras": [
+    "A.a02.08",
+    "A.a02.09",
+    "A.a02.12"
+   ]
+  },
+  {
+   "id": "oa04",
+   "nivel": "aplicacao",
+   "tipo": "me",
+   "q": "Em *A secretaria enviou a minuta aos delegados*, os complementos se substituem por pronomes átonos em *enviou-a* e *enviou-lhes*. Segundo a tradição adotada nesta unidade, qual alternativa classifica corretamente os termos e a predicação do verbo?",
+   "alt": [
+    "*A minuta* é objeto indireto e *aos delegados* é objeto direto; o verbo é transitivo direto e indireto",
+    "*A minuta* é objeto direto e *aos delegados* é adjunto adverbial; o verbo é transitivo direto",
+    "*A minuta* e *aos delegados* são objetos diretos; o verbo é transitivo direto",
+    "*A minuta* é objeto direto e *aos delegados*, objeto indireto; o verbo é transitivo direto e indireto"
+   ],
+   "gab": "D",
+   "exp": "O pronome *a* repõe *a minuta*, que viraria sujeito na passiva (*A minuta foi enviada aos delegados*): objeto direto. O pronome *lhes* repõe *aos delegados*, termo exigido pelo verbo e de preposição esvaziada: objeto indireto. Como o verbo pede os dois complementos, é transitivo direto e indireto. Inverter as funções contraria os testes: *aos delegados* não vira sujeito na passiva, e *a minuta* não admite *lhe*. Chamar *aos delegados* de adjunto adverbial ignora que ele aceita *lhes* e é exigido pelo verbo, ao passo que o adjunto é opcional e acumulável. Dois objetos diretos ignora a diferença entre *o/a* e *lhe(s)*, e classificar o verbo como transitivo direto deixa sem explicação o segundo complemento (Aula 2, seção 6; Aula 3, seção 2).",
+   "regras": [
+    "A.a02.19",
+    "A.a03.05"
+   ]
+  },
+  {
+   "id": "oa05",
+   "nivel": "aplicacao",
+   "tipo": "me",
+   "q": "Em *O relatório foi aprovado pela comissão técnica*, qual alternativa indica a função do termo *pela comissão técnica* e a frase ativa correspondente?",
+   "alt": [
+    "Agente da passiva; ativa: *A comissão técnica aprova o relatório.*",
+    "Agente da passiva; ativa: *A comissão técnica aprovou o relatório.*",
+    "Adjunto adverbial de meio; ativa: *A comissão técnica aprovou o relatório.*",
+    "Adjunto adnominal de *relatório*; ativa: *A comissão técnica aprovará o relatório.*"
+   ],
+   "gab": "B",
+   "exp": "*Pela comissão técnica* é o ser que pratica a ação, regido por *por*: agente da passiva, que na ativa passa a sujeito. A conversão mantém o tempo: *foi aprovado* (pretérito perfeito) volta como *aprovou*. A versão no presente (*aprova*) e a no futuro (*aprovará*) alteram o tempo verbal, e a regra de conversão exige o mesmo tempo. Chamar o termo de adjunto adverbial de meio erra a função, pois ele corresponde ao sujeito da ativa, e não a uma circunstância; adjunto adnominal de *relatório* também não serve, porque o termo se liga à forma verbal e diz quem pratica a ação (Aula 3, seção 4; Aula 3, seção 7).",
+   "regras": [
+    "A.a03.10",
+    "A.a03.25"
+   ]
+  },
+  {
+   "id": "oa06",
+   "nivel": "aplicacao",
+   "tipo": "me",
+   "q": "Na frase *Os funcionários que dominam russo integrarão a missão*, a oração *que dominam russo* é:",
+   "alt": [
+    "adjetiva restritiva: só parte dos funcionários integrará a missão",
+    "adjetiva explicativa: todos os funcionários dominam russo e integrarão a missão",
+    "substantiva subjetiva, que exerce a função de sujeito de *integrarão*",
+    "adverbial condicional, equivalente a *se dominarem russo*"
+   ],
+   "gab": "A",
+   "exp": "Sem vírgulas, a adjetiva delimita o antecedente: só os funcionários que dominam russo integrarão a missão, e retirar a oração mudaria a referência (todos integrariam). É restritiva. A explicativa pediria vírgulas e atribuiria a informação a todos os funcionários, o que a pontuação não indica. A leitura como substantiva subjetiva não procede: a oração é introduzida por relativo, retoma *os funcionários* e modifica esse termo, sem substituir o sujeito inteiro. A leitura condicional (*se dominarem russo*) também não se sustenta: a oração tem antecedente e valor de adjunto adnominal, e não de adjunto adverbial (Aula 4, seção 5).",
+   "regras": [
+    "A.a04.13"
+   ]
+  },
+  {
+   "id": "oa07",
+   "nivel": "analise",
+   "tipo": "me",
+   "q": "Classifique o *se* nos períodos I e II. I. *Examinaram-se as propostas do bloco.* II. *Reclama-se do atraso na entrega dos documentos.*",
+   "alt": [
+    "I: índice de indeterminação do sujeito; II: apassivador",
+    "I: apassivador; II: reflexivo",
+    "I: apassivador; II: índice de indeterminação do sujeito",
+    "I e II: índice de indeterminação do sujeito"
+   ],
+   "gab": "C",
+   "exp": "Em I, *examinar* é transitivo direto, *as propostas do bloco* é o sujeito paciente e o verbo concorda com ele (plural): *se* apassivador. Em II, *reclamar de* é transitivo indireto, *do atraso* é objeto indireto e não vira sujeito, e o verbo fica no singular: sujeito indeterminado, com *se* índice. Trocar os papéis ignora a transitividade. Ver índice também em I esquece que o verbo concorda com *as propostas*. Chamar o *se* de II de reflexivo não cabe: *reclama a si mesmo do atraso* muda o sentido, e o teste *a si mesmo* falha (Aula 3, seção 5).",
+   "regras": [
+    "A.a03.18",
+    "A.a03.19",
+    "A.a03.20"
+   ]
+  },
+  {
+   "id": "oa08",
+   "nivel": "analise",
+   "tipo": "me",
+   "q": "Classifique *como* e *se* em: *Como o relator pediu vista, a votação foi adiada, e a secretaria verifica se todos os delegados serão notificados.*",
+   "alt": [
+    "*Como*: conformativo; *se*: condicional",
+    "*Como*: causal; *se*: integrante",
+    "*Como*: causal; *se*: condicional",
+    "*Como*: comparativo; *se*: integrante"
+   ],
+   "gab": "B",
+   "exp": "*Como* anteposto, com a paráfrase *já que o relator pediu vista*, é conjunção causal. *Conforme o relator pediu vista* não preserva o sentido, o que afasta o valor conformativo, e não há termo de comparação (*tão… como*), o que afasta o comparativo. *Se* abre a oração que é objeto direto de *verifica* (*verifica isso*) e traduz uma interrogação indireta (*todos serão notificados?*): integrante. A paráfrase condicional com *caso* não preserva o sentido e o verbo está no futuro do indicativo, e não no subjuntivo que a condição pediria (Aula 1, seção 4).",
+   "regras": [
+    "A.a01.08",
+    "A.a01.09"
+   ]
+  },
+  {
+   "id": "oa09",
+   "nivel": "analise",
+   "tipo": "me",
+   "q": "Segundo a tradição adotada nesta unidade, qual alternativa analisa corretamente os dois relativos de: *O diplomata cujo parecer o comitê aceitou defende a convenção a que o Brasil aderiu.*",
+   "alt": [
+    "*Cujo*: sujeito de *aceitou*; *a que*: objeto direto de *aderiu*",
+    "*Cujo*: objeto direto de *aceitou*; *a que*: adjunto adverbial de *aderiu*",
+    "*Cujo*: adjunto adnominal de *parecer*; *a que*: objeto direto de *aderiu*",
+    "*Cujo*: adjunto adnominal de *parecer*; *a que*: objeto indireto de *aderiu*"
+   ],
+   "gab": "D",
+   "exp": "*O comitê aceitou o parecer do diplomata*: *cujo* substitui *do diplomata* e é adjunto adnominal de *parecer*. *O Brasil aderiu à convenção*: *aderir* exige *a*, e o relativo, com essa preposição, é objeto indireto (na tradição adotada; Bechara o chamaria complemento relativo). Tomar *cujo* por sujeito de *aceitou* ignora que o sujeito é *o comitê*, e tomá-lo por objeto direto ignora que *cujo* determina um substantivo e liga posse. Considerar *a que* objeto direto desconsidera a preposição exigida pelo verbo, e adjunto adverbial desconsidera que o termo é exigido por *aderir*, e não opcional (Aula 4, seção 5).",
+   "regras": [
+    "A.a04.14",
+    "A.a04.15",
+    "A.a04.16"
+   ]
+  },
+  {
+   "id": "oa10",
+   "nivel": "analise",
+   "tipo": "me",
+   "q": "Segundo a tradição adotada nesta unidade, classifique as três orações substantivas, na ordem em que aparecem, em: *É provável que o prazo se esgote; por isso, a chancelaria insiste em que o texto seja revisto, e a dúvida é se a plenária o aprovará.*",
+   "alt": [
+    "subjetiva, objetiva direta e predicativa",
+    "subjetiva, objetiva indireta e apositiva",
+    "subjetiva, objetiva indireta e predicativa",
+    "predicativa, objetiva indireta e subjetiva"
+   ],
+   "gab": "C",
+   "exp": "*É provável que o prazo se esgote* equivale a *Isso é provável*: a oração é sujeito, subjetiva. *Insiste em que o texto seja revisto*: *insistir* exige *em* (*insiste nisso*), e a preposição precede o *que*: objetiva indireta; a objetiva direta não leva preposição. *A dúvida é se a plenária o aprovará*: depois do verbo de ligação *é*, a oração equivale a *a dúvida é essa*: predicativa. Apositiva explicaria um substantivo depois de pausa (como em *Restou uma exigência: que…*), e aqui há verbo de ligação. A sequência que começa por predicativa inverte os papéis da primeira e da terceira oração (Aula 4, seção 4).",
+   "regras": [
+    "A.a04.10",
+    "A.a04.12"
+   ]
+  },
+  {
+   "id": "oa11",
+   "nivel": "analise",
+   "tipo": "me",
+   "q": "Classifique a oração iniciada por *desde que* em cada período. I. *A sessão será pública desde que o plenário aprove o regimento.* II. *Nenhuma sessão foi adiada desde que o novo regimento entrou em vigor.*",
+   "alt": [
+    "I: condicional; II: temporal",
+    "I: temporal; II: condicional",
+    "I: concessiva; II: temporal",
+    "I: condicional; II: proporcional"
+   ],
+   "gab": "A",
+   "exp": "Em I, *desde que* equivale a *contanto que* e pede subjuntivo (*aprove*), com fato eventual: condicional. Em II, equivale a *desde o momento em que*, com indicativo (*entrou*) e fato já ocorrido: temporal. A alternativa que troca os valores inverte modo e paráfrase. Concessiva não cabe em I: *embora* alteraria o sentido, pois não há obstáculo que deixe de impedir. Proporcional não cabe em II, pois não há duas grandezas que variem juntas (como em *à medida que* ou *quanto mais… mais*). O valor sai do contexto e da paráfrase, e não da forma *desde que* (Aula 5, seção 3; Aula 5, seção 2).",
+   "regras": [
+    "A.a05.04",
+    "A.a05.05"
+   ]
+  },
+  {
+   "id": "oa12",
+   "nivel": "analise",
+   "tipo": "me",
+   "q": "Segundo a tradição adotada nesta unidade, qual alternativa classifica corretamente o período *A secretaria avisou que a sessão começaria às dez horas; os delegados, porém, chegaram atrasados.*?",
+   "alt": [
+    "Composto por coordenação e subordinação: há uma subjetiva e uma coordenada adversativa",
+    "Composto só por coordenação: as três orações são independentes entre si",
+    "Composto só por subordinação: a segunda e a terceira orações dependem da primeira",
+    "Composto por coordenação e subordinação: há uma objetiva direta e uma coordenada adversativa"
+   ],
+   "gab": "D",
+   "exp": "São três orações (*avisou*, *começaria*, *chegaram*). *Que a sessão começaria às dez horas* equivale a *isso* e completa *avisou* sem preposição: objetiva direta, subordinada. *Os delegados, porém, chegaram atrasados* não é termo de outra oração e se opõe à primeira: coordenada adversativa (*porém* deslocado). Há, portanto, coordenação e subordinação no mesmo período. A leitura que vê uma subjetiva erra a função da oração dependente. Só coordenação ignora que a segunda oração é termo da primeira, e só subordinação ignora que a terceira não exerce função em nenhuma outra (Aula 4, seção 2; Aula 4, seção 4).",
+   "regras": [
+    "A.a04.01",
+    "A.a04.02",
+    "A.a04.09"
+   ]
+  },
+  {
+   "id": "oa13",
+   "nivel": "avancado",
+   "tipo": "me",
+   "q": "Pelo critério alvo × agente ou posse, que a tradição adotada nesta unidade aplica, classifique o termo introduzido por *de* em cada sintagma, usando CN para complemento nominal e AN para adjunto adnominal: I. a revisão do protocolo; II. a proposta do relator; III. a sede da missão; IV. o temor de sanções.",
+   "alt": [
+    "I: CN; II: CN; III: AN; IV: CN",
+    "I: CN; II: AN; III: AN; IV: CN",
+    "I: AN; II: AN; III: AN; IV: CN",
+    "I: CN; II: AN; III: CN; IV: AN"
+   ],
+   "gab": "B",
+   "exp": "Recuperando o verbo: *revisar o protocolo* (o termo é o alvo: CN); *o relator propõe* (o termo é o agente: AN); *a sede pertence à missão* (posse: AN); *temer sanções* (alvo: CN). A sequência que faz da proposta do relator um CN trata o agente como alvo (Bechara chama complemento nominal também o agente, e por isso o enunciado fixa o critério da tradição). A que torna AN o termo de *revisão* ignora que o protocolo é o que sofre a revisão. A que faz de *da missão* um CN esquece que *sede* não pede alvo e o termo indica posse, e a que faz de *de sanções* um AN ignora que *sanções* é o alvo do temor, e não quem teme (Aula 3, seção 3).",
+   "regras": [
+    "A.a03.07",
+    "A.a03.08",
+    "A.a03.09"
+   ]
+  },
+  {
+   "id": "oa14",
+   "nivel": "avancado",
+   "tipo": "me",
+   "q": "Segundo a tradição adotada nesta unidade, em qual das frases o termo destacado é objeto indireto?",
+   "alt": [
+    "A missão saiu **do hotel** ao amanhecer.",
+    "O relator falou **com cautela** durante a sessão.",
+    "O comitê discordou **da proposta** durante a sessão.",
+    "A plenária aprovou **o regimento** durante a sessão."
+   ],
+   "gab": "C",
+   "exp": "*Discordar* exige a preposição *de*, esvaziada de valor circunstancial, e admite preposição mais pronome (*discordou dela*): *da proposta* é objeto indireto na tradição adotada (Bechara a chamaria complemento relativo). *Do hotel* indica origem e é opcional: adjunto adverbial de lugar. *Com cautela* é circunstância de modo, também opcional e acumulável com outras. *O regimento* é objeto direto: admite *o* (*aprovou-o*) e vira sujeito na passiva (Aula 3, seção 2).",
+   "regras": [
+    "A.a03.04",
+    "A.a03.06"
+   ]
+  },
+  {
+   "id": "oa15",
+   "nivel": "avancado",
+   "tipo": "me",
+   "q": "A oração reduzida de *Não havendo mais oradores inscritos, a presidência encerrou a sessão* tem valor causal. Qual desenvolvida mantém esse valor e a correção gramatical?",
+   "alt": [
+    "*Quando não havia mais oradores inscritos, a presidência encerrou a sessão.*",
+    "*Embora não houvesse mais oradores inscritos, a presidência encerrou a sessão.*",
+    "*Como não houvessem mais oradores inscritos, a presidência encerrou a sessão.*",
+    "*Como não havia mais oradores inscritos, a presidência encerrou a sessão.*"
+   ],
+   "gab": "D",
+   "exp": "A reduzida de gerúndio vira desenvolvida com *como* (paráfrase *já que*), que mantém a causa; o verbo *haver* existencial é impessoal e fica no singular (*havia*), no indicativo, porque o fato é real. *Quando* indica o momento, e não a razão: é temporal e muda o valor fixado no enunciado. *Embora* é concessiva e inverte a relação, pois a ausência de oradores passa a ser um obstáculo que não impediu o encerramento. *Como não houvessem* mantém a causa, mas flexiona no plural o *haver* impessoal e usa subjuntivo para fato real, desvio de concordância e de modo (Aula 5, seção 4; Aula 5, seção 6; Aula 2, seção 4).",
+   "regras": [
+    "A.a05.13",
+    "A.a05.15",
+    "A.a02.09"
+   ]
+  },
+  {
+   "id": "oa16",
+   "nivel": "avancado",
+   "tipo": "me",
+   "q": "A conversão de *A comissão revisou os anexos do tratado* para a passiva pronominal, mantendo o tempo verbal e a concordância da linguagem culta formal, é:",
+   "alt": [
+    "*Revisaram-se os anexos do tratado.*",
+    "*Revisaram os anexos do tratado.*",
+    "*Revisar-se-ão os anexos do tratado.*",
+    "*Os anexos do tratado foram revistos pela comissão.*"
+   ],
+   "gab": "A",
+   "exp": "Na passiva pronominal, o objeto direto vira sujeito paciente (*os anexos*), o verbo fica no mesmo tempo (pretérito perfeito), concorda com o novo sujeito (*revisaram*) e leva *se* apassivador; o agente em geral não é declarado. A construção sem *se* é ativa, com sujeito indeterminado, e não passiva. A que usa *revisar-se-ão* passa o verbo para o futuro e muda o tempo. A que traz *foram revistos pela comissão* é passiva correta, mas analítica, com agente, e o que se pediu foi a forma pronominal (Aula 3, seção 5; Aula 3, seção 7).",
+   "regras": [
+    "A.a03.16",
+    "A.a03.18",
+    "A.a03.25"
+   ]
+  },
+  {
+   "id": "oa17",
+   "nivel": "avancado",
+   "tipo": "me",
+   "q": "Segundo a tradição adotada nesta unidade, classifique o predicado e o termo *inquietos* em: *Os observadores deixaram a sala inquietos.*",
+   "alt": [
+    "Predicado verbal; *inquietos* é adjunto adverbial de modo",
+    "Predicado verbo-nominal; *inquietos* é predicativo do sujeito",
+    "Predicado nominal; *inquietos* é predicativo do sujeito, e *deixaram* é verbo de ligação",
+    "Predicado verbo-nominal; *inquietos* é predicativo do objeto"
+   ],
+   "gab": "B",
+   "exp": "*Deixaram a sala* declara um fato por si (verbo significativo, transitivo direto), e *inquietos* atribui um estado a *os observadores*, com os quais concorda (masculino plural): predicativo do sujeito. Dois núcleos (verbo significativo e predicativo): predicado verbo-nominal (paráfrase *deixaram a sala e estavam inquietos*). Adjunto adverbial de modo não se sustenta: o termo flexiona com o sujeito, e o advérbio é invariável. Predicado nominal e verbo de ligação não cabem, pois *deixar* tem sentido próprio, de sair. Predicativo do objeto não cabe: o objeto é *a sala* (feminino singular), e *inquietos* não concorda com ele (Aula 2, seção 5).",
+   "regras": [
+    "A.a02.13",
+    "A.a02.15"
+   ]
+  },
+  {
+   "id": "oa18",
+   "nivel": "cacd",
+   "tipo": "me",
+   "q": "A reescrita mantém a correção gramatical e o sentido? Considere o original *Revisados os anexos, a plenária votou o texto.* e assinale a única alternativa que apresenta uma reescrita desenvolvida adequada nesses dois aspectos.",
+   "alt": [
+    "*Depois que se revisarão os anexos, a plenária votou o texto.*",
+    "*Embora se revisassem os anexos, a plenária votou o texto.*",
+    "*Depois que se revisaram os anexos, a plenária votou o texto.*",
+    "*Depois que se revisaram os anexos, a plenária votaria o texto.*"
+   ],
+   "gab": "C",
+   "exp": "A reduzida de particípio tem valor temporal (primeiro fato) e sentido passivo, com *os anexos* como sujeito paciente. Desenvolvida, ficam o tempo passado e a passiva pronominal: *depois que se revisaram os anexos*, com *se* apassivador e verbo concordando com o sujeito paciente. *Revisarão* leva o fato ao futuro e destoa de *votou*, no passado. *Embora* é concessiva e troca a sequência temporal por oposição. *Votaria* passa a principal para o futuro do pretérito e altera o sentido da frase, que relata um fato ocorrido (Aula 5, seção 4; Aula 3, seção 5; Aula 3, seção 7).",
+   "regras": [
+    "A.a05.13",
+    "A.a05.15",
+    "A.a03.18"
+   ]
+  }
+ ],
+ "grupos": [
+  {
+   "id": "oaB1",
+   "nivel": "analise",
+   "cmd": "Julgue os itens a seguir, relativos à análise sintática das palavras e orações do texto.",
+   "texto": "A Chancelaria informou que a nota que o comitê preparou será divulgada na sexta-feira. Faz duas semanas que a equipe revisa o texto. Examinaram-se as emendas recebidas.",
+   "itens": [
+    {
+     "x": "Em *a nota que o comitê preparou*, o *que* é pronome relativo e exerce somente a função de objeto direto de *preparou*.",
+     "gab": "C",
+     "exp": "Certo. O *que* retoma *a nota* e repõe o objeto direto de *preparou* (*o comitê preparou a nota*); tem função na oração que introduz e admite *a qual*, o que o define como pronome relativo (Aula 1, seção 3).",
+     "regras": [
+      "A.a01.03"
+     ]
+    },
+    {
+     "x": "Em *Faz duas semanas que a equipe revisa o texto*, a expressão *duas semanas* é o sujeito do verbo *faz*.",
+     "gab": "E",
+     "exp": "Errado. *Fazer* indicando tempo decorrido é impessoal: não tem sujeito e fica no singular. *Duas semanas* não comanda o verbo (se comandasse, *faz* iria ao plural); o sujeito de *revisa*, na outra oração, é *a equipe* (Aula 2, seção 4).",
+     "regras": [
+      "A.a02.08"
+     ]
+    },
+    {
+     "x": "Em *Examinaram-se as emendas recebidas*, o *se* é índice de indeterminação do sujeito, e *as emendas recebidas* é objeto direto.",
+     "gab": "E",
+     "exp": "Errado. *Examinar* é transitivo direto, *as emendas recebidas* é o sujeito paciente e o verbo concorda com ele (plural): o *se* é apassivador. O índice de indeterminação exigiria verbo intransitivo, transitivo indireto ou de ligação, com o verbo no singular (Aula 3, seção 5).",
+     "regras": [
+      "A.a03.18"
+     ]
+    }
+   ],
+   "regras": [
+    "A.a01.03",
+    "A.a02.08",
+    "A.a03.18"
+   ]
+  },
+  {
+   "id": "oaB2",
+   "nivel": "avancado",
+   "cmd": "Julgue os itens a seguir, relativos às orações adverbiais do texto.",
+   "texto": "O delegado falava como se tudo já estivesse decidido. Como o prazo se esgotara, a plenária não votou o anexo, e a pressão foi tão forte que o texto foi retirado.",
+   "itens": [
+    {
+     "x": "Em *Como o prazo se esgotara*, o *como* é conjunção causal, equivalente a *já que*, e a oração é adverbial.",
+     "gab": "C",
+     "exp": "Certo. *Como* anteposto à principal, com a paráfrase *já que o prazo se esgotara*, introduz a causa da decisão de não votar: conjunção subordinativa causal. A paráfrase *conforme* não preserva o sentido (Aula 5, seção 3).",
+     "regras": [
+      "A.a05.05"
+     ]
+    },
+    {
+     "x": "A oração *que o texto foi retirado*, correlata de *tão forte*, é adverbial consecutiva e exprime a consequência da intensidade.",
+     "gab": "C",
+     "exp": "Certo. *Tão forte… que* liga uma intensidade (*tão forte*) à sua consequência (*o texto foi retirado*): consecutiva. O quantificador *tão* e o *que* correlato denunciam o valor (Aula 5, seção 3).",
+     "regras": [
+      "A.a05.09"
+     ]
+    },
+    {
+     "x": "A oração *como se tudo já estivesse decidido* é adverbial conformativa, equivalente a *conforme tudo já estava decidido*.",
+     "gab": "E",
+     "exp": "Errado. *Como se*, com o verbo no subjuntivo (*estivesse*), introduz uma comparação hipotética, e não uma conformidade; *conforme tudo já estava decidido* alteraria o sentido e o modo verbal (Aula 5, seção 3).",
+     "regras": [
+      "A.a05.10"
+     ]
+    }
+   ],
+   "regras": [
+    "A.a05.05",
+    "A.a05.09",
+    "A.a05.10"
+   ]
+  },
+  {
+   "id": "oaB3",
+   "nivel": "cacd",
+   "cmd": "Julgue os itens a seguir, relativos à análise do período. Nos itens que dependem de nomenclatura, vale a da tradição (Cunha & Cintra e Cegalla), reconhecidas as análises que as obras admitem.",
+   "texto": "A Secretaria informou que os delegados que viajaram de véspera receberão diárias. Em outra nota, avisou que convocará quem confirmou presença até sexta-feira.",
+   "itens": [
+    {
+     "x": "A oração *que viajaram de véspera* é adjetiva explicativa, pois apenas acrescenta uma informação sobre todos os delegados mencionados no período.",
+     "gab": "E",
+     "exp": "Errado. Sem vírgulas, a adjetiva é restritiva: só os delegados que viajaram de véspera receberão diárias, e retirar a oração mudaria a referência. A explicativa exigiria vírgulas e se referiria a todos os delegados (Aula 4, seção 5).",
+     "regras": [
+      "A.a04.13"
+     ]
+    },
+    {
+     "x": "Segundo a tradição, a oração iniciada pelo primeiro *que* é objetiva direta de *informou*, e esse *que* é conjunção integrante.",
+     "gab": "C",
+     "exp": "Certo. A oração equivale a *isso* (*informou isso*) e completa *informou* sem preposição: substantiva objetiva direta. O primeiro *que* não tem função: é conjunção integrante, ao contrário do segundo, que é relativo (Aula 4, seção 4).",
+     "regras": [
+      "A.a04.10",
+      "A.a04.12"
+     ]
+    },
+    {
+     "x": "A oração *quem confirmou presença até sexta-feira* admite uma única análise: adjetiva restritiva, desdobrada em *aquele que confirmou presença*.",
+     "gab": "E",
+     "exp": "Errado. Admitem-se duas análises: substantiva (objetiva direta de *convocará*, com *quem* sem antecedente) ou adjetiva, se desdobrada em *aquele que*. Em ambas, *quem* é sujeito de *confirmou*; muda só a classificação da oração (Aula 4, seção 5).",
+     "regras": [
+      "A.a04.17"
+     ]
+    }
+   ],
+   "regras": [
+    "A.a04.13",
+    "A.a04.10",
+    "A.a04.12",
+    "A.a04.17"
+   ]
+  },
+  {
+   "id": "oaB4",
+   "nivel": "cacd",
+   "cmd": "Julgue os itens a seguir, relativos às classes de palavras e aos tempos verbais do texto. Nos itens com nomenclatura ou norma indicada, vale o que o próprio item declara.",
+   "texto": "Mal a delegação chegou, a presidência perguntou se havia quórum. Só os observadores permaneceram em silêncio. Se o prazo fosse prorrogado, a comissão concluiria o texto.",
+   "itens": [
+    {
+     "x": "Em *perguntou se havia quórum*, o *se* é conjunção condicional, e *caso* o substitui sem alterar o sentido da oração.",
+     "gab": "E",
+     "exp": "Errado. A oração abre o objeto direto de *perguntou* (*perguntou isso*) e traduz uma interrogação indireta (*havia quórum?*): *se* integrante. A troca por *caso* altera o sentido (Aula 1, seção 4).",
+     "regras": [
+      "A.a01.08"
+     ]
+    },
+    {
+     "x": "Na análise adotada nesta unidade, o *só* de *Só os observadores permaneceram em silêncio* é palavra denotativa de exclusão ou limitação, invariável.",
+     "gab": "C",
+     "exp": "Certo. *Só* equivale a *apenas*, não modifica verbo, adjetivo nem advérbio e não varia: palavra denotativa (Bechara a chama denotador; o rótulo muda, a leitura é a mesma). O *só* adjetivo variaria (*ficaram sós*) (Aula 1, seção 5).",
+     "regras": [
+      "A.a01.11",
+      "A.a01.14"
+     ]
+    },
+    {
+     "x": "Na linguagem culta formal, *Se o prazo fosse prorrogado, a comissão concluiria o texto* segue a correspondência recomendada entre os tempos.",
+     "gab": "C",
+     "exp": "Certo. Na condicional, *se* com imperfeito do subjuntivo (*fosse prorrogado*) corresponde ao futuro do pretérito na principal (*concluiria*), par descrito por Cegalla; o imperfeito do indicativo (*concluía*) ficaria fora da correspondência recomendada (Aula 5, seção 5).",
+     "regras": [
+      "A.a05.19"
+     ]
+    }
+   ],
+   "regras": [
+    "A.a01.08",
+    "A.a01.11",
+    "A.a01.14",
+    "A.a05.19"
+   ]
+  }
+ ],
+ "aviso": "**Suas respostas não são gravadas.** Ao sair da página, elas se perdem. Anote as questões que errar no caderno de erros (Aula 8) para refazê-las nos dias da revisão espaçada."
+}
